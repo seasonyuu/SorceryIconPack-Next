@@ -116,7 +116,7 @@ public class MainActivity extends BaseActivity {
             mAppBarLayout.post(() -> mSearchTransitioner.transitionToSearch());
             return true;
         });
-        mSearchToolbar.setTitle("Sorcery Icons");
+        mSearchToolbar.setTitle(R.string.app_name);
 
         if (isCustomPicker) {
             if (getSupportActionBar() != null) {
@@ -183,16 +183,6 @@ public class MainActivity extends BaseActivity {
                         .withDescriptionTextColor(subTextColor)
         );
 
-        if (PackageUtil.isAbleToDonate(this)) {
-            mDrawer.addItem(new PrimaryDrawerItem()
-                    .withSetSelected(false)
-                    .withSelectable(false)
-                    .withTag("donate")
-                    .withIcon(new IconicsDrawable(this, GoogleMaterial.Icon.gmd_local_atm)
-                            .color(iconColor).sizeDp(iconSize))
-                    .withTextColor(textColor)
-                    .withName(R.string.nav_item_donate));
-        }
         mDrawer.addItem(new DividerDrawerItem());
         mDrawer.addItem(new PrimaryDrawerItem()
                 .withSetSelected(false)
@@ -343,20 +333,7 @@ public class MainActivity extends BaseActivity {
     }
 
     private void showFeedbackOptionPanel() {
-        if (!Navigator.toMail(this,
-                "feedback@sorcererxw.com",
-                "Sorcery Icons feedback",
-                "")) {
-            Snackbar.make(mDrawer.getDrawerLayout(), R.string.feedback_need_mailbox,
-                    Snackbar.LENGTH_LONG)
-                    .setAction(R.string.action_install, view ->
-                            Navigator.toAppMarketSearchResult(MainActivity.this,
-                                    ResourceUtil.getString(MainActivity.this,
-                                            R.string.market_search_mail))
-                    ).show();
-        }
-//        var builder = BottomSheetDialogBuilder(this)
-//        builder.build().show()
+        Navigator.toWebPage(this, "https://github.com/seasonyuu/SorceryIconPack-Next/issues");
     }
 
     @Override

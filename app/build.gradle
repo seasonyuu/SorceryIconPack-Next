@@ -11,9 +11,9 @@ android {
     buildFeatures { buildConfig = true }
 
     defaultConfig {
-        applicationId "com.sorcerer.sorcery.iconpack"
+        applicationId "io.github.seasonyuu.sorceryiconpack"
         versionCode versionProps.VERSION_CODE.toInteger()
-        versionName "4.6." + versionProps.VERSION_CODE
+        versionName versionProps.VERSION_NAME
         minSdk 21
         targetSdk 27
         buildConfigField 'String', 'LEANCLOUD_ID', findProperty('leancloudId') ?: '""'

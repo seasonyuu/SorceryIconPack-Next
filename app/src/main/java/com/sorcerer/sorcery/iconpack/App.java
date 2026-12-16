@@ -6,10 +6,7 @@ import android.text.TextUtils;
 import android.util.DisplayMetrics;
 
 import com.sorcerer.sorcery.iconpack.data.db.Db;
-import com.sorcerer.sorcery.iconpack.utils.NetUtil;
 
-import java.security.KeyManagementException;
-import java.security.NoSuchAlgorithmException;
 import java.util.Locale;
 
 import cn.bingoogolapple.swipebacklayout.BGASwipeBackManager;
@@ -47,11 +44,6 @@ public class App extends Application {
         mPrefs = new SorceryPrefs(this);
         mDb = new Db(this);
 
-        try {
-            NetUtil.enableSSLSocket();
-        } catch (KeyManagementException | NoSuchAlgorithmException e) {
-            Timber.e(e);
-        }
 
         BGASwipeBackManager.getInstance().init(this);
 

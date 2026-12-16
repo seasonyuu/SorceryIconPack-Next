@@ -21,3 +21,8 @@ app/proguard-rules.pro
 
 app/src/main/jni/
 app/src/main/jniLibs/
+
+*.jks
+*.keystore
+*.p12
+*.idsig

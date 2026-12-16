@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Sorcery Icons</string>
+    <string name="app_name">Sorcery Icons Next</string>
     <string name="sorcery" translatable="false">Sorcery</string>
 
     <string name="language">en</string>

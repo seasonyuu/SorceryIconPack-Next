@@ -9,7 +9,7 @@
         <intent
             android:action="android.intent.action.VIEW"
             android:targetClass="com.sorcerer.sorcery.iconpack.IconRequestActivity"
-            android:targetPackage="com.sorcerer.sorcery.iconpack"/>
+            android:targetPackage="io.github.seasonyuu.sorceryiconpack"/>
         <categories android:name="android.shortcut.conversation"/>
     </shortcut>
 </shortcuts>
