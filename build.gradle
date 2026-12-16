@@ -1,29 +1,13 @@
-// Top-level build file where you can add configuration options common to all sub-projects/modules.
-
-buildscript {
-    repositories {
-        jcenter()
-        google()
-    }
-    dependencies {
-        classpath 'com.android.tools.build:gradle:3.0.1'
-        classpath 'com.chenenyu:img-optimizer:1.1.1'
-    }
+plugins {
+    id 'com.android.application' version '8.11.1' apply false
 }
 
 allprojects {
     repositories {
-        jcenter()
-        mavenCentral()
         google()
-        maven { url "https://jitpack.io" }
-        maven { url "https://oss.sonatype.org/content/repositories/snapshots" }
-        maven { url "http://mvn.leancloud.cn/nexus/content/repositories/releases" }
-        maven { url 'https://download.01.org/crosswalk/releases/crosswalk/android/maven2' }
-        maven { url "https://maven.google.com" }
+        mavenCentral()
+        maven { url = 'https://maven.aliyun.com/repository/public' }
+        maven { url = 'https://jitpack.io' }
+        maven { url = 'https://api.xposed.info/' }
     }
-}
-
-task clean(type: Delete) {
-    delete rootProject.buildDir
 }

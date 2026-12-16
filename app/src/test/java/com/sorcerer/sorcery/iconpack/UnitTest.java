@@ -10,6 +10,7 @@ import com.sorcerer.sorcery.iconpack.network.spiders.AppSearchResultGetter;
 import com.sorcererxw.sorcery.icons.packtools.PackTools;
 
 import org.junit.Test;
+import org.junit.Ignore;
 
 import java.util.Arrays;
 
@@ -18,11 +19,13 @@ import java.util.Arrays;
  */
 public class UnitTest {
     @Test
+    @Ignore("Manual operation that rewrites the icon resources")
     public void pack() throws Exception {
         PackTools.pack();
     }
 
     @Test
+    @Ignore("Requires the external statistics service")
     public void requestTimeTest() throws Exception {
 //        AvosClient.getInstance().getAppRequestedTime("com.twitter.android")
 //                .subscribe(System.out::println);
@@ -40,6 +43,7 @@ public class UnitTest {
     }
 
     @Test
+    @Ignore("Requires the external Coolapk website")
     public void addition_isCorrect() throws Exception {
         AppSearchResultGetter.search("settings")
                 .subscribe(strings -> {

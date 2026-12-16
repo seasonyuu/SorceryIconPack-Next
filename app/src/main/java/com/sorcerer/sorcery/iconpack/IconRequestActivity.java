@@ -179,6 +179,10 @@ public class IconRequestActivity extends BaseSubActivity {
     }
 
     private void save(final List<AppInfo> list) {
+        if (BuildConfig.LEANCLOUD_ID.isEmpty() || BuildConfig.LEANCLOUD_KEY.isEmpty()) {
+            Snackbar.make(mCoordinatorLayout, R.string.icon_request_unavailable, Snackbar.LENGTH_LONG).show();
+            return;
+        }
         String deviceId = mPrefs.getUuid().getValue();
         SharedPreferences sharedPreferences = getSharedPreferences("request package", MODE_PRIVATE);
         Observable.fromIterable(list)

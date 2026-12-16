@@ -1,14 +1,12 @@
 *.iml
 .gradle
 /local.properties
-/gradle.properties
 /.idea/workspace.xml
 /.idea/libraries
 .DS_Store
 /build
 /captures
 private.xml
-/app/src/main/res/drawable-nodpi
 /keystore
 /dictionary-elder.txt
 /.gitignore
@@ -23,5 +21,3 @@ app/proguard-rules.pro
 
 app/src/main/jni/
 app/src/main/jniLibs/
-
-/packtools/src/main/java/com/sorcererxw/sorcery/icons/packtools/Config.java

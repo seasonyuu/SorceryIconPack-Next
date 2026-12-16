@@ -32,7 +32,7 @@ public class Db {
     /* --------------- Some DB getter ---------------- */
 
     public static String getString(Cursor cursor, String columnName) {
-        return cursor.getString(cursor.getColumnIndex(columnName));
+        return cursor.getString(cursor.getColumnIndexOrThrow(columnName));
     }
 
     public static String getString(Cursor cursor, String columnName, String fallbackValue) {
@@ -48,7 +48,7 @@ public class Db {
     }
 
     public static long getLong(Cursor cursor, String columnName) {
-        return cursor.getLong(cursor.getColumnIndex(columnName));
+        return cursor.getLong(cursor.getColumnIndexOrThrow(columnName));
     }
 
     public static long getLong(Cursor cursor, String columnName, long fallbackValue) {
@@ -60,7 +60,7 @@ public class Db {
     }
 
     public static int getInt(Cursor cursor, String columnName) {
-        return cursor.getInt(cursor.getColumnIndex(columnName));
+        return cursor.getInt(cursor.getColumnIndexOrThrow(columnName));
     }
 
     public static int getInt(Cursor cursor, String columnName, int fallbackValue) {
@@ -72,7 +72,7 @@ public class Db {
     }
 
     public static Date getDate(Cursor cursor, String columnName) {
-        return new Date(cursor.getLong(cursor.getColumnIndex(columnName)));
+        return new Date(cursor.getLong(cursor.getColumnIndexOrThrow(columnName)));
     }
 
     public static String[] getStringArray(Cursor cursor, String columnName) {

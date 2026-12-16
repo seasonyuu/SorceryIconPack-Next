@@ -2,7 +2,7 @@ package com.sorcerer.sorcery.iconpack.ui.views.bottomSheet;
 
 import android.content.Context;
 import android.support.design.widget.BottomSheetDialog;
-import android.support.v7.view.menu.MenuBuilder;
+import android.support.v7.widget.PopupMenu;
 import android.support.v7.widget.LinearLayoutManager;
 import android.support.v7.widget.RecyclerView;
 import android.view.LayoutInflater;
@@ -96,7 +96,7 @@ public class BottomSheetDialogBuilder {
         if (mMenuItemList == null) {
             mMenuItemList = new ArrayList<>();
         }
-        Menu menu = new MenuBuilder(mContext);
+        Menu menu = new PopupMenu(mContext, new View(mContext)).getMenu();
         new MenuInflater(mContext).inflate(menuRes, menu);
         mMenuItemList.addAll(Stream.range(0, menu.size())
                 .map(menu::getItem)

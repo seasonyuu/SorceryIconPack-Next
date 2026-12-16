@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-          xmlns:tools="http://schemas.android.com/tools"
-          package="com.sorcerer.sorcery.iconpack">
+          xmlns:tools="http://schemas.android.com/tools">
 
     <uses-sdk
         xmlns:tools="http://schemas.android.com/tools"
@@ -253,9 +252,6 @@
             android:name=".apply.database.pixel.PixelApplySingleInstanceProgressActivity"
             android:launchMode="singleInstance"
             android:theme="@style/AppTheme.Dialog.NoScrim"/>
-        <activity
-            android:name=".test.TestActivity"
-            android:theme="@style/AppTheme.Transparent"/>
 
         <receiver android:name=".receivers.PackageReceiver">
             <intent-filter>

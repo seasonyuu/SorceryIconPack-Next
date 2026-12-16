@@ -8,13 +8,11 @@ import android.util.DisplayMetrics;
 import com.sorcerer.sorcery.iconpack.data.db.Db;
 import com.sorcerer.sorcery.iconpack.utils.NetUtil;
 
-import java.lang.reflect.Method;
 import java.security.KeyManagementException;
 import java.security.NoSuchAlgorithmException;
 import java.util.Locale;
 
 import cn.bingoogolapple.swipebacklayout.BGASwipeBackManager;
-import rx_activity_result2.RxActivityResult;
 import timber.log.Timber;
 
 /**
@@ -34,23 +32,9 @@ public class App extends Application {
         return sApp;
     }
 
-    public static void showDebugDBAddressLogToast() {
-        if (BuildConfig.DEBUG) {
-            try {
-                Class<?> debugDB = Class.forName("com.amitshekhar.DebugDB");
-                Method getAddressLog = debugDB.getMethod("getAddressLog");
-                Object value = getAddressLog.invoke(null);
-                Timber.d("showDebugDBAddressLogToast: " + value.toString());
-            } catch (Exception ignore) {
-
-            }
-        }
-    }
-
     @Override
     public void onCreate() {
         super.onCreate();
-        RxActivityResult.register(this);
         Timber.plant(new Timber.DebugTree() {
             @Override
             public void e(String message, Object... args) {
@@ -70,8 +54,6 @@ public class App extends Application {
         }
 
         BGASwipeBackManager.getInstance().init(this);
-
-        showDebugDBAddressLogToast();
 
         Locale systemLocale = getResources().getConfiguration().locale;
         mPrefs.language().asObservable().subscribe(language -> {

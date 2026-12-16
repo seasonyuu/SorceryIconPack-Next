@@ -26,6 +26,9 @@ public class PackTools {
      */
 
     public static void pack() {
+        if (Config.PROJECT_MAIN_PATH == null || Config.ICON_SOURCE_PATH == null) {
+            throw new IllegalStateException("Set SORCERY_MAIN_PATH and SORCERY_ICON_SOURCE before packing");
+        }
         try {
             copyIcons();
             System.out.println("copying icons successfully");

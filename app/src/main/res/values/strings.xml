@@ -312,6 +312,7 @@
     <string name="apply_by_xposed_success_dialog_negative">Later</string>
     <string name="apply_by_xposed_success_dialog_positive">Reboot</string>
     <string name="apply_by_xposed_no_xposed">Need Xposed framework.</string>
+    <string name="apply_by_xposed_not_support_nougat">Xposed on Android 7.0 and later is not supported.</string>
 
     <string name="preference_apply_xposed_clear_cahce">Clear cache</string>
 
@@ -369,4 +370,5 @@
     <string name="feedback_template_suggest" translatable="false">SUGGEST</string>
     <string name="feedback_template_need_icon" translatable="false">NEED iCON</string>
     <string name="feedback_template_dislike_icon" translatable="false">DISLIKE ICON</string>
+    <string name="icon_request_unavailable">Icon requests are unavailable in this build.</string>
 </resources>
