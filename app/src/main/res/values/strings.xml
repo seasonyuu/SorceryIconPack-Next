@@ -69,7 +69,7 @@
 
     <string name="please_give_permission">please give it permission</string>
 
-    <string name="request">Request icon</string>
+    <string name="request">Icon Request</string>
     <string name="suggest">Talk with developer</string>
 
     <string name="choose_mail_app">please choose a mail app</string>
@@ -153,8 +153,9 @@
     <string name="donate_success">donate success</string>
     <string name="donate_fail">donate fail</string>
 
-    <string name="alipay">alipay</string>
-    <string name="wechat">wechat</string>
+    <string name="alipay">Alipay</string>
+    <string name="wechat">Wechat</string>
+    <string name="bitcoin">Bitcoin</string>
 
     <string name="select_all">select all</string>
     <string name="just_show_without_custom">just show without custom icon</string>
@@ -186,10 +187,6 @@
     <string name="open_source_lib">Open Source Libs</string>
 
     <string name="changelog">changelog</string>
-    <string name="changelog_content"
-            translatable="false">1. 50个新图标|2. 修复开启优先申请失败问题|3. 加入Persistent搜索条|4.
-        修复部分launcher不支持问题|5. 界面细节调整
-    </string>
     <string name="about_main">let 「material」\n
         colorful your phone
     </string>
@@ -259,15 +256,16 @@
     <string name="about_dialog_slogan">Let material-design materialize your screen</string>
     <string name="about_dialog_icon_count">Includes %d icons</string>
 
-    <string name="shortcuts_request_icon_disable_message">Request Icon</string>
-    <string name="shortcuts_request_icon_long_label">Request Icon</string>
-    <string name="shortcuts_request_icon_short_label">Request Icon</string>
+    <string name="shortcuts_request_icon_disable_message">Icon Request</string>
+    <string name="shortcuts_request_icon_long_label">Icon Request</string>
+    <string name="shortcuts_request_icon_short_label">Icon Request</string>
 
     <string name="shortcuts_apply_pixel_long_label">Refresh Pixel Launcher Icons</string>
     <string name="shortcuts_apply_pixel_short_label">Refresh Pixel Icons</string>
 
     <string name="preference_group_general">General</string>
     <string name="preference_general_clear_cache">Clear cache</string>
+    <string name="preference_general_language">Language</string>
 
     <string name="preference_group_laboratory">Experimental</string>
     <string name="preference_laboratory_global_load">Global load</string>
@@ -308,15 +306,25 @@
     <string name="apply_by_xposed_success_dialog_content">The icons will be effected after
         rebooting.
     </string>
+    <string name="apply_by_xposed_refresh_success_toast_content">Refreshed, reboot to take effect
+    </string>
+
     <string name="apply_by_xposed_success_dialog_negative">Later</string>
     <string name="apply_by_xposed_success_dialog_positive">Reboot</string>
     <string name="apply_by_xposed_no_xposed">Need Xposed framework.</string>
 
+    <string name="preference_apply_xposed_clear_cahce">Clear cache</string>
+
     <string name="preference_apply_xposed_options">Options</string>
     <string name="preference_apply_xposed_refresh_icons">Refresh icons</string>
     <string name="preference_apply_xposed_clear_nova_cache">Clear Nova launcher icon cache</string>
-    <string name="preference_apply_xposed_clear_nova_cache_summary">If it is not work for your Nova
-        launcher, try it
+    <string name="preference_apply_xposed_clear_nova_cache_summary">If it is not working for your
+        Nova launcher, try it
+    </string>
+    <string name="preference_apply_xposed_clear_pixel_cache">Clear Pixel launcher icon cache
+    </string>
+    <string name="preference_apply_xposed_clear_pixel_cache_summary">If it is not working for your
+        Pixel launcher, try it
     </string>
     <string name="preference_apply_xposed_reboot">Reboot</string>
     <string name="preference_apply_xposed_reboot_summary">Reboot to take effect</string>
@@ -351,4 +359,14 @@
     <string name="market_search_mail">mail</string>
 
     <string name="feedback_need_mailbox">Please install mailbox application first</string>
+
+    <string name="feedback_bug" translatable="false">Report Bug</string>
+    <string name="feedback_suggest" translatable="false">Improvement suggestions</string>
+    <string name="feedback_need_icon" translatable="false">Icon requests</string>
+    <string name="feedback_dislike_icon" translatable="false">Dislike icons</string>
+
+    <string name="feedback_template_bug" translatable="false">BUG</string>
+    <string name="feedback_template_suggest" translatable="false">SUGGEST</string>
+    <string name="feedback_template_need_icon" translatable="false">NEED iCON</string>
+    <string name="feedback_template_dislike_icon" translatable="false">DISLIKE ICON</string>
 </resources>

@@ -30,14 +30,15 @@ import com.annimon.stream.Collectors;
 import com.annimon.stream.Stream;
 import com.bumptech.glide.Glide;
 import com.bumptech.glide.RequestBuilder;
+import com.bumptech.glide.load.resource.drawable.DrawableTransitionOptions;
 import com.bumptech.glide.request.RequestOptions;
 import com.jakewharton.rxbinding2.view.RxView;
 import com.mikepenz.materialize.util.KeyboardUtil;
 import com.sorcerer.sorcery.iconpack.data.models.IconBean;
-import com.sorcerer.sorcery.iconpack.iconShowCase.detail.IconDialogActivity;
 import com.sorcerer.sorcery.iconpack.network.spiders.AppSearchResultGetter;
+import com.sorcerer.sorcery.iconpack.showcase.detail.IconDialogActivity;
 import com.sorcerer.sorcery.iconpack.ui.activities.base.BaseActivity;
-import com.sorcerer.sorcery.iconpack.ui.adapters.base.BaseRecyclerViewAdapter;
+import com.sorcerer.sorcery.iconpack.ui.adapters.BaseRecyclerViewAdapter;
 import com.sorcerer.sorcery.iconpack.ui.anim.FadeInTransition;
 import com.sorcerer.sorcery.iconpack.ui.anim.FadeOutTransition;
 import com.sorcerer.sorcery.iconpack.ui.anim.SimpleTransitionListener;
@@ -332,6 +333,8 @@ public class SearchActivity extends BaseActivity {
                         .load(mShowList.get(position).getRes());
                 if (mLessAnim) {
                     request.apply(RequestOptions.noAnimation());
+                } else {
+                    request.transition(new DrawableTransitionOptions().crossFade());
                 }
                 request.into(holder.icon);
 
@@ -375,7 +378,7 @@ public class SearchActivity extends BaseActivity {
             } else {
                 mActivity.startActivityForResult(
                         intent,
-                        MainActivity.Companion.getREQUEST_ICON_DIALOG(),
+                        MainActivity.REQUEST_ICON_DIALOG,
                         ActivityOptions.makeSceneTransitionAnimation(
                                 mActivity,
                                 icon,

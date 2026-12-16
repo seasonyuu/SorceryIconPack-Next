@@ -8,17 +8,18 @@ import com.sorcerer.sorcery.iconpack.apply.OverviewFragment;
 import com.sorcerer.sorcery.iconpack.ui.activities.base.BaseFragmentSubActivity;
 
 /**
- * @description:
+ * @description: *
  * @author: Sorcerer
+ * *
  * @date: 2016/12/2
  */
 
 public class ApplyActivity extends BaseFragmentSubActivity {
 
-
     @Override
-    protected int provideLayoutId() {
-        return R.layout.activity_apply;
+    protected void onCreate(@Nullable Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setToolbarBackIndicator();
     }
 
     @Override
@@ -32,10 +33,7 @@ public class ApplyActivity extends BaseFragmentSubActivity {
     }
 
     @Override
-    protected void onCreate(@Nullable Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        setToolbarBackIndicator();
-
+    protected int provideLayoutId() {
+        return R.layout.activity_apply;
     }
-
 }

@@ -12,20 +12,25 @@ import android.support.v7.preference.Preference;
 import android.support.v7.preference.Preference.OnPreferenceChangeListener;
 import android.support.v7.preference.PreferenceGroup;
 import android.support.v7.preference.PreferenceScreen;
+import android.text.TextUtils;
+import android.view.View;
 import android.widget.Toast;
 
+import com.afollestad.materialdialogs.MaterialDialog;
+import com.annimon.stream.Stream;
+import com.annimon.stream.function.Function;
 import com.sorcerer.sorcery.iconpack.MainActivity;
 import com.sorcerer.sorcery.iconpack.R;
 import com.sorcerer.sorcery.iconpack.SettingsActivity;
 import com.sorcerer.sorcery.iconpack.settings.about.AboutDialog;
 import com.sorcerer.sorcery.iconpack.settings.general.tab.CustomizeTabsFragment;
 import com.sorcerer.sorcery.iconpack.settings.licenses.ui.OpenSourceLibFragment;
+import com.sorcerer.sorcery.iconpack.ui.callbacks.OnMultiTouchListener;
 import com.sorcerer.sorcery.iconpack.ui.fragments.BasePreferenceFragmentCompat;
-import com.sorcerer.sorcery.iconpack.ui.others.OnMultiTouchListener;
-import com.sorcerer.sorcery.iconpack.ui.theme.DarkTheme;
-import com.sorcerer.sorcery.iconpack.ui.theme.LightTheme;
 import com.sorcerer.sorcery.iconpack.utils.FileUtil;
 import com.sorcerer.sorcery.iconpack.utils.ResourceUtil;
+
+import java.util.Locale;
 
 import io.reactivex.Observable;
 import io.reactivex.ObservableEmitter;
@@ -49,6 +54,7 @@ public class SettingsFragment extends BasePreferenceFragmentCompat {
     private PreferenceScreen mPreferenceScreen;
     private Preference mGeneralCustomizeTabs;
     private Preference mGeneralClearCachePreference;
+    private Preference mGeneralLanguagePreference;
     private SwitchPreference mUiNavBarPreference;
     private PreferenceGroup mDevPreferenceGroup;
     private Preference mAboutAppPreference;
@@ -83,6 +89,38 @@ public class SettingsFragment extends BasePreferenceFragmentCompat {
 
     private void initGeneral() {
         mGeneralClearCachePreference = findPreference("preference_general_clear_cache");
+
+        mGeneralLanguagePreference = findPreference("preference_general_language");
+        if (!TextUtils.isEmpty(mPrefs.language().get())) {
+            mGeneralLanguagePreference.setSummary(mPrefs.language().get());
+        }
+        mGeneralLanguagePreference.setOnPreferenceClickListener(
+                new Preference.OnPreferenceClickListener() {
+                    @Override
+                    public boolean onPreferenceClick(Preference preference) {
+                        Locale[] locales = new Locale[]{
+                                Locale.ENGLISH,
+                                Locale.CHINESE
+                        };
+                        new MaterialDialog.Builder(getContext())
+                                .items(Stream.of(locales).map(new Function<Locale, String>() {
+                                    @Override
+                                    public String apply(Locale locale) {
+                                        return locale.toString();
+                                    }
+                                }).toList())
+                                .itemsCallback(new MaterialDialog.ListCallback() {
+                                    @Override
+                                    public void onSelection(MaterialDialog dialog, View itemView,
+                                                            int position, CharSequence text) {
+                                        mPrefs.language(locales[position].getLanguage());
+                                        restartApp();
+                                    }
+                                })
+                                .build().show();
+                        return true;
+                    }
+                });
 
         mGeneralCustomizeTabs = findPreference("preference_general_customize_tabs");
         mGeneralCustomizeTabs.setOnPreferenceClickListener(
@@ -130,25 +168,8 @@ public class SettingsFragment extends BasePreferenceFragmentCompat {
                     return false;
                 }
                 mChangingTheme = true;
-                if ((Boolean) newValue) {
-                    mThemeManager.setTheme(new DarkTheme());
-                } else {
-                    mThemeManager.setTheme(new LightTheme());
-                }
-                new Handler(Looper.getMainLooper()).postDelayed(() -> {
-                    getActivity().finish();
-                    final Intent intent = new Intent(getContext(), MainActivity.class);
-                    getActivity().startActivity(intent.addFlags(FLAG_ACTIVITY_NO_ANIMATION)
-                            .addFlags(FLAG_ACTIVITY_CLEAR_TOP)
-                    );
-                }, 100);
-//                List<Activity> activityList = App.getInstance().getActivityList();
-//                for (int i = 0; i < activityList.size() - 1; i++) {
-//                    Activity activity = activityList.get(i);
-//                    if (activity instanceof BaseActivity) {
-//                        ((BaseActivity) activity).resetContentView();
-//                    }
-//                }
+                mPrefs.nightMode((Boolean) newValue);
+                restartApp();
                 return true;
             }
         });
@@ -173,6 +194,22 @@ public class SettingsFragment extends BasePreferenceFragmentCompat {
     }
 
     private void initDevOps() {
+        SwitchPreference forceChinesePreference =
+                (SwitchPreference) findPreference("preference_switch_force_chinese");
+        forceChinesePreference.setChecked(mPrefs.language().get().equals("zh"));
+        forceChinesePreference.setOnPreferenceChangeListener(new OnPreferenceChangeListener() {
+            @Override
+            public boolean onPreferenceChange(Preference preference, Object newValue) {
+                if ((Boolean) newValue) {
+                    mPrefs.forceChinese(true);
+                } else {
+                    mPrefs.forceChinese(false);
+                }
+                restartApp();
+                return true;
+            }
+        });
+
         SwitchPreference hideItselfPreference =
                 (SwitchPreference) findPreference("preference_switch_hide_itself");
         hideItselfPreference.setChecked(mPrefs.hideItself().getValue());
@@ -202,7 +239,7 @@ public class SettingsFragment extends BasePreferenceFragmentCompat {
         mAboutAppPreference = findPreference("preference_about_app");
         mAboutAppPreference.setOnPreferenceClickListener(preference -> {
             if (!mPrefs.devOptionsOpened().getValue()) {
-                AboutDialog.INSTANCE.show(getActivity(), new OnMultiTouchListener(5, () -> {
+                AboutDialog.show(getActivity(), new OnMultiTouchListener(5, () -> {
                     Toast.makeText(getContext(), "Dev-options is opened", Toast.LENGTH_SHORT)
                             .show();
                     mPreferenceScreen.addPreference(mDevPreferenceGroup);
@@ -210,7 +247,7 @@ public class SettingsFragment extends BasePreferenceFragmentCompat {
                     mPrefs.devOptionsOpened().setValue(true);
                 }));
             } else {
-                AboutDialog.INSTANCE.show(getActivity());
+                AboutDialog.show(getActivity(), null);
             }
             return true;
         });
@@ -249,5 +286,20 @@ public class SettingsFragment extends BasePreferenceFragmentCompat {
     public void onResume() {
         super.onResume();
         getActivity().setTitle(ResourceUtil.getString(getContext(), R.string.nav_item_settings));
+    }
+
+    private void restartApp() {
+        new Handler(Looper.getMainLooper()).postDelayed(() -> {
+            getActivity().finish();
+            final Intent intent = new Intent(getContext(), MainActivity.class);
+            getActivity().startActivity(intent.addFlags(FLAG_ACTIVITY_NO_ANIMATION)
+                    .addFlags(FLAG_ACTIVITY_CLEAR_TOP)
+            );
+            getActivity().finish();
+            getActivity().overridePendingTransition(
+                    android.R.anim.fade_in,
+                    android.R.anim.fade_out
+            );
+        }, 100);
     }
 }

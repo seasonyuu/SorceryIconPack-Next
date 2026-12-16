@@ -222,6 +222,9 @@
     <string name="preference_apply_xposed_options">选项</string>
     <string name="preference_apply_xposed_clear_nova_cache_summary">如果全局加载无法在Nova启动器上生效, 请尝试清除缓存
     </string>
+    <string name="preference_apply_xposed_clear_pixel_cache">清除Pixel启动器的图标缓存</string>
+    <string name="preference_apply_xposed_clear_pixel_cache_summary">如果全局加载无法在Pixel启动器上生效, 请尝试清除缓存
+    </string>
     <string name="preference_apply_xposed_reboot_summary">重启以生效</string>
     <string name="preference_apply_xposed_reboot">重启设备</string>
     <string name="apply_by_xposed_success_dialog_title">成功</string>
@@ -255,4 +258,7 @@
     <string name="market_search_mail">邮箱</string>
     <string name="feedback_need_mailbox">请先安装邮箱应用</string>
     <string name="icon_request_requested">已申请</string>
+    <string name="apply_by_xposed_not_support_nougat">暂不支持Android 7.0+的Xposed</string>
+    <string name="preference_general_language">语言</string>
+    <string name="apply_by_xposed_refresh_success_toast_content">刷新成功, 重启以生效</string>
 </resources>

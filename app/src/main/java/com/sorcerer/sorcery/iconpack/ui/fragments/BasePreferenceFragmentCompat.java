@@ -5,9 +5,6 @@ import android.support.v7.preference.PreferenceFragmentCompat;
 
 import com.sorcerer.sorcery.iconpack.App;
 import com.sorcerer.sorcery.iconpack.SorceryPrefs;
-import com.sorcerer.sorcery.iconpack.ui.theme.ThemeManager;
-
-import javax.inject.Inject;
 
 /**
  * @description:
@@ -16,16 +13,11 @@ import javax.inject.Inject;
  */
 
 public abstract class BasePreferenceFragmentCompat extends PreferenceFragmentCompat {
-    @Inject
     protected SorceryPrefs mPrefs;
-    @Inject
-    protected ThemeManager mThemeManager;
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
-        App.getInstance().getAppComponent().inject(this);
+        mPrefs = App.getInstance().prefs();
         super.onCreate(savedInstanceState);
     }
-
-
 }

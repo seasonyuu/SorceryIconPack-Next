@@ -20,14 +20,16 @@
     <color name="color_google_plus">#dc493c</color>
     <color name="color_wechat">#09b83e</color>
     <color name="color_alipay">#00a0e9</color>
+    <color name="color_bitcoin">#f7931a</color>
     <color name="color_google_play">#109d58</color>
     <color name="color_github">#333333</color>
     <color name="color_coolapk">#21b960</color>
 
     <color name="dialog_background_scrim">#99000000</color>
 
-    <color name="root_background">@color/palette_grey_100</color>
+    <color name="root_background">@color/md_grey_100</color>
 
+    <color name="transparent">#00000000</color>
 
     <color name="theme_dark_colorPrimary">#282828</color>
     <color name="theme_dark_colorPrimaryDark">#202020</color>

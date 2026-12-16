@@ -1,8 +1,9 @@
 package com.sorcerer.sorcery.iconpack.data.models;
 
 /**
- * @description:
+ * @description: *
  * @author: Sorcerer
+ * *
  * @date: 2016/11/29
  */
 
@@ -14,6 +15,16 @@ public class AppfilterItem {
         mComponent = component;
         mDrawable = drawable;
     }
+
+    public String getPackageName() {
+        String[] split = mComponent.split("/");
+        if (split.length <= 0) {
+            return "";
+        } else {
+            return split[0];
+        }
+    }
+
 
     public String getComponent() {
         return mComponent;
@@ -29,9 +40,5 @@ public class AppfilterItem {
 
     public void setDrawable(String drawable) {
         mDrawable = drawable;
-    }
-
-    public String getPackageName() {
-        return mComponent.split("/")[0];
     }
 }

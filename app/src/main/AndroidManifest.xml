@@ -7,11 +7,11 @@
         xmlns:tools="http://schemas.android.com/tools"
         tools:overrideLibrary="android.support.v14.preference"/>
 
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
     <uses-permission android:name="com.android.vending.BILLING"/>
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
     <uses-permission android:name="android.permission.INTERNET"/>
-    <!-- <uses-permission android:name="android.permission.READ_PHONE_STATE"/> -->
     <uses-permission android:name="android.permission.READ_LOGS"/>
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
@@ -35,19 +35,16 @@
         android:name=".App"
         android:allowBackup="true"
         android:fullBackupContent="true"
-        android:icon="@mipmap/sorcery_icons_spring"
+        android:icon="@mipmap/ic_launcher"
         android:isGame="false"
         android:label="@string/app_name"
         android:largeHeap="true"
         android:resizeableActivity="true"
+        android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="false"
         android:theme="@style/AppTheme"
         tools:replace="android:supportsRtl"
         tools:targetApi="n">
-        <meta-data
-            android:name="com.google.android.apps.nexuslauncher.icons"
-            android:resource="@xml/icons"/>
-
         <activity
             android:name=".MainActivity"
             android:configChanges="keyboardHidden|orientation|screenSize"
@@ -201,7 +198,7 @@
             android:label="@string/nav_item_donate"
             android:theme="@style/SubActivity"/>
         <activity
-            android:name=".AppSelectActivity"
+            android:name=".IconRequestActivity"
             android:exported="true"
             android:label="@string/request"
             android:theme="@style/SubActivity"/>
@@ -211,7 +208,7 @@
             android:theme="@style/SubActivity">
         </activity>
         <activity
-            android:name=".iconShowCase.detail.IconDialogActivity"
+            android:name=".showcase.detail.IconDialogActivity"
             android:launchMode="singleTask"
             android:theme="@style/AppTheme.Dialog"/>
 
@@ -220,7 +217,7 @@
             android:value="true"/>
         <meta-data
             android:name="xposeddescription"
-            android:value="全局加载Sorcery图标包, 勾选并去图标包设置里面打开"/>
+            android:value="全局加载Sorcery图标, 勾选并去'图标包->应用图标->xposed'里面打开\nTo use Sorcery icons systemically, check and apply in 'iconpack->apply->xposed'"/>
         <meta-data
             android:name="xposedminversion"
             android:value="30"/>
@@ -235,10 +232,6 @@
             android:name=".SettingsActivity"
             android:exported="true"
             android:label="@string/nav_item_settings"
-            android:theme="@style/SubActivity"/>
-        <activity
-            android:name=".customWorkshop.CustomWorkshopActivity"
-            android:label="@string/nav_item_custom_workshop"
             android:theme="@style/SubActivity"/>
         <activity
             android:name=".ui.activities.WelcomeActivity"
