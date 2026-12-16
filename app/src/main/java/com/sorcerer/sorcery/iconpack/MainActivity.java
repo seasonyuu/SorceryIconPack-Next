@@ -55,6 +55,7 @@ import static android.view.ViewGroup.LayoutParams.MATCH_PARENT;
  * The first activity with drawer and icon viewpager.
  */
 public class MainActivity extends BaseActivity {
+    static final int REQUEST_SEARCH = 101;
     public static final int REQUEST_ICON_DIALOG = 100;
     private static final boolean ENABLE_GUIDE = false;
     @BindView(R.id.exposedSearchToolbar)
@@ -200,23 +201,6 @@ public class MainActivity extends BaseActivity {
                 .withTextColor(subTextColor)
                 .withName(R.string.nav_item_feedback));
 
-        if (BuildConfig.DEBUG) {
-            mDrawer.addItemAtPosition(new PrimaryDrawerItem()
-                    .withSetSelected(false)
-                    .withSelectable(false)
-                    .withTag("custom")
-                    .withIcon(new IconicsDrawable(this, GoogleMaterial.Icon.gmd_create)
-                            .color(iconColor).sizeDp(iconSize))
-                    .withTextColor(textColor)
-                    .withName(R.string.nav_item_custom_workshop), 1);
-            mDrawer.addItem(new PrimaryDrawerItem()
-                    .withSetSelected(false)
-                    .withSelectable(false)
-                    .withTag("test")
-                    .withTextColor(subTextColor)
-                    .withName("Test"));
-        }
-
         mDrawer.setOnDrawerItemClickListener((view, position, drawerItem) -> {
             if (drawerItem.getTag().equals("apply")) {
                 mNavigator.toAppleActivity();
@@ -235,9 +219,6 @@ public class MainActivity extends BaseActivity {
             }
             if (drawerItem.getTag().equals("suggest")) {
                 showFeedbackOptionPanel();
-            }
-            if (drawerItem.getTag().equals("test")) {
-                mNavigator.toTestActivity();
             }
             new Handler().post(this::closeDrawer);
             return false;
@@ -376,6 +357,15 @@ public class MainActivity extends BaseActivity {
         }
 //        var builder = BottomSheetDialogBuilder(this)
 //        builder.build().show()
+    }
+
+    @Override
+    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        super.onActivityResult(requestCode, resultCode, data);
+        if (requestCode == REQUEST_SEARCH && resultCode == RESULT_OK && data != null) {
+            int icon = data.getIntExtra("icon res", 0);
+            if (icon != 0) onReturnCustomPickerRes(icon);
+        }
     }
 
     public void onReturnCustomPickerRes(int res) {

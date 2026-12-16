@@ -6,10 +6,6 @@ import android.content.Context;
 import android.content.Intent;
 import android.net.Uri;
 
-import com.sorcerer.sorcery.iconpack.test.TestActivity;
-
-import rx_activity_result2.RxActivityResult;
-
 
 /**
  * @description: *
@@ -63,14 +59,10 @@ public class Navigator {
     public void toSearch() {
         if (mActivity instanceof MainActivity) {
             MainActivity mainActivity = (MainActivity) mActivity;
-            RxActivityResult.on(mActivity)
-                    .startIntent(new Intent(mActivity, SearchActivity.class)
-                            .addFlags(Intent.FLAG_ACTIVITY_NO_ANIMATION)
-                            .putExtra("custom picker", mainActivity.isCustomPicker()))
-                    .filter(activityResult -> activityResult.data() != null)
-                    .subscribe(result -> mainActivity.onReturnCustomPickerRes(
-                            result.data().getIntExtra("icon res", 0))
-                    );
+            mainActivity.startActivityForResult(new Intent(mActivity, SearchActivity.class)
+                    .addFlags(Intent.FLAG_ACTIVITY_NO_ANIMATION)
+                    .putExtra("custom picker", mainActivity.isCustomPicker()),
+                    MainActivity.REQUEST_SEARCH);
         } else {
             mActivity.startActivity(new Intent(mActivity, SearchActivity.class)
                     .addFlags(Intent.FLAG_ACTIVITY_NO_ANIMATION));
@@ -95,11 +87,6 @@ public class Navigator {
 
     void toSettingsActivity() {
         mainActivityShift(SettingsActivity.class);
-    }
-
-    void toTestActivity() {
-        Intent intent = new Intent(mActivity, TestActivity.class);
-        mActivity.startActivity(intent);
     }
 
     private void mainActivityShift(Class<?> cls) {
