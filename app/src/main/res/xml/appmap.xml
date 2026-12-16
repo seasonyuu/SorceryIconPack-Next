@@ -3,7 +3,7 @@
 
     <!-- Contacts App -->
     <item
-        name="people"
+        name="contacts"
         class="com.android.contacts.DialtactsContactsEntryActivity"/>
 
 </appmap>
