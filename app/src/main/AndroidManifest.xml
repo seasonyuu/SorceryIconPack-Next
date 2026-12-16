@@ -1,55 +1,21 @@
-<?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-          xmlns:tools="http://schemas.android.com/tools">
-
-    <uses-sdk
-        xmlns:tools="http://schemas.android.com/tools"
-        tools:overrideLibrary="android.support.v14.preference"/>
-
-    <uses-permission android:name="android.permission.WAKE_LOCK"/>
-    <uses-permission android:name="com.android.vending.BILLING"/>
-    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
-    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
-    <uses-permission android:name="android.permission.INTERNET"/>
-    <uses-permission android:name="android.permission.READ_LOGS"/>
-    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
-    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
-    <uses-permission android:name="android.permission.VIBRATE"/>
-    <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT"/>
-    <uses-permission android:name="com.android.launcher.permission.UNINSTALL_SHORTCUT"/>
-
-    <uses-feature
-        android:name="android.hardware.telephony"
-        android:required="false"/>
-
-    <supports-screens
-        android:anyDensity="true"
-        android:largeScreens="true"
-        android:normalScreens="true"
-        android:resizeable="true"
-        android:smallScreens="true"
-        android:xlargeScreens="true"/>
-
-    <application
-        android:name=".App"
-        android:allowBackup="true"
-        android:fullBackupContent="true"
-        android:icon="@mipmap/ic_launcher"
-        android:isGame="false"
-        android:label="@string/app_name"
-        android:largeHeap="true"
-        android:resizeableActivity="true"
-        android:roundIcon="@mipmap/ic_launcher_round"
-        android:supportsRtl="false"
-        android:theme="@style/AppTheme"
-        tools:replace="android:supportsRtl"
-        tools:targetApi="n">
-        <activity
-            android:name=".MainActivity"
-            android:configChanges="keyboardHidden|orientation|screenSize"
-            android:exported="true"
-            android:label="@string/app_name"
-            android:theme="@style/AppTheme.MainActivity">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+            <category android:name="android.intent.category.LAUNCHER"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+            <category android:name="android.intent.category.HOME"/>
+        </intent>
+    </queries>
+    <application android:label="@string/app_name" android:theme="@style/AppTheme"
+        android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true" android:allowBackup="false">
+        <service android:name="androidx.appcompat.app.AppLocalesMetadataHolderService" android:enabled="false" android:exported="false">
+            <meta-data android:name="autoStoreLocales" android:value="true"/>
+        </service>
+        <activity android:name=".MainActivity" android:exported="true" android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
 
@@ -172,98 +138,6 @@
                 <category android:name="android.intent.category.DEFAULT"/>
             </intent-filter>
 
-            <!-- <intent-filter> -->
-            <!-- <action android:name="android.intent.action.PICK"/> -->
-            <!-- <action android:name="android.intent.action.GET_CONTENT"/> -->
-
-
-            <!-- <category android:name="android.intent.category.OPENABLE"/> -->
-            <!-- <category android:name="android.intent.category.DEFAULT"/> -->
-
-
-            <!-- <data android:mimeType="image/*"/> -->
-            <!-- </intent-filter> -->
-
-            <meta-data
-                android:name="android.app.shortcuts"
-                android:resource="@xml/shortcuts"/>
         </activity>
-        <activity
-            android:name=".ApplyActivity"
-            android:label="@string/nav_item_apply"
-            android:theme="@style/SubActivity"/>
-        <activity
-            android:name=".DonateActivity"
-            android:label="@string/nav_item_donate"
-            android:theme="@style/SubActivity"/>
-        <activity
-            android:name=".IconRequestActivity"
-            android:exported="true"
-            android:label="@string/request"
-            android:theme="@style/SubActivity"/>
-        <activity
-            android:name=".HelpActivity"
-            android:label="@string/nav_item_help"
-            android:theme="@style/SubActivity">
-        </activity>
-        <activity
-            android:name=".showcase.detail.IconDialogActivity"
-            android:launchMode="singleTask"
-            android:theme="@style/AppTheme.Dialog"/>
-
-        <meta-data
-            android:name="xposedmodule"
-            android:value="true"/>
-        <meta-data
-            android:name="xposeddescription"
-            android:value="全局加载Sorcery图标, 勾选并去'图标包->应用图标->xposed'里面打开\nTo use Sorcery icons systemically, check and apply in 'iconpack->apply->xposed'"/>
-        <meta-data
-            android:name="xposedminversion"
-            android:value="30"/>
-
-        <activity
-            android:name=".SearchActivity"
-            android:configChanges="keyboardHidden|orientation|screenSize"
-            android:theme="@style/SearchActivity"
-            android:windowSoftInputMode="adjustResize|stateHidden">
-        </activity>
-        <activity
-            android:name=".SettingsActivity"
-            android:exported="true"
-            android:label="@string/nav_item_settings"
-            android:theme="@style/SubActivity"/>
-        <activity
-            android:name=".ui.activities.WelcomeActivity"
-            android:theme="@style/AppTheme"/>
-        <activity
-            android:name=".shortcuts.AppShortcutsReceiverActivity"
-            android:launchMode="singleInstance"
-            android:theme="@style/Theme.AppCompat.Translucent"/>
-        <activity
-            android:name=".apply.database.pixel.PixelApplyProgressActivity"
-            android:theme="@style/AppTheme.Dialog.NoScrim"/>
-        <activity
-            android:name=".apply.database.smartisan.SmartisanApplyProgressActivity"
-            android:theme="@style/AppTheme.Dialog.NoScrim"/>
-        <activity
-            android:name=".apply.database.googleNow.GoogleNowApplyProgressActivity"
-            android:theme="@style/AppTheme.Dialog.NoScrim"/>
-        <activity
-            android:name=".apply.database.pixel.PixelApplySingleInstanceProgressActivity"
-            android:launchMode="singleInstance"
-            android:theme="@style/AppTheme.Dialog.NoScrim"/>
-
-        <receiver android:name=".receivers.PackageReceiver">
-            <intent-filter>
-                <action android:name="android.intent.action.PACKAGE_INSTALL"/>
-                <action android:name="android.intent.action.PACKAGE_ADDED"/>
-                <action android:name="android.intent.action.PACKAGE_REMOVED"/>
-                <action android:name="android.intent.action.PACKAGE_REPLACED"/>
-
-                <data android:scheme="package"/>
-            </intent-filter>
-        </receiver>
-
     </application>
-
 </manifest>
