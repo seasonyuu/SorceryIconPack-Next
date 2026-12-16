@@ -23,7 +23,7 @@ device "$serial" install -r "$dir/probe.apk"
 run=$(date +%s)-$$
 device "$serial" shell am start -S -W -n local.sorc.probe/.Probe --es run "$run"
 # Locate a labeled cell instead of assuming a particular form factor.
-for i in {1..5}; do
+for _ in {1..5}; do
     device "$serial" shell uiautomator dump /data/local/tmp/next-picker.xml >/dev/null || continue
     tap=$(device "$serial" exec-out cat /data/local/tmp/next-picker.xml | python3 -c '
 import re,sys,xml.etree.ElementTree as et
