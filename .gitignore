@@ -26,3 +26,4 @@ app/src/main/jniLibs/
 *.keystore
 *.p12
 *.idsig
+.kotlin/

@@ -12,3 +12,22 @@ tasks.register('importLegacyIcons', JavaExec) {
     mainClass = 'ImportKt'
     args rootProject.file('app/release/app-release.apk'), layout.buildDirectory.dir('imported').get().asFile
 }
+
+def versionProps = new Properties()
+rootProject.file('app/version.properties').withInputStream { versionProps.load(it) }
+def icons = rootProject.file('icons')
+def generated = layout.buildDirectory.dir('generated/icons')
+['validateIcons', 'iconReport', 'generateIcons'].each { taskName ->
+    tasks.register(taskName, JavaExec) {
+        group = 'icons'
+        classpath = sourceSets.main.runtimeClasspath
+        mainClass = 'CatalogKt'
+        inputs.dir icons
+        inputs.property 'releaseName', versionProps.VERSION_NAME
+        args icons, versionProps.VERSION_NAME
+        if (taskName == 'generateIcons') {
+            outputs.dir generated
+            args generated.get().asFile
+        }
+    }
+}

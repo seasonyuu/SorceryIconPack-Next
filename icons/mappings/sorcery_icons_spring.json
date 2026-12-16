@@ -1,8 +1,12 @@
 {
-  "name": "Sorcery icons spring",
+  "name": "Sorcery Icons Next",
   "components": [
     "com.sorcerer.sorcery.iconpack/com.sorcerer.sorcery.iconpack.MainActivity",
     "com.sorcerer.sorcery.iconpack/com.sorcerer.sorcery.iconpack.ui.activities.MainActivity",
-    "com.sorcerer.sorcery.iconpack/com.squareup.leakcanary.internal.DisplayLeakActivity"
+    "com.sorcerer.sorcery.iconpack/com.squareup.leakcanary.internal.DisplayLeakActivity",
+    "io.github.seasonyuu.sorceryiconpack/com.sorcerer.sorcery.iconpack.MainActivity"
+  ],
+  "aliases": [
+    "魔法图标"
   ]
 }

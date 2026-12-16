@@ -2,5 +2,8 @@
   "name": "Alipay",
   "components": [
     "com.eg.android.AlipayGphone/com.eg.android.AlipayGphone.AlipayLogin"
+  ],
+  "aliases": [
+    "支付宝"
   ]
 }
