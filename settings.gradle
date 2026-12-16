@@ -1,2 +1,12 @@
-pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+pluginManagement {
+    repositories {
+        google()
+        // Shared hosted runners can hit Maven Central rate limits.
+        if (System.getenv('GITHUB_ACTIONS') == 'true') {
+            maven { url = 'https://maven-central.storage-download.googleapis.com/maven2/' }
+        }
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
 include ':app', ':packtools'
