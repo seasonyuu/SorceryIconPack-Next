@@ -141,6 +141,7 @@ class MainActivity : AppCompatActivity() {
     private fun menu() {
         val popup = PopupMenu(this, ui.more)
         fun item(title: Int, action: () -> Unit) = popup.menu.add(title).setOnMenuItemClickListener { action(); true }
+        if (!picker) item(R.string.request) { startActivity(Intent(this, IconRequestActivity::class.java)) }
         item(R.string.theme) {
             val modes = intArrayOf(-1, 1, 2)
             AlertDialog.Builder(this).setTitle(R.string.theme)

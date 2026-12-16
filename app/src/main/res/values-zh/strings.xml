@@ -25,4 +25,12 @@
     <string name="no_browser">没有可打开此链接的应用。</string>
     <string name="alternate">可手动选择的图标</string>
     <string name="close">关闭</string>
+    <string name="request">申请图标</string>
+    <string name="request_hint">勾选需要适配的应用，预览桌面组件信息。不会自动上传。</string>
+    <string name="preview">预览所选信息</string>
+    <string name="copy">复制</string>
+    <string name="copied">已复制到剪贴板</string>
+    <string name="open_issue">打开 GitHub</string>
+    <string name="request_review">请先检查内容。复制后自行粘贴到公开的 GitHub 申请表中。</string>
+    <string name="covered">所有可见应用均已适配。</string>
 </resources>

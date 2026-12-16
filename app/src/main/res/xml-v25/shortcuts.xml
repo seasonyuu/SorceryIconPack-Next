@@ -1,0 +1,8 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="request" android:icon="@mipmap/ic_launcher_round"
+        android:shortcutShortLabel="@string/request">
+        <intent android:action="android.intent.action.VIEW"
+            android:targetPackage="io.github.seasonyuu.sorceryiconpack"
+            android:targetClass="com.sorcerer.sorcery.iconpack.IconRequestActivity"/>
+    </shortcut>
+</shortcuts>

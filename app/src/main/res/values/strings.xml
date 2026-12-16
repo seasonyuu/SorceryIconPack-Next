@@ -26,4 +26,12 @@
     <string name="no_browser">No app can open this link.</string>
     <string name="alternate">Manual picker icon</string>
     <string name="close">Close</string>
+    <string name="request">Request icons</string>
+    <string name="request_hint">Select apps to preview their launcher information. Nothing is uploaded automatically.</string>
+    <string name="preview">Preview selection</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied to clipboard</string>
+    <string name="open_issue">Open GitHub</string>
+    <string name="request_review">Review before sharing. Copy the text and paste it in the public GitHub issue form.</string>
+    <string name="covered">All visible apps have icons.</string>
 </resources>
