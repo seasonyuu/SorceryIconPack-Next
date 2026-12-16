@@ -44,7 +44,6 @@ public class CoolapkClient {
 
                     Timber.d(request.header("User-Agent"));
                     Timber.d(request.header("X-Sdk-Locale"));
-                    Timber.d(request.header("X-App-Token"));
 
                     return chain.proceed(request);
                 }).build())
@@ -66,14 +65,17 @@ public class CoolapkClient {
     }
 
     public Observable<CoolapkSearchResult> search(String q, int page) {
+        if (!AuthUtils.AVAILABLE) return Observable.empty();
         return mService.search(q, page);
     }
 
     public Observable<CoolapkSearchResult> search(String q) {
+        if (!AuthUtils.AVAILABLE) return Observable.empty();
         return mService.search(q);
     }
 
     public Observable<AppDisplayInfo> getAppDisplayInfo(String packageName) {
+        if (!AuthUtils.AVAILABLE) return Observable.just(new AppDisplayInfo());
         return mService.getAppDetail(packageName)
                 .map(coolapkAppDetail -> {
                     AppDisplayInfo info = new AppDisplayInfo();
@@ -94,6 +96,7 @@ public class CoolapkClient {
     }
 
     public Observable<String> getAppName(String packageName) {
+        if (!AuthUtils.AVAILABLE) return Observable.just("");
         return mService.getAppDetail(packageName)
                 .map(coolapkAppDetail -> {
                     if (coolapkAppDetail.getStatus() != 0 || coolapkAppDetail.getData() == null) {

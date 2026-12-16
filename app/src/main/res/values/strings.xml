@@ -369,4 +369,5 @@
     <string name="feedback_template_suggest" translatable="false">SUGGEST</string>
     <string name="feedback_template_need_icon" translatable="false">NEED iCON</string>
     <string name="feedback_template_dislike_icon" translatable="false">DISLIKE ICON</string>
+    <string name="icon_request_unavailable">Icon requests are unavailable in this build.</string>
 </resources>

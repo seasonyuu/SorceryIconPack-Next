@@ -89,7 +89,7 @@ public class MainActivity extends BaseActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        if (!BuildConfig.DEBUG) {
+        if (!BuildConfig.DEBUG && !BuildConfig.LEANCLOUD_ID.isEmpty() && !BuildConfig.LEANCLOUD_KEY.isEmpty()) {
             new AvosStatisticManager(this).post();
         }
 
