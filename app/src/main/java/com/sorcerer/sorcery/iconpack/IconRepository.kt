@@ -20,6 +20,9 @@ data class Icon(
 }
 
 data class LaunchEntry(val name: String, val component: String) {
+    fun requestText(version: String?): String = listOf(name, pkg, component, version ?: "-")
+        .joinToString("\n") { "    " + it.replace(Regex("[\\r\\n]+"), " ") }
+
     val pkg get() = component.substringBefore('/')
 }
 
