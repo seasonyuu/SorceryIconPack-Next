@@ -3,7 +3,6 @@ package com.sorcerer.sorcery.iconpack.apply.database.pixel;
 import android.os.Bundle;
 import android.os.Handler;
 import android.support.v14.preference.SwitchPreference;
-import android.support.v7.preference.PreferenceManager;
 import android.support.v7.preference.PreferenceScreen;
 import android.widget.Toast;
 
@@ -65,7 +64,7 @@ public class PixelSkipFragment extends ProgressFragment implements IOnBackFragme
 
         @Override
         public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
-            mPreferenceScreen = new PreferenceManager(getContext())
+            mPreferenceScreen = getPreferenceManager()
                     .createPreferenceScreen(getContext());
             setPreferenceScreen(mPreferenceScreen);
         }

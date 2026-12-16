@@ -312,6 +312,7 @@
     <string name="apply_by_xposed_success_dialog_negative">Later</string>
     <string name="apply_by_xposed_success_dialog_positive">Reboot</string>
     <string name="apply_by_xposed_no_xposed">Need Xposed framework.</string>
+    <string name="apply_by_xposed_not_support_nougat">Xposed on Android 7.0 and later is not supported.</string>
 
     <string name="preference_apply_xposed_clear_cahce">Clear cache</string>
 
