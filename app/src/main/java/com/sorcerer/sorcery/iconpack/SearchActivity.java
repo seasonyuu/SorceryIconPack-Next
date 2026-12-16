@@ -341,20 +341,17 @@ public class SearchActivity extends BaseActivity {
                 RxView.clicks(holder.itemView)
                         .filter(click -> !sLock)
                         .subscribe(click -> {
-                            sLock = true;
-                            new Handler().postDelayed(() -> sLock = false, 1000);
+                            int index = holder.getAdapterPosition();
+                            if (index == RecyclerView.NO_POSITION || index >= mShowList.size()) return;
+                            IconBean icon = mShowList.get(index);
                             if (mCustomPicker) {
-                                holder.itemView.setOnClickListener(view -> {
-                                    mActivity.setResult(Activity.RESULT_OK,
-                                            new Intent().putExtra("icon res",
-                                                    mShowList.get(holder.getAdapterPosition())
-                                                            .getRes()));
-                                    mActivity.finish();
-                                });
+                                mActivity.setResult(Activity.RESULT_OK,
+                                        new Intent().putExtra("icon res", icon.getRes()));
+                                mActivity.finish();
                             } else {
-                                showIconDialog(
-                                        holder.icon,
-                                        mShowList.get(holder.getAdapterPosition()));
+                                sLock = true;
+                                new Handler().postDelayed(() -> sLock = false, 1000);
+                                showIconDialog(holder.icon, icon);
                             }
                         }, Timber::e);
             }
