@@ -1,0 +1,7 @@
+{
+  "name": "Ilike cartoon",
+  "components": [
+    "com.ilike.cartoon/com.ilike.cartoon.activities.LogoActivity",
+    "com.ilike.cartoon/com.qihoo.util.StartActivity"
+  ]
+}

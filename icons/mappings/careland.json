@@ -1,0 +1,6 @@
+{
+  "name": "Careland",
+  "components": [
+    "cld.navi.mainframe/com.cld.cm.launch.activity.NaviOneActivity"
+  ]
+}

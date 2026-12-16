@@ -1,0 +1,6 @@
+{
+  "name": "Funny tools video",
+  "components": [
+    "com.funny.tools.video/com.funny.tools.video.activity.LaunchActivity"
+  ]
+}

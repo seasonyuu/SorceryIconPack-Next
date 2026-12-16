@@ -1,0 +1,6 @@
+{
+  "name": "Hooked",
+  "components": [
+    "tv.telepathic.hooked/tv.telepathic.hooked.activities.SplashActivity"
+  ]
+}

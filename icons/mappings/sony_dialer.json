@@ -1,0 +1,7 @@
+{
+  "name": "Sony dialer",
+  "components": [
+    "com.sonyericsson.android.socialphonebook/com.sonyericsson.android.socialphonebook.DialerEntryActivity",
+    "com.sonymobile.android.dialer/com.android.dialer.DialtactsActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Cilikanpian",
+  "components": [
+    "com.appshenqi.cilikanpian/com.appshenqi.cilikanpian.ui.activity.WelcomeActivity",
+    "com.appshenqi.cilikanpian/com.qihoo.util.StartActivity"
+  ]
+}

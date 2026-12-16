@@ -1,0 +1,7 @@
+{
+  "name": "Tencent qzone",
+  "components": [
+    "com.qzone/com.tencent.sc.activity.RomQzoneSplashActivity",
+    "com.qzone/com.tencent.sc.activity.SplashActivity"
+  ]
+}

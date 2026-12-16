@@ -1,0 +1,6 @@
+{
+  "name": "Gamecores",
+  "components": [
+    "me.tangke.gamecores/me.tangke.gamecores.ui.activity.SplashActivity"
+  ]
+}

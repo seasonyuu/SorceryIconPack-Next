@@ -1,0 +1,6 @@
+{
+  "name": "Designer tools",
+  "components": [
+    "com.scheffsblend.designertools/org.cyanogenmod.designertools.ui.DesignerToolsActivity"
+  ]
+}

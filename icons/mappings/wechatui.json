@@ -1,0 +1,6 @@
+{
+  "name": "Wechatui",
+  "components": [
+    "ce.hesh.wechatUI/ce.hesh.wechatUI.SettingsActivityLauncher"
+  ]
+}

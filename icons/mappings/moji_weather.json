@@ -1,0 +1,9 @@
+{
+  "name": "Moji weather",
+  "components": [
+    "com.moji.mjweather/com.moji.mjweather.CSplashScreen",
+    "com.moji.mjweather/com.moji.mjweather.LauncherActivity",
+    "com.moji.mjweather/com.moji.mjweather.LuncherActivity",
+    "com.moji.mjweather/com.qihoo.util.StartActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Game virtua tennis",
+  "components": [
+    "jp.co.sega.vtc/jp.co.sega.vtc.DownloadManager"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Air matters",
+  "components": [
+    "com.freshideas.airindex/com.freshideas.airindex.AIMainActivity",
+    "com.freshideas.airindex/com.freshideas.airindex.MainActivity"
+  ]
+}

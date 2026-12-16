@@ -1,0 +1,6 @@
+{
+  "name": "Google chrome dev",
+  "components": [
+    "com.chrome.dev/com.google.android.apps.chrome.Main"
+  ]
+}

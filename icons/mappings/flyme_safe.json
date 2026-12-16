@@ -1,0 +1,7 @@
+{
+  "name": "Flyme safe",
+  "components": [
+    "com.meizu.safe/com.meizu.safe.SecurityCenterActivity",
+    "com.meizu.safe/com.meizu.safe.SecurityMainActivity"
+  ]
+}

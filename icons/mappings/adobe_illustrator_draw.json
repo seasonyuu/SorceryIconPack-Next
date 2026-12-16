@@ -1,0 +1,6 @@
+{
+  "name": "Adobe illustrator draw",
+  "components": [
+    "com.adobe.creativeapps.draw/com.adobe.creativeapps.draw.activity.SplashActivity"
+  ]
+}

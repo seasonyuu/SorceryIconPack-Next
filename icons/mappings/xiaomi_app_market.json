@@ -1,0 +1,9 @@
+{
+  "name": "Xiaomi app market",
+  "components": [
+    "com.miui.supermarket/xiaomi",
+    "com.xiaomi.market/com.xiaomi.market.ui.JoinActivity",
+    "com.xiaomi.market/com.xiaomi.market.ui.MainTabActivity",
+    "com.xiaomi.market/com.xiaomi.market.ui.MarketTabActivity"
+  ]
+}

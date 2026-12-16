@@ -1,0 +1,6 @@
+{
+  "name": "Zol",
+  "components": [
+    "com.zol.android/com.zol.android.ui.FirstActivity"
+  ]
+}

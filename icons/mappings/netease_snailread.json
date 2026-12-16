@@ -1,0 +1,7 @@
+{
+  "name": "Netease snailread",
+  "components": [
+    "com.netease.snailread/com.netease.snailread.activity.SplashActivity",
+    "com.netease.snailread/com.qihoo.util.StartActivity"
+  ]
+}

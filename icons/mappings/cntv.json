@@ -1,0 +1,7 @@
+{
+  "name": "Cntv",
+  "components": [
+    "cn.cntv/cn.cntv.activity.LogoActivity",
+    "cn.cntv/cn.cntv.ui.activity.SplashActivity"
+  ]
+}

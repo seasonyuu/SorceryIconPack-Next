@@ -1,0 +1,7 @@
+{
+  "name": "Ali taobao alliance",
+  "components": [
+    "com.alimama.moon/com.alimama.moon.ui.MainTabActivity",
+    "com.alimama.moon/com.alimama.moon.ui.WizardActivity"
+  ]
+}

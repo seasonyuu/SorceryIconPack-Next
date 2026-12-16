@@ -1,0 +1,6 @@
+{
+  "name": "Flyme ebook",
+  "components": [
+    "com.meizu.media.ebook/com.meizu.media.ebook.EBookActivity"
+  ]
+}

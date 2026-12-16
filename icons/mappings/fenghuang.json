@@ -1,0 +1,6 @@
+{
+  "name": "Fenghuang",
+  "components": [
+    "com.ifeng.news2/com.ifeng.news2.activity.SplashActivity"
+  ]
+}

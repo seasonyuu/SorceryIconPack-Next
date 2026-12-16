@@ -1,0 +1,6 @@
+{
+  "name": "Arrow launcher",
+  "components": [
+    "com.microsoft.launcher/com.microsoft.launcher.EntryActivity"
+  ]
+}

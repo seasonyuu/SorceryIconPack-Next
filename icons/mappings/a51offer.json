@@ -1,0 +1,6 @@
+{
+  "name": "A51offer",
+  "components": [
+    "com.horizon.offer/com.horizon.offer.splash.SplashActivity"
+  ]
+}

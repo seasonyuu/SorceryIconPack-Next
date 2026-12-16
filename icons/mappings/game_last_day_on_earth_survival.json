@@ -1,0 +1,11 @@
+{
+  "name": "Game last day on earth survival",
+  "components": [
+    "zombie.survival.craft.z/com.aiwu.Splash",
+    "zombie.survival.craft.z/com.stub.plugin.Stub01",
+    "zombie.survival.craft.z/com.tencent.mobileqq.openpay.v1.e.ccccc",
+    "zombie.survival.craft.z/com.unity3d.player.UnityPlayerActivity",
+    "zombie.survival.craft.z/ru.kefirgames.permissions.MainActivity",
+    "zombie.survival.craft.z/ru.kv3dunityext.permissions.MainActivity"
+  ]
+}

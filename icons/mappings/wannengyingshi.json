@@ -1,0 +1,6 @@
+{
+  "name": "Wannengyingshi",
+  "components": [
+    "com.omnivideo.video/com.omnivideo.video.activity.CoverActivity"
+  ]
+}

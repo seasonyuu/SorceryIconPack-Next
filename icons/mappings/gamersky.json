@@ -1,0 +1,6 @@
+{
+  "name": "Gamersky",
+  "components": [
+    "com.gamersky/com.gamersky.ui.WelcomeActivity"
+  ]
+}

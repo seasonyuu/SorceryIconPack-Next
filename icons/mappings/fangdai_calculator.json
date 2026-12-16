@@ -1,0 +1,7 @@
+{
+  "name": "Fangdai calculator",
+  "components": [
+    "org.zcb.calculator/com.qihoo.util.StartActivity",
+    "org.zcb.calculator/org.zcb.calculator.activity.SplashActivity"
+  ]
+}

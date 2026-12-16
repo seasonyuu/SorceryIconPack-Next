@@ -1,0 +1,10 @@
+{
+  "name": "Ifont",
+  "components": [
+    "com.kapp.ifont.donate/com.kapp.ifont.FontTabActivity",
+    "com.kapp.ifont.donate/com.kapp.ifont.ui.HomeActivity",
+    "com.kapp.ifont.donate/com.kapp.ifont.ui.SplashScreenActivity",
+    "com.kapp.ifont/com.kapp.ifont.ui.HomeActivity",
+    "com.kapp.ifont/com.kapp.ifont.ui.SplashScreenActivity"
+  ]
+}

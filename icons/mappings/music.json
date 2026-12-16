@@ -1,0 +1,10 @@
+{
+  "name": "Music",
+  "components": [
+    "com.android.music/com.android.music.MusicBrowserActivity",
+    "com.android.music/com.android.music.MusicScanResultActivity",
+    "com.android.music/com.android.music.activitymanagement.TopLevelActivity",
+    "com.android.music/com.android.music.ui.MusicBrowserActivity",
+    "com.cyanogenmod.eleven/com.cyanogenmod.eleven.ui.activities.HomeActivity"
+  ]
+}

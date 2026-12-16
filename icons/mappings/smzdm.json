@@ -1,0 +1,6 @@
+{
+  "name": "Smzdm",
+  "components": [
+    "com.smzdm.client.android/com.smzdm.client.android.activity.WelComeActivity"
+  ]
+}

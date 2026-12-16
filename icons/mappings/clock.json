@@ -1,0 +1,14 @@
+{
+  "name": "Clock",
+  "components": [
+    "com.android.alarmclock/com.android.alarmclock.AlarmClock",
+    "com.android.alarmclock/com.android.deskclock.DeskClock",
+    "com.android.deskclock/com.android.deskclock.AlarmClock",
+    "com.android.deskclock/com.android.deskclock.AlarmsMainActivity",
+    "com.android.deskclock/com.android.deskclock.DeskClock",
+    "com.android.deskclock/com.android.deskclock.DeskClockMainActivity",
+    "com.android.deskclock/com.android.deskclock.DeskClockTabActivity",
+    "com.google.android.deskclock/com.android.deskclock.DeskClock",
+    "com.motorola.blur/com.motorola.blur.alarmclock.AlarmClock"
+  ]
+}

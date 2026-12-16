@@ -1,0 +1,7 @@
+{
+  "name": "Appchina yingyonghui market",
+  "components": [
+    "com.yingyonghui.market/com.yingyonghui.market.activity.ActivitySplash",
+    "com.yingyonghui.market/com.yingyonghui.market.activity.SplashActivity"
+  ]
+}

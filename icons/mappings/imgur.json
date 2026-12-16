@@ -1,0 +1,6 @@
+{
+  "name": "Imgur",
+  "components": [
+    "com.imgur.mobile/com.imgur.mobile.Launcher"
+  ]
+}

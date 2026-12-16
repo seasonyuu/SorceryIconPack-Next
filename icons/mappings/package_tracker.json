@@ -1,0 +1,6 @@
+{
+  "name": "Package tracker",
+  "components": [
+    "info.papdt.express.helper/info.papdt.express.helper.EntryActivity"
+  ]
+}

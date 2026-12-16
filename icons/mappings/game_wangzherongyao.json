@@ -1,0 +1,8 @@
+{
+  "name": "Game wangzherongyao",
+  "components": [
+    "com.tencent.tmgp.sgame/com.putaolab.ptsdk.activity.PTMainActivity",
+    "com.tencent.tmgp.sgame/com.tencent.tmgp.sgame.SGameActivity",
+    "com.tencent.tmgp.sgame_cm/com.tencent.tmgp.sgame.SGameActivity"
+  ]
+}

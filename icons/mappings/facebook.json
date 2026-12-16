@@ -1,0 +1,6 @@
+{
+  "name": "Facebook",
+  "components": [
+    "com.facebook.katana/com.facebook.katana.LoginActivity"
+  ]
+}

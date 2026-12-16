@@ -1,0 +1,8 @@
+{
+  "name": "Meiyanxiangji",
+  "components": [
+    "com.meitu.meiyancamera/com.meitu.meiyancamera.HomeActivity",
+    "com.meitu.meiyancamera/com.meitu.meiyancamera.MyxjActivity",
+    "com.meitu.meiyancamera/com.qihoo.util.StartActivity"
+  ]
+}

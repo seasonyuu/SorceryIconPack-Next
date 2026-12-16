@@ -1,0 +1,6 @@
+{
+  "name": "Day one",
+  "components": [
+    "com.dayoneapp.dayone/com.dayoneapp.dayone.main.SplashActivity"
+  ]
+}

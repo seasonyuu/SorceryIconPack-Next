@@ -1,0 +1,6 @@
+{
+  "name": "Google photo scan",
+  "components": [
+    "com.google.android.apps.photos.scanner/com.google.android.apps.photos.scanner.home.HomeActivity"
+  ]
+}

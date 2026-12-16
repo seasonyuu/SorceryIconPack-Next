@@ -1,0 +1,9 @@
+{
+  "name": "Shayu videoplay",
+  "components": [
+    "com.kevin.videoplay/com.kevin.videoplay.module.common.SplashActivity",
+    "com.kevin.videoplay/com.kevin.videoplay.ui.TransitionActivity",
+    "com.kevin.videoplay/com.qihoo.util.StartActivity",
+    "com.kevin.videoplay/com.stub.plugin.Stub01"
+  ]
+}

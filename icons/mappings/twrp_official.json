@@ -1,0 +1,7 @@
+{
+  "name": "Twrp official",
+  "components": [
+    "me.twrp.twrpapp/me.twrp.officialtwrpapp.MainActivity",
+    "me.twrp.twrpapp/me.twrp.officialtwrpapp.activities.MainActivity"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Xiaomi fit",
+  "components": [
+    "com.coderstory.miui_toolkit/com.coderstory.miui_toolkit.Activity.SplashActivity",
+    "com.coderstory.miui_toolkit/com.coderstory.miui_toolkit.MainActivity-Alias",
+    "com.coderstory.miui_toolkit/com.coderstory.miui_toolkit.SplashActivity",
+    "com.xiaomi.hm.health/cn.com.smartdevices.bracelet.activity.StartUpActivity",
+    "com.xiaomi.hm.health/com.xiaomi.hm.health.activity.StartUpActivity"
+  ]
+}

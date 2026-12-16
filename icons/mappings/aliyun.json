@@ -1,0 +1,6 @@
+{
+  "name": "Aliyun",
+  "components": [
+    "com.alibaba.aliyun/com.alibaba.aliyun.biz.login.WelcomeActivity"
+  ]
+}

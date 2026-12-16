@@ -1,0 +1,12 @@
+{
+  "name": "Game asphalt 8",
+  "components": [
+    "com.gameloft.android.ANMP.GloftA8HM/com.aiwu.Splash",
+    "com.gameloft.android.ANMP.GloftA8HM/com.dbgj.stasdk.activity.StaWelcomeActivity",
+    "com.gameloft.android.ANMP.GloftA8HM/com.game.god.FaActivity",
+    "com.gameloft.android.ANMP.GloftA8HM/com.gameloft.android.ANMP.GloftA8HM.MainActivity",
+    "com.gameloft.android.ANMP.GloftA8HM/com.qiqiersan.sdk.QqesShellActivity",
+    "com.gameloft.android.ANMP.GloftA8HM/com.vicky.gameplugin.LewanPluginActivity",
+    "com.gameloft.android.GAND.GloftA8SS/com.gameloft.android.GAND.GloftA8SS.Game"
+  ]
+}

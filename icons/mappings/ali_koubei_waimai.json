@@ -1,0 +1,7 @@
+{
+  "name": "Ali koubei waimai",
+  "components": [
+    "com.taobao.mobile.dipei/com.eg.android.AlipayGphone.AlipayLogin",
+    "com.taobao.mobile.dipei/com.taobao.ecoupon.activity.SplashActivity"
+  ]
+}

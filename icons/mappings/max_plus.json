@@ -1,0 +1,6 @@
+{
+  "name": "Max plus",
+  "components": [
+    "com.dotamax.app/com.max.app.module.welcome.WelcomeActivity"
+  ]
+}

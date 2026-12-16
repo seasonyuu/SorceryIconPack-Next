@@ -1,0 +1,6 @@
+{
+  "name": "Netease huochepiao",
+  "components": [
+    "com.netease.railwayticket/com.netease.railwayticket.activity.SplashActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Myersplash",
+  "components": [
+    "com.juniperphoton.myersplash/com.juniperphoton.myersplash.activity.MainActivity"
+  ]
+}

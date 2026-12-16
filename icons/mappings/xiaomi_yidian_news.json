@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi yidian news",
+  "components": [
+    "com.yidian.xiaomi/com.yidian.xiaomi.ui.guide.UserGuideActivity"
+  ]
+}

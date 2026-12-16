@@ -1,0 +1,11 @@
+{
+  "name": "Game arrow io",
+  "components": [
+    "com.cmcm.arrowio/com.ads.ad.SplashActivity",
+    "com.cmcm.arrowio/com.aiwu.Splash",
+    "com.cmcm.arrowio/com.cmcm.arrowio.AppActivity",
+    "com.cmcm.arrowio/com.cmcm.arrowio.UnityPlayerActivity",
+    "com.cmcm.arrowio/com.qihoo.util.StartActivity",
+    "com.cmcm.arrowio/com.unity3d.player.UnityPlayerActivity"
+  ]
+}

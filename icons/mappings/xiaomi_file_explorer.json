@@ -1,0 +1,8 @@
+{
+  "name": "Xiaomi file explorer",
+  "components": [
+    "com.android.fileexplorer/com.android.fileexplorer.FileExplorerTabActivity",
+    "com.android.fileexplorer/xiaomi",
+    "com.android.mifileexplorer/com.android.mifileexplorer.activities.BrowseActivity"
+  ]
+}

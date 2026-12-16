@@ -1,0 +1,6 @@
+{
+  "name": "Versus",
+  "components": [
+    "com.versus/com.versus.activities.MainActivity"
+  ]
+}

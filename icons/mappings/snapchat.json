@@ -1,0 +1,6 @@
+{
+  "name": "Snapchat",
+  "components": [
+    "com.snapchat.android/com.snapchat.android.LandingPageActivity"
+  ]
+}

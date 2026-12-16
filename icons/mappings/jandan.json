@@ -1,0 +1,7 @@
+{
+  "name": "Jandan",
+  "components": [
+    "com.danielstudio.app.wowtu/com.danielstudio.app.wowtu.activity.MainActivity",
+    "com.danielstudio.app.wowtu/com.danielstudio.app.wowtu.ui.activity.MainActivity"
+  ]
+}

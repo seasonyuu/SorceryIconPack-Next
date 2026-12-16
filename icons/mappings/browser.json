@@ -1,0 +1,11 @@
+{
+  "name": "Browser",
+  "components": [
+    "com.android.browser/com.android.browser.BrowserActivity",
+    "com.android.browser/com.android.browser.PermissionCheckActivity",
+    "com.android.browser/com.android.browser.permission.PermissionCheckActivity",
+    "com.android.browser/com.google.android.apps.chrome.Main",
+    "com.android.browser/com.tencent.mtt.SplashActivity",
+    "com.google.android.browser/com.android.browser.BrowserActivity"
+  ]
+}

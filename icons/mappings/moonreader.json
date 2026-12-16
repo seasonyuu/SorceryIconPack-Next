@@ -1,0 +1,6 @@
+{
+  "name": "Moonreader",
+  "components": [
+    "com.flyersoft.moonreaderp/com.flyersoft.moonreaderp.ActivityMain"
+  ]
+}

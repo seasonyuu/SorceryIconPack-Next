@@ -1,0 +1,7 @@
+{
+  "name": "Sina news",
+  "components": [
+    "com.sina.news/com.sina.news.module.launch.activity.PowerOnScreen",
+    "com.sina.news/com.sina.news.ui.PowerOnScreen"
+  ]
+}

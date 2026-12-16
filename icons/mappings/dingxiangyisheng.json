@@ -1,0 +1,6 @@
+{
+  "name": "Dingxiangyisheng",
+  "components": [
+    "cn.dxy.android.aspirin/cn.dxy.android.aspirin.ui.activity.StartupActivity"
+  ]
+}

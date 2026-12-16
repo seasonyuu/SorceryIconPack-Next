@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi mobile",
+  "components": [
+    "com.xiaomi.mimobile/com.xiaomi.mimobile.XiaomiMobileMainActivity"
+  ]
+}

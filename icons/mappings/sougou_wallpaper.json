@@ -1,0 +1,6 @@
+{
+  "name": "Sougou wallpaper",
+  "components": [
+    "com.sogou.wallpaper/com.sogou.wallpaper.LaunchActivity"
+  ]
+}

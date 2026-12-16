@@ -1,0 +1,6 @@
+{
+  "name": "Momo",
+  "components": [
+    "com.immomo.momo/com.immomo.momo.android.activity.WelcomeActivity"
+  ]
+}

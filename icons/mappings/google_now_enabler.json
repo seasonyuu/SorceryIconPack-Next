@@ -1,0 +1,6 @@
+{
+  "name": "Google now enabler",
+  "components": [
+    "com.czbix.nowenabler/com.czbix.nowenabler.ui.MainActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Weishop",
+  "components": [
+    "com.koudai.weishop/com.koudai.weishop.launch.ui.activity.SplashScreenActivity"
+  ]
+}

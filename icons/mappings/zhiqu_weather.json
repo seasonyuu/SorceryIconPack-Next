@@ -1,0 +1,6 @@
+{
+  "name": "Zhiqu weather",
+  "components": [
+    "com.metek.zqWeather/com.metek.zqWeather.activity.WelcomeActivity"
+  ]
+}

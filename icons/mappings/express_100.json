@@ -1,0 +1,8 @@
+{
+  "name": "Express 100",
+  "components": [
+    "com.Kingdee.Express/com.Express.Activity.Splash",
+    "com.Kingdee.Express/com.Kingdee.Express.activity.SplashActivity",
+    "com.Kingdee.Express/com.Kingdee.Express.activity.SplashWithBaiduAllianceActivity"
+  ]
+}

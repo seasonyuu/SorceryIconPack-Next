@@ -1,0 +1,8 @@
+{
+  "name": "Zaker",
+  "components": [
+    "com.myzaker.ZAKER_HD/com.myzaker.ZAKER_HD.cover.CoverActivity",
+    "com.myzaker.ZAKER_Phone/com.myzaker.ZAKER_Phone.view.LogoActivity",
+    "com.myzaker.zaker_phone_smartbar/com.myzaker.ZAKER_Phone.view.LogoActivity"
+  ]
+}

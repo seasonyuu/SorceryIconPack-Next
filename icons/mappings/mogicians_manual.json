@@ -1,0 +1,6 @@
+{
+  "name": "Mogicians manual",
+  "components": [
+    "com.nacosiren.blog.mogiciansmanual/com.nacosiren.blog.mogiciansmanual.ui.activities.MainActivity"
+  ]
+}

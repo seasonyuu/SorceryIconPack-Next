@@ -1,0 +1,6 @@
+{
+  "name": "Oneplus calculator",
+  "components": [
+    "com.oneplus.calculator/com.oneplus.calculator.Calculator"
+  ]
+}

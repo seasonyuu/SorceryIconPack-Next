@@ -1,0 +1,6 @@
+{
+  "name": "Ppiicc",
+  "components": [
+    "bos.consoar.imagestitch/bos.consoar.imagestitch.ui.MainActivity"
+  ]
+}

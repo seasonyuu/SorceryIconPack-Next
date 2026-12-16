@@ -1,0 +1,7 @@
+{
+  "name": "Microsoft office word",
+  "components": [
+    "com.microsoft.office.word/com.microsoft.office.apphost.LaunchActivity",
+    "com.microsoft.office.word/com.microsoft.office.word.WordActivity"
+  ]
+}

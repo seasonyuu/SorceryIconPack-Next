@@ -1,0 +1,6 @@
+{
+  "name": "Adobe connect",
+  "components": [
+    "air.com.adobe.connectpro/air.com.adobe.connectpro.AppEntry"
+  ]
+}

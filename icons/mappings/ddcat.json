@@ -1,0 +1,7 @@
+{
+  "name": "Ddcat",
+  "components": [
+    "org.noear.ddcat/com.qihoo.util.StartActivity",
+    "org.noear.ddcat/org.noear.ddcat.controller.HomeNavigationActivity"
+  ]
+}

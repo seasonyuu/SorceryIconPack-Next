@@ -1,0 +1,6 @@
+{
+  "name": "Tencent qq keyboard",
+  "components": [
+    "com.tencent.qqpinyin/com.tencent.qqpinyin.activity.GuideDialogActivity"
+  ]
+}

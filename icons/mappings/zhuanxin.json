@@ -1,0 +1,6 @@
+{
+  "name": "Zhuanxin",
+  "components": [
+    "com.yy.pomodoro/com.yy.pomodoro.activity.SplashActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Sony alpha clock",
+  "components": [
+    "com.sony.aclock/com.sony.aclock.MainActivity"
+  ]
+}

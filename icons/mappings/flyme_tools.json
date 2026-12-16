@@ -1,0 +1,6 @@
+{
+  "name": "Flyme tools",
+  "components": [
+    "com.zhixin.flyme.tools/com.zhixin.flyme.tools.MainActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Huawei wear",
+  "components": [
+    "com.huawei.bone/com.huawei.bone.root.SplashActivity",
+    "com.huawei.bone/com.huawei.bone.ui.SplashActivity"
+  ]
+}

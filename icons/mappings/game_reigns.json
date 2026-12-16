@@ -1,0 +1,8 @@
+{
+  "name": "Game reigns",
+  "components": [
+    "com.devolver.reigns.st/com.sthh.StShellActivity",
+    "com.devolver.reigns/com.muzhiwan.sdk.MzwShellActivity",
+    "com.devolver.reigns/com.unity3d.player.UnityPlayerActivity"
+  ]
+}

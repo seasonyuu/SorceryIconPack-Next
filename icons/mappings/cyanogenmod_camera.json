@@ -1,0 +1,6 @@
+{
+  "name": "Cyanogenmod camera",
+  "components": [
+    "org.cyanogenmod.snap/com.android.camera.CameraLauncher"
+  ]
+}

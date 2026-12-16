@@ -1,0 +1,6 @@
+{
+  "name": "Noisli",
+  "components": [
+    "com.noisli.noisli/com.noisli.noisli.PageViewActivity"
+  ]
+}

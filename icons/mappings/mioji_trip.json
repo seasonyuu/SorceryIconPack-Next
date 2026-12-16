@@ -1,0 +1,6 @@
+{
+  "name": "Mioji trip",
+  "components": [
+    "com.mioji/com.mioji.activity.SplashActivity"
+  ]
+}

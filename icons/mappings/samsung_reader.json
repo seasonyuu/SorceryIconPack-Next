@@ -1,0 +1,6 @@
+{
+  "name": "Samsung reader",
+  "components": [
+    "com.mci.smagazine/com.chaozh.iReader.ui.activity.WelcomeActivity"
+  ]
+}

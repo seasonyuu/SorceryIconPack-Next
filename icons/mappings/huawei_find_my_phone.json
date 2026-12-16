@@ -1,0 +1,8 @@
+{
+  "name": "Huawei find my phone",
+  "components": [
+    "com.huawei.android.findmyphone/com.huawei.android.findmyphone.ui.FindMyPhoneActivity",
+    "com.huawei.android.remotecontrol/com.huawei.android.remotecontrol.ui.PFMainActivity",
+    "com.huawei.android.remotecontrol/com.huawei.android.remotecontrol.ui.PhoneFinderActivity"
+  ]
+}

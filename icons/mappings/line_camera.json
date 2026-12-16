@@ -1,0 +1,6 @@
+{
+  "name": "Line camera",
+  "components": [
+    "jp.naver.linecamera.android/jp.naver.linecamera.android.activity.ProxyActivity"
+  ]
+}

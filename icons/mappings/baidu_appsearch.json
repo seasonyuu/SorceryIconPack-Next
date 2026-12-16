@@ -1,0 +1,6 @@
+{
+  "name": "Baidu appsearch",
+  "components": [
+    "com.baidu.appsearch/com.baidu.appsearch.LauncherActivity"
+  ]
+}

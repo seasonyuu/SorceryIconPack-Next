@@ -1,0 +1,6 @@
+{
+  "name": "Ledongli",
+  "components": [
+    "cn.ledongli.ldl/cn.ledongli.ldl.activity.SplashScreenActivity"
+  ]
+}

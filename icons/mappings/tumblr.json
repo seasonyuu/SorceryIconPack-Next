@@ -1,0 +1,8 @@
+{
+  "name": "Tumblr",
+  "components": [
+    "com.tumblr/com.tumblr.ui.activity.JumpoffActivity",
+    "com.tumblr/com.tumblr.ui.activity.RootActivity",
+    "com.tumblr/com.tumblr.ui.activity.RootFragmentActivity"
+  ]
+}

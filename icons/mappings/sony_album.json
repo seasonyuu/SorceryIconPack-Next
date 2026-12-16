@@ -1,0 +1,6 @@
+{
+  "name": "Sony album",
+  "components": [
+    "com.sonyericsson.album/com.sonyericsson.album.MainActivity"
+  ]
+}

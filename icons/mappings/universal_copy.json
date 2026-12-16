@@ -1,0 +1,6 @@
+{
+  "name": "Universal copy",
+  "components": [
+    "com.camel.corp.universalcopy/com.camel.corp.universalcopy.SettingsActivity"
+  ]
+}

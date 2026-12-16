@@ -1,0 +1,6 @@
+{
+  "name": "Easy mark",
+  "components": [
+    "me.tshine.easymark/me.tshine.easymark.activity.SplashActivity"
+  ]
+}

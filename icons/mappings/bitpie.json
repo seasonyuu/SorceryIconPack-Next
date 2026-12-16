@@ -1,0 +1,6 @@
+{
+  "name": "Bitpie",
+  "components": [
+    "com.bitpie/com.bitpie.activity.MainActivity_"
+  ]
+}

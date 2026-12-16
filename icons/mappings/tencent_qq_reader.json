@@ -1,0 +1,7 @@
+{
+  "name": "Tencent qq reader",
+  "components": [
+    "com.qq.reader/com.qq.reader.activity.SplashActivity",
+    "com.qqreader.lenovo/com.qq.reader.activity.SplashActivity"
+  ]
+}

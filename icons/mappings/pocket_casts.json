@@ -1,0 +1,6 @@
+{
+  "name": "Pocket casts",
+  "components": [
+    "au.com.shiftyjelly.pocketcasts/au.com.shiftyjelly.pocketcasts.ui.MainActivity"
+  ]
+}

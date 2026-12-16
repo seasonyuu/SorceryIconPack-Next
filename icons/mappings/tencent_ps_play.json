@@ -1,0 +1,6 @@
+{
+  "name": "Tencent ps play",
+  "components": [
+    "com.tencent.isux.psplay/com.tencent.isux.psplay.SplashActivity"
+  ]
+}

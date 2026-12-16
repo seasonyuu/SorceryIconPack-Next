@@ -1,0 +1,6 @@
+{
+  "name": "Spoon",
+  "components": [
+    "com.mirroon.spoon/com.mirroon.spoon.SplashActivity"
+  ]
+}

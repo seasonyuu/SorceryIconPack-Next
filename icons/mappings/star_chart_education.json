@@ -1,0 +1,6 @@
+{
+  "name": "Star chart education",
+  "components": [
+    "com.escapistgames.starchartgoogleeducation/com.escapistgames.starchartgoogleeducation.StarChart"
+  ]
+}

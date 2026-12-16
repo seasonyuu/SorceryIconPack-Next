@@ -1,0 +1,6 @@
+{
+  "name": "Paypal",
+  "components": [
+    "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.startup.activities.StartupActivity"
+  ]
+}

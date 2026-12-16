@@ -1,0 +1,8 @@
+{
+  "name": "Psiphon",
+  "components": [
+    "com.psiphon3.subscription/com.psiphon3.StatusActivity",
+    "com.psiphon3.subscription/com.qihoo.util.StartActivity",
+    "com.psiphon3/com.psiphon3.StatusActivity"
+  ]
+}

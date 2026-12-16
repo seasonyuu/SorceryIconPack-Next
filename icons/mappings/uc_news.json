@@ -1,0 +1,6 @@
+{
+  "name": "Uc news",
+  "components": [
+    "com.uc.infoflow/com.uc.infoflow.main.InfoFlowActivity"
+  ]
+}

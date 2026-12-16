@@ -1,0 +1,7 @@
+{
+  "name": "Zhilianzhaopin",
+  "components": [
+    "com.zhaopin.social/com.qihoo.util.StartActivity",
+    "com.zhaopin.social/com.zhaopin.social.SplashActivity"
+  ]
+}

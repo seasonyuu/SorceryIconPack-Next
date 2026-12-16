@@ -1,0 +1,7 @@
+{
+  "name": "Dehelper",
+  "components": [
+    "com.eusoft.dehelper/com.eusoft.dict.activity.SplashActivity",
+    "com.qianyan.dehelper/com.eusoft.dict.activity.SplashActivity"
+  ]
+}

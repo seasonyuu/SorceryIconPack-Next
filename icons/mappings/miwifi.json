@@ -1,0 +1,6 @@
+{
+  "name": "Miwifi",
+  "components": [
+    "com.xiaomi.router/com.xiaomi.router.module.splash.SplashActivity"
+  ]
+}

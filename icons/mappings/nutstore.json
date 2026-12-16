@@ -1,0 +1,8 @@
+{
+  "name": "Nutstore",
+  "components": [
+    "nutstore.android/com.qihoo.util.StartActivity",
+    "nutstore.android/com.stub.plugin.Stub01",
+    "nutstore.android/nutstore.android.SplashScreen"
+  ]
+}

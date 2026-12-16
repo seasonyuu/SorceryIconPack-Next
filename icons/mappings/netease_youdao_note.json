@@ -1,0 +1,8 @@
+{
+  "name": "Netease youdao note",
+  "components": [
+    "com.youdao.note/com.youdao.note.activity2.MainActivity",
+    "com.youdao.note/com.youdao.note.activity2.SplashActivity",
+    "com.youdao.note/com.youdao.note.v4.MainActivity"
+  ]
+}

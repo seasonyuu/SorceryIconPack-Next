@@ -1,0 +1,7 @@
+{
+  "name": "Onefootball",
+  "components": [
+    "de.motain.iliga/de.motain.iliga.activity.FastLaunchSplashScreenActivity",
+    "de.motain.iliga/de.motain.iliga.activity.SplashScreenActivity"
+  ]
+}

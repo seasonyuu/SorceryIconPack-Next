@@ -1,0 +1,6 @@
+{
+  "name": "Quanminkge",
+  "components": [
+    "com.tencent.karaoke/com.tencent.karaoke.module.splash.ui.SplashBaseActivity"
+  ]
+}

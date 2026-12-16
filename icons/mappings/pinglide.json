@@ -1,0 +1,6 @@
+{
+  "name": "Pinglide",
+  "components": [
+    "com.instamag.activity/com.instamag.activity.SplashScreenActivity"
+  ]
+}

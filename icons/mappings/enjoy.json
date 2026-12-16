@@ -1,0 +1,6 @@
+{
+  "name": "Enjoy",
+  "components": [
+    "com.ricebook.highgarden/com.ricebook.highgarden.ui.LandingActivity"
+  ]
+}

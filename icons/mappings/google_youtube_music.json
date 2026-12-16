@@ -1,0 +1,6 @@
+{
+  "name": "Google youtube music",
+  "components": [
+    "com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity"
+  ]
+}

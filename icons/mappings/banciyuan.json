@@ -1,0 +1,6 @@
+{
+  "name": "Banciyuan",
+  "components": [
+    "com.banciyuan.bcywebview/com.banciyuan.bcywebview.biz.start.StartActivity"
+  ]
+}

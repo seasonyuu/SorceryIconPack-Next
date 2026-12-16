@@ -1,0 +1,6 @@
+{
+  "name": "Anime taste",
+  "components": [
+    "com.zhan_dui.animetaste/com.zhan_dui.animetaste.LoadActivity"
+  ]
+}

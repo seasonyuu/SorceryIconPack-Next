@@ -1,0 +1,6 @@
+{
+  "name": "Mi remote",
+  "components": [
+    "com.duokan.phone.remotecontroller/com.xiaomi.mitv.phone.remotecontroller.HoriWidgetMainActivityV2"
+  ]
+}

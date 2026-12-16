@@ -1,0 +1,6 @@
+{
+  "name": "Baidu patient",
+  "components": [
+    "com.baidu.patient/com.baidu.patient.activity.SplashScreenActivity"
+  ]
+}

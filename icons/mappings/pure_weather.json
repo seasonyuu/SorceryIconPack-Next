@@ -1,0 +1,8 @@
+{
+  "name": "Pure weather",
+  "components": [
+    "hanjie.app.pureweather/hanjie.app.pureweather.activity.HomeActivity",
+    "hanjie.app.pureweather/hanjie.app.pureweather.ui.HomeActivity",
+    "hanjie.app.pureweather/hanjie.app.pureweather.ui.activity.HomeActivity"
+  ]
+}

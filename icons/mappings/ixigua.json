@@ -1,0 +1,6 @@
+{
+  "name": "Ixigua",
+  "components": [
+    "com.ss.android.article.video/com.ss.android.article.video.activity.SplashActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Same",
+  "components": [
+    "com.ohsame.android/com.ohsame.android.activity.NewHomepageActivity"
+  ]
+}

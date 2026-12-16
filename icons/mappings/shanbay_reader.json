@@ -1,0 +1,6 @@
+{
+  "name": "Shanbay reader",
+  "components": [
+    "com.shanbay.reader/com.shanbay.reader.activity.SplashActivity"
+  ]
+}

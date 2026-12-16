@@ -1,0 +1,7 @@
+{
+  "name": "Wiz note",
+  "components": [
+    "cn.wiz.note/cn.wiz.note.MainActivity",
+    "cn.wiz.note/com.qihoo.util.StartActivity"
+  ]
+}

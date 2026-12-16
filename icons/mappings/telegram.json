@@ -1,0 +1,6 @@
+{
+  "name": "Telegram",
+  "components": [
+    "org.telegram.messenger/org.telegram.ui.LaunchActivity"
+  ]
+}

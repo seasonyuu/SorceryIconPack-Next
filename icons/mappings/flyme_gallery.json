@@ -1,0 +1,6 @@
+{
+  "name": "Flyme gallery",
+  "components": [
+    "com.meizu.media.gallery/com.meizu.media.gallery.GalleryActivity"
+  ]
+}

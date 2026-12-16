@@ -1,0 +1,7 @@
+{
+  "name": "Douban movie",
+  "components": [
+    "com.douban.movie/com.douban.movie.activity.MainActivity",
+    "com.douban.movie/com.douban.movie.app.HomeActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Telegram x",
+  "components": [
+    "org.thunderdog.challegram/org.thunderdog.challegram.MainActivity"
+  ]
+}

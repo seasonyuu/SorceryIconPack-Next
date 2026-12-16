@@ -1,0 +1,6 @@
+{
+  "name": "Blizzard wow helper",
+  "components": [
+    "com.blizzard.wowcompanion/com.blizzard.wowcompanion.CompanionNativeActivity"
+  ]
+}

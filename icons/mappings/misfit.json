@@ -1,0 +1,7 @@
+{
+  "name": "Misfit",
+  "components": [
+    "com.misfitwearables.prometheus/com.misfitwearables.prometheus.ui.LauncherActivity",
+    "com.misfitwearables.prometheus/com.misfitwearables.prometheus.ui.MainActivity"
+  ]
+}

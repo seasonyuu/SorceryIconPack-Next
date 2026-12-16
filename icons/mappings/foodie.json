@@ -1,0 +1,6 @@
+{
+  "name": "Foodie",
+  "components": [
+    "com.linecorp.foodcam.android/com.linecorp.foodcam.android.camera.CameraActivity"
+  ]
+}

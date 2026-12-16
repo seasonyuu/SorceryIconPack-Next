@@ -1,0 +1,6 @@
+{
+  "name": "Sony play memories online",
+  "components": [
+    "jp.co.sony.tablet.PersonalSpace/com.sony.pmo.pmoa.startup.StartupActivity"
+  ]
+}

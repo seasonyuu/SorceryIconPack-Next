@@ -1,0 +1,6 @@
+{
+  "name": "Shanbay news",
+  "components": [
+    "com.shanbay.news/com.shanbay.news.startup.SplashActivity"
+  ]
+}

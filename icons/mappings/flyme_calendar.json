@@ -1,0 +1,6 @@
+{
+  "name": "Flyme calendar",
+  "components": [
+    "com.android.calendar/com.meizu.flyme.calendar.AllInOneActivity"
+  ]
+}

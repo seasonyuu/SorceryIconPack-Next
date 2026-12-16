@@ -1,0 +1,8 @@
+{
+  "name": "Coolapk",
+  "components": [
+    "com.coolapk.market/com.coolapk.market.SplashActivity",
+    "com.coolapk.market/com.coolapk.market.activity.MainActivity",
+    "com.coolapk.market/com.coolapk.market.view.main.MainActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Mt filemanager",
+  "components": [
+    "bin.mt.plus/bin.mt.plus.Main",
+    "bin.mt/bin.mt.Main"
+  ]
+}

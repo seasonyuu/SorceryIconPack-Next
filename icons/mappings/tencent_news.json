@@ -1,0 +1,7 @@
+{
+  "name": "Tencent news",
+  "components": [
+    "com.tencent.news/com.tencent.news.activity.SplashActivity",
+    "com.tencent.news/com.tencent.news.ui.MainActivity2"
+  ]
+}

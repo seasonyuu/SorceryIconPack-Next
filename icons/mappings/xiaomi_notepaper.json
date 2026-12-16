@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi notepaper",
+  "components": [
+    "com.miui.notes/com.miui.notes.ui.NotesListActivity"
+  ]
+}

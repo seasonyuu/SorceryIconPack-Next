@@ -1,0 +1,11 @@
+{
+  "name": "Calculator",
+  "components": [
+    "com.android.calculator2/com.android.calculator2.Calculator",
+    "com.android.calculator2/com.android.calculator2.Calculator-Dark",
+    "com.android.calculator2/com.android.calculator2.CalculatorActivity",
+    "com.android2.calculator3/com.android2.calculator3.Calculator",
+    "com.android2.calculator3/com.xlythe.calculator.material.Calculator",
+    "com.google.android.calculator/com.android.calculator2.Calculator"
+  ]
+}

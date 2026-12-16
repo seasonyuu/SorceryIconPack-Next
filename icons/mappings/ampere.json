@@ -1,0 +1,6 @@
+{
+  "name": "Ampere",
+  "components": [
+    "com.gombosdev.ampere/com.gombosdev.ampere.MainActivity"
+  ]
+}

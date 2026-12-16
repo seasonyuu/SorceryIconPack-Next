@@ -1,0 +1,8 @@
+{
+  "name": "Pp assistant",
+  "components": [
+    "com.pp.assistant/com.pp.assistant.PPWelComeActivity",
+    "com.pp.assistant/com.pp.assistant.activity.MainActivity",
+    "com.pp.assistant/com.pp.assistant.activity.PPMainActivity"
+  ]
+}

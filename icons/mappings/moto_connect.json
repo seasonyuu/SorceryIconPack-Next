@@ -1,0 +1,6 @@
+{
+  "name": "Moto connect",
+  "components": [
+    "com.motorola.targetnotif/com.motorola.loop.ui.signin.LauncherActivity"
+  ]
+}

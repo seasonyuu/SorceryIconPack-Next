@@ -1,0 +1,8 @@
+{
+  "name": "Huobi",
+  "components": [
+    "com.huobi.cn/com.huobi.activity.StartFlashActivity",
+    "com.huobi/com.huobi.activity.StartFlashActivity",
+    "com.huobi/com.qihoo.util.StartActivity"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Fasthub",
+  "components": [
+    "com.fastaccess.github/com.fastaccess.ui.modules.main.MainActivity",
+    "com.fastaccess.github/com.fastaccess.ui.modules.main.MainView",
+    "com.fastaccess.github/com.fastaccess.ui.modules.main.donation.CheckPurchaseActivity"
+  ]
+}

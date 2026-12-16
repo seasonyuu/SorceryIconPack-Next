@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi backup",
+  "components": [
+    "com.miui.backup/xiaomi"
+  ]
+}

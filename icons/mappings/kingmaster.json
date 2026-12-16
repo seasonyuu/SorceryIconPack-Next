@@ -1,0 +1,6 @@
+{
+  "name": "Kingmaster",
+  "components": [
+    "com.kingroot.master/com.kingroot.master.main.ui.KmMainActivity"
+  ]
+}

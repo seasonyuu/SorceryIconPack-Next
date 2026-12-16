@@ -1,0 +1,6 @@
+{
+  "name": "Supergram",
+  "components": [
+    "com.baranak.turbosupergram/org.telegram.ui.LaunchActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Game tsuro",
+  "components": [
+    "com.Thunderbox.Tsuro/com.unity3d.player.UnityPlayerNativeActivity"
+  ]
+}

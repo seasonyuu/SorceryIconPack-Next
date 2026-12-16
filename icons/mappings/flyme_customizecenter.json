@@ -1,0 +1,6 @@
+{
+  "name": "Flyme customizecenter",
+  "components": [
+    "com.meizu.customizecenter/com.meizu.customizecenter.CustomizeCenterActivity"
+  ]
+}

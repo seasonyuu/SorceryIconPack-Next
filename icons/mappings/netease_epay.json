@@ -1,0 +1,6 @@
+{
+  "name": "Netease epay",
+  "components": [
+    "com.netease.epay/com.netease.epay.activities.SplashActivity"
+  ]
+}

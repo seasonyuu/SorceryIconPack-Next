@@ -1,0 +1,6 @@
+{
+  "name": "Homelink",
+  "components": [
+    "com.homelink.android/com.homelink.android.SplashScreenActivity"
+  ]
+}

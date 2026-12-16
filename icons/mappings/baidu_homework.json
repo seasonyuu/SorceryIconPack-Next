@@ -1,0 +1,6 @@
+{
+  "name": "Baidu homework",
+  "components": [
+    "com.baidu.homework/com.baidu.homework.activity.init.InitActivity"
+  ]
+}

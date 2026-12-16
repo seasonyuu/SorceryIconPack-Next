@@ -1,0 +1,6 @@
+{
+  "name": "Media converter",
+  "components": [
+    "com.springwalk.mediaconverter/com.springwalk.mediaconverter.MainActivity"
+  ]
+}

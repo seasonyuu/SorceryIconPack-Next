@@ -1,0 +1,6 @@
+{
+  "name": "Ben colorpicker",
+  "components": [
+    "com.ben.colorpicker/com.ben.colorpicker.ui.main.MainActivity"
+  ]
+}

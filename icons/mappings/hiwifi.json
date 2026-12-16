@@ -1,0 +1,9 @@
+{
+  "name": "Hiwifi",
+  "components": [
+    "com.hiwifi/com.hiwifi.gee.mvp.view.activity.splash.SplashActivity",
+    "com.hiwifi/com.hiwifi.ui.SplashActivity",
+    "com.hiwifi/com.hiwifi.ui.app.LauncherActivity",
+    "com.hiwifi/com.hiwifi.ui.app.SplashActivity"
+  ]
+}

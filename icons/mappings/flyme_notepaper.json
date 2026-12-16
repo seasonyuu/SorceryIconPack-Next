@@ -1,0 +1,10 @@
+{
+  "name": "Flyme notepaper",
+  "components": [
+    "com.meizu.notepaper/com.meizu.flyme.notepaper.NotePaperActivity",
+    "com.meizu.notepaper/com.meizu.flyme.notepaper.app.ContainerActivity",
+    "com.meizu.notepaper/com.meizu.flyme.notepaper.app.NotePaperActivity",
+    "com.meizu.notes/com.meizu.flyme.notepaper.app.NoteSplashActivity",
+    "com.meizu.notes/com.qihoo.util.StartActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Bukamanhua",
+  "components": [
+    "cn.ibuka.manga.hd/cn.ibuka.manga.hd.ActivityStartup",
+    "cn.ibuka.manga.ui/cn.ibuka.manga.ui.ActivityStartup"
+  ]
+}

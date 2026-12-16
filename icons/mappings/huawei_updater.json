@@ -1,0 +1,6 @@
+{
+  "name": "Huawei updater",
+  "components": [
+    "com.huawei.android.hwouc/com.huawei.android.hwouc.ui.activities.MainEntranceActivity"
+  ]
+}

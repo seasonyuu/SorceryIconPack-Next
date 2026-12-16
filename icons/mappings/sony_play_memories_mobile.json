@@ -1,0 +1,6 @@
+{
+  "name": "Sony play memories mobile",
+  "components": [
+    "com.sony.playmemories.mobile/com.sony.playmemories.mobile.splash.SplashActivity"
+  ]
+}

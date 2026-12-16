@@ -1,0 +1,11 @@
+{
+  "name": "Gravity box",
+  "components": [
+    "com.ceco.gm2.gravitybox/com.ceco.gm2.gravitybox.GravityBoxSettings",
+    "com.ceco.gm2.gravitybox/com.ceco.gm2.gravitybox.GravityBoxSettingsAlias",
+    "com.ceco.kitkat.gravitybox/com.ceco.kitkat.gravitybox.GravityBoxSettings",
+    "com.ceco.kitkat.gravitybox/com.ceco.kitkat.gravitybox.GravityBoxSettingsAlias",
+    "com.ceco.lollipop.gravitybox/com.ceco.lollipop.gravitybox.GravityBoxSettingsAlias",
+    "com.ceco.marshmallow.gravitybox/com.ceco.marshmallow.gravitybox.GravityBoxSettingsAlias"
+  ]
+}

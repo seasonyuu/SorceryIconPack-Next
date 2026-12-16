@@ -1,0 +1,8 @@
+{
+  "name": "Hviewer",
+  "components": [
+    "ml.puredark.hviewer/ml.puredark.hviewer.activities.MainActivity",
+    "ml.puredark.hviewer/ml.puredark.hviewer.ui.activities.LockActivity",
+    "ml.puredark.hviewer/ml.puredark.hviewer.ui.activities.MainActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Ebay",
+  "components": [
+    "com.ebay.mobile/com.ebay.mobile.activities.MainActivity",
+    "com.ebay.mobile/com.ebay.mobile.activities.eBay"
+  ]
+}

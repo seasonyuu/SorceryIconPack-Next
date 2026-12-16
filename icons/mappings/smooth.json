@@ -1,0 +1,6 @@
+{
+  "name": "Smooth",
+  "components": [
+    "com.mzba.happy.laugh/com.mzba.happy.laugh.SplashActivity"
+  ]
+}

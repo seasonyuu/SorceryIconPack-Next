@@ -1,0 +1,7 @@
+{
+  "name": "Fabulous",
+  "components": [
+    "co.thefabulous.app/co.thefabulous.app.ui.activity.MainActivity",
+    "co.thefabulous.app/co.thefabulous.app.ui.screen.main.MainActivity"
+  ]
+}

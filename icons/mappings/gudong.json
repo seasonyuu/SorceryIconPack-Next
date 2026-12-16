@@ -1,0 +1,6 @@
+{
+  "name": "Gudong",
+  "components": [
+    "com.codoon.gps/com.codoon.gps.ui.login.WelcomeActivity"
+  ]
+}

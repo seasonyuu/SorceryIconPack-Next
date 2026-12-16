@@ -1,0 +1,6 @@
+{
+  "name": "Sunrise",
+  "components": [
+    "am.sunrise.android.calendar/am.sunrise.android.calendar.ui.HomeActivity"
+  ]
+}

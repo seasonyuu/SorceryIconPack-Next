@@ -1,0 +1,7 @@
+{
+  "name": "V2ex",
+  "components": [
+    "com.czbix.v2ex/com.czbix.v2ex.ui.MainActivity",
+    "com.yaoyumeng.v2ex/com.yaoyumeng.v2ex.ui.MainActivity"
+  ]
+}

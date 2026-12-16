@@ -1,0 +1,7 @@
+{
+  "name": "A5sing",
+  "components": [
+    "com.sing.client/com.sing.client.activity.DummyActivity",
+    "com.sing.client/com.sing.client.splash.EntryActivity"
+  ]
+}

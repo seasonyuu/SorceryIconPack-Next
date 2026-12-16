@@ -1,0 +1,6 @@
+{
+  "name": "Droidddle",
+  "components": [
+    "org.goodev.droidddle/org.goodev.droidddle.MainActivity"
+  ]
+}

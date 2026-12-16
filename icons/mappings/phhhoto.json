@@ -1,0 +1,6 @@
+{
+  "name": "Phhhoto",
+  "components": [
+    "com.phhhoto.android/com.phhhoto.android.ui.login.SplashActivity"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Iqiyi",
+  "components": [
+    "com.qiyi.video/com.qiyi.video.OEMActivity",
+    "com.qiyi.video/com.qiyi.video.StartActivity",
+    "com.qiyi.video/com.qiyi.video.WelcomeActivity",
+    "com.qiyi.video/com.start.StartActivity",
+    "com.qiyi.video/org.qiyi.video.welcome.WelcomeActivity"
+  ]
+}

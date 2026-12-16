@@ -1,0 +1,8 @@
+{
+  "name": "Game bob qiuqiudazuozhan",
+  "components": [
+    "com.ztgame.bob/com.qihoo.util.StartActivity",
+    "com.ztgame.bob/com.ztgame.bob.UnityPlayerActivity",
+    "com.ztgame.bob/com.ztgame.bob.UnityPlayerNativeActivity"
+  ]
+}

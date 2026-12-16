@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi mi talk",
+  "components": [
+    "com.xiaomi.channel/com.xiaomi.channel.ui.ChannelLauncherActivity"
+  ]
+}

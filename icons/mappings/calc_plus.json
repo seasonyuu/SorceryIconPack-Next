@@ -1,0 +1,6 @@
+{
+  "name": "Calc plus",
+  "components": [
+    "mobi.appplus.calculator.plus/appplus.mobi.calcflat.MainActivity"
+  ]
+}

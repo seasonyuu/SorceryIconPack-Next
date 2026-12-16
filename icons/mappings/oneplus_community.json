@@ -1,0 +1,8 @@
+{
+  "name": "Oneplus community",
+  "components": [
+    "com.oneplus.bbs/com.oneplus.bbs.ui.activity.PreStartActivity",
+    "com.oneplus.bbs/com.oneplus.bbs.ui.activity.TutorialActivity",
+    "net.oneplus.forums/net.oneplus.forums.ui.activity.CheckPermissionActivity"
+  ]
+}

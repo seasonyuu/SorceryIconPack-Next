@@ -1,0 +1,6 @@
+{
+  "name": "Mori journal",
+  "components": [
+    "com.shouzhang.com/com.shouzhang.com.ui.SplashActivity"
+  ]
+}

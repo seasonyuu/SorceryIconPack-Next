@@ -1,0 +1,6 @@
+{
+  "name": "Ami album",
+  "components": [
+    "com.gionee.freya.gallery/com.freya.app.story.page.StoryGalleryActivity"
+  ]
+}

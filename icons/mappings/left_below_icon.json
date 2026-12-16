@@ -1,0 +1,7 @@
+{
+  "name": "Left below icon",
+  "components": [
+    "com.zuoxia.iconpack/com.by_syk.lib.nanoiconpack.MainActivity",
+    "com.zuoxia.iconpack/com.zuoxia.iconpack.HomeActivity"
+  ]
+}

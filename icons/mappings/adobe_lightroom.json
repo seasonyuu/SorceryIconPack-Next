@@ -1,0 +1,6 @@
+{
+  "name": "Adobe lightroom",
+  "components": [
+    "com.adobe.lrmobile/com.adobe.lrmobile.StorageCheckActivity"
+  ]
+}

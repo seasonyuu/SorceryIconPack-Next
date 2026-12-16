@@ -1,0 +1,6 @@
+{
+  "name": "Zhixing",
+  "components": [
+    "com.guokr.zhixing/com.guokr.zhixing.view.activity.SplashActivity"
+  ]
+}

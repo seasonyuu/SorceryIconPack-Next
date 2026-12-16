@@ -1,0 +1,7 @@
+{
+  "name": "Xunlei kuainiao",
+  "components": [
+    "com.xunlei.vip.swjsq/com.qihoo.util.StartActivity",
+    "com.xunlei.vip.swjsq/com.xunlei.vip.swjsq.StartupActivity"
+  ]
+}

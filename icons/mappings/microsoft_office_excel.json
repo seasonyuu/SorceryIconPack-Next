@@ -1,0 +1,7 @@
+{
+  "name": "Microsoft office excel",
+  "components": [
+    "com.microsoft.office.excel/com.microsoft.office.apphost.LaunchActivity",
+    "com.microsoft.office.excel/com.microsoft.office.excel.excelMainActivity"
+  ]
+}

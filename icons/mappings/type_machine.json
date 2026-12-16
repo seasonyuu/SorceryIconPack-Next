@@ -1,0 +1,6 @@
+{
+  "name": "Type machine",
+  "components": [
+    "fi.rojekti.typemachine/fi.rojekti.typemachine.activity.EventListActivity"
+  ]
+}

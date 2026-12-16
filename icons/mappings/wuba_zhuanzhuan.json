@@ -1,0 +1,6 @@
+{
+  "name": "Wuba zhuanzhuan",
+  "components": [
+    "com.wuba.zhuanzhuan/com.wuba.zhuanzhuan.presentation.view.activity.LaunchActivity"
+  ]
+}

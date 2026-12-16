@@ -1,0 +1,6 @@
+{
+  "name": "Weather m8",
+  "components": [
+    "pro.burgerz.miweather8/pro.burgerz.miweather8.ActivityWeatherMain"
+  ]
+}

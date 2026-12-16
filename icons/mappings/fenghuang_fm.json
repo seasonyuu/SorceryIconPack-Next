@@ -1,0 +1,6 @@
+{
+  "name": "Fenghuang fm",
+  "components": [
+    "com.ifeng.fhdt/com.ifeng.fhdt.activity.StartActivity"
+  ]
+}

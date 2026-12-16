@@ -1,0 +1,8 @@
+{
+  "name": "Fit time",
+  "components": [
+    "com.fittimellc.fittime/com.fittimellc.fittime.module.entry.splash.SplashActivity",
+    "com.rjfittime.app/com.rjfittime.app.SplashActivity",
+    "com.rjfittime.app/com.rjfittime.app.activity.SplashActivity"
+  ]
+}

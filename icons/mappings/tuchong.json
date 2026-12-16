@@ -1,0 +1,7 @@
+{
+  "name": "Tuchong",
+  "components": [
+    "com.ss.android.tuchong/com.ss.android.tuchong.activity.SplashActivity",
+    "com.ss.android.tuchong/com.ss.android.tuchong.splash.controller.SplashActivity"
+  ]
+}

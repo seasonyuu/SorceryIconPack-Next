@@ -1,0 +1,8 @@
+{
+  "name": "Luobo shuzhai",
+  "components": [
+    "com.bloomlife.luobo/com.bloomlife.luobo.activity.MainActivity",
+    "com.bloomlife.luobo/com.bloomlife.luobo.activity.SplashActivity",
+    "com.bloomlife.luobo/com.qihoo.util.StartActivity"
+  ]
+}

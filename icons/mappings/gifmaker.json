@@ -1,0 +1,6 @@
+{
+  "name": "Gifmaker",
+  "components": [
+    "com.smile.gifmaker/com.yxcorp.gifshow.HomeActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Lagatgram",
+  "components": [
+    "org.ilwt.lagatgram/org.telegram.ui.LaunchActivity"
+  ]
+}

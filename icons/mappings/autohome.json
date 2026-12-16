@@ -1,0 +1,7 @@
+{
+  "name": "Autohome",
+  "components": [
+    "com.cubic.autohome/com.cubic.autohome.LogoActivity",
+    "com.cubic.autohome/com.cubic.autohome.business.Logo"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Quora",
+  "components": [
+    "com.quora.android/com.quora.android.LauncherActivity"
+  ]
+}

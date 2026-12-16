@@ -1,0 +1,7 @@
+{
+  "name": "Sony contacts",
+  "components": [
+    "com.sonyericsson.android.socialphonebook/com.sonyericsson.android.socialphonebook.LaunchActivity",
+    "com.sonymobile.android.contacts/com.android.contacts.activities.PeopleActivity"
+  ]
+}

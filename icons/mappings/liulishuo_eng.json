@@ -1,0 +1,6 @@
+{
+  "name": "Liulishuo eng",
+  "components": [
+    "com.liulishuo.engzo/com.liulishuo.engzo.app.activity.LauncherActivity"
+  ]
+}

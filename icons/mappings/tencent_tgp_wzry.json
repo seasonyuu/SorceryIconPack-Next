@@ -1,0 +1,6 @@
+{
+  "name": "Tencent tgp wzry",
+  "components": [
+    "com.tencent.tgp.wzry/com.tencent.tgp.wzry.login.LaunchActivity"
+  ]
+}

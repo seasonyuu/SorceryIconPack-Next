@@ -1,0 +1,6 @@
+{
+  "name": "Vipshop",
+  "components": [
+    "com.achievo.vipshop/com.achievo.vipshop.activity.LodingActivity"
+  ]
+}

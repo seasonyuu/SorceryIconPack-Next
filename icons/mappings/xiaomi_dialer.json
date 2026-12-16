@@ -1,0 +1,7 @@
+{
+  "name": "Xiaomi dialer",
+  "components": [
+    "com.android.contacts.activities.TwelveKeyDialer/xiaomi",
+    "com.android.providers.contacts.CallLogProvider/xiaomi"
+  ]
+}

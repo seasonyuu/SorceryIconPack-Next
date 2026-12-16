@@ -1,0 +1,8 @@
+{
+  "name": "Chinatelecom pay",
+  "components": [
+    "com.chinatelecom.bestpayclient/com.chinatelecom.bestpayclient.mvp.launch.MVPSplashActivity",
+    "com.chinatelecom.bestpayclient/com.chinatelecom.bestpayclient.ui.activity.BufferActivity",
+    "com.chinatelecom.bestpayclient/com.chinatelecom.bestpayclient.ui.activity.SplashActivity"
+  ]
+}

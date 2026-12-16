@@ -1,0 +1,6 @@
+{
+  "name": "Mbalib wiki",
+  "components": [
+    "com.mbalib.android.wiki/com.mbalib.android.wiki.activity.SplashActivity"
+  ]
+}

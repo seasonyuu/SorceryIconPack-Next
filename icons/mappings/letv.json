@@ -1,0 +1,8 @@
+{
+  "name": "Letv",
+  "components": [
+    "com.letv.android.client/com.letv.android.client.activity.SplashActivity",
+    "com.letv.android.client/com.letv.android.client.activity.WelcomActivity",
+    "com.letv.android.client/com.letv.mobile.WelcomeActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Zhiyoo",
+  "components": [
+    "com.zhiyoo/com.zhiyoo.SplashActivity",
+    "com.zhiyoo/com.zhiyoo.ui.MainActivity"
+  ]
+}

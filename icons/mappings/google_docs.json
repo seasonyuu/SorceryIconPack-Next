@@ -1,0 +1,6 @@
+{
+  "name": "Google docs",
+  "components": [
+    "com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.NewMainProxyActivity"
+  ]
+}

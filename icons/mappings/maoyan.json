@@ -1,0 +1,7 @@
+{
+  "name": "Maoyan",
+  "components": [
+    "com.sankuai.movie/com.sankuai.movie.welcome.LauncherActivity",
+    "com.sankuai.movie/com.sankuai.movie.welcome.Welcome"
+  ]
+}

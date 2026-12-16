@@ -1,0 +1,6 @@
+{
+  "name": "Yyets movie",
+  "components": [
+    "com.yyets.zimuzu/com.yyets.zimuzu.activity.AppStartActivity"
+  ]
+}

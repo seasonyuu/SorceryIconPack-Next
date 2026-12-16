@@ -1,0 +1,7 @@
+{
+  "name": "Qufenqi",
+  "components": [
+    "com.qufenqi.android.app/com.qufenqi.android.app.StartUpActivity",
+    "com.qufenqi.android.app/com.qufenqi.android.app.ui.activity.StartUpActivity"
+  ]
+}

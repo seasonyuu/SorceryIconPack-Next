@@ -1,0 +1,7 @@
+{
+  "name": "Ted",
+  "components": [
+    "com.ted.android/com.ted.android.view.activity.SplashScreenActivity",
+    "com.ted.android/com.ted.android.view.splash.SplashActivity"
+  ]
+}

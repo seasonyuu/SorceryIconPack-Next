@@ -1,0 +1,6 @@
+{
+  "name": "Dongmanzhijia",
+  "components": [
+    "com.dmzj.manhua/com.dmzj.manhua.ui.LaunchInterceptorActivity"
+  ]
+}

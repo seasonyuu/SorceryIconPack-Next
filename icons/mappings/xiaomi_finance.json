@@ -1,0 +1,8 @@
+{
+  "name": "Xiaomi finance",
+  "components": [
+    "com.xiaomi.jr/com.xiaomi.jr.CTAActivity",
+    "com.xiaomi.jr/com.xiaomi.jr.MiFinanceActivity",
+    "com.xiaomi.jr/com.xiaomi.jr.SplashActivity"
+  ]
+}

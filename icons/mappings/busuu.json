@@ -1,0 +1,6 @@
+{
+  "name": "Busuu",
+  "components": [
+    "com.busuu.android.enc/com.busuu.android.old_ui.BootStrapActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Glasswire",
+  "components": [
+    "com.glasswire.android/com.glasswire.android.ui.main.MainActivity"
+  ]
+}

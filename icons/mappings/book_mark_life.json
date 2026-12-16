@@ -1,0 +1,7 @@
+{
+  "name": "Book mark life",
+  "components": [
+    "com.shouqu.bookmarklife/com.shouqu.bookmarklife.views.activities.LaunchActivity",
+    "com.shouqu.bookmarklife/com.stub.plugin.Stub01"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Netease yanxuan",
+  "components": [
+    "com.netease.yanxuan/com.netease.yanxuan.module.splash.SplashActivity",
+    "com.netease.yanxuan/com.netease.yanxuan.module.splash.activity.SplashActivity"
+  ]
+}

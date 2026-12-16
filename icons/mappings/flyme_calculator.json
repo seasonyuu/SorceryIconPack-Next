@@ -1,0 +1,6 @@
+{
+  "name": "Flyme calculator",
+  "components": [
+    "com.meizu.flyme.calculator/com.meizu.flyme.calculator.Calculator"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Flyme soundrecorder",
+  "components": [
+    "com.android.soundrecorder/com.android.soundrecorder.MzRecorderActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Meitu meipai",
+  "components": [
+    "com.meitu.meipaimv/com.meitu.meipaimv.StartupActivity",
+    "com.meitu.meipaimv/com.meitu.meipaimv.community.StartupActivity"
+  ]
+}

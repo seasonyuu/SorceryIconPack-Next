@@ -1,0 +1,7 @@
+{
+  "name": "Zuimeishiguang",
+  "components": [
+    "com.zuiapps.suite.days/com.zuiapps.suite.days.activity.SplashActivity",
+    "com.zuimeia.suite.nicecountdown/com.zuimeia.suite.nicecountdown.activity.SplashActivity"
+  ]
+}

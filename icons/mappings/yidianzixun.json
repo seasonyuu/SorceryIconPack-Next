@@ -1,0 +1,6 @@
+{
+  "name": "Yidianzixun",
+  "components": [
+    "com.hipu.yidian/com.yidian.news.ui.guide.UserGuideActivity"
+  ]
+}

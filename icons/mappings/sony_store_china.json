@@ -1,0 +1,7 @@
+{
+  "name": "Sony store china",
+  "components": [
+    "com.sony.store.china/com.sony.store.china.activity.FirstActivity",
+    "com.sony.store.china/com.sony.store.china.ui.activity.init.FirstActivity"
+  ]
+}

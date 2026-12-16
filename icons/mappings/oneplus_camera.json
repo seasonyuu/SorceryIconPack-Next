@@ -1,0 +1,7 @@
+{
+  "name": "Oneplus camera",
+  "components": [
+    "com.oneplus.camera/com.oneplus.camera.MainActivity",
+    "com.oneplus.camera/com.oneplus.camera.OPCameraActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Zhihu",
+  "components": [
+    "com.zhihu.android/com.zhihu.android.app.ui.activity.MainActivity",
+    "com.zhihu.android/com.zhihu.android.ui.activity.GuideActivity"
+  ]
+}

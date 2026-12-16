@@ -1,0 +1,6 @@
+{
+  "name": "Mojian",
+  "components": [
+    "net.roocky.mojian/net.roocky.mojian.Activity.MainActivity"
+  ]
+}

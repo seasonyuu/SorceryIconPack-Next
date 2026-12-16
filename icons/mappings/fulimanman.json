@@ -1,0 +1,7 @@
+{
+  "name": "Fulimanman",
+  "components": [
+    "cn.soloho.fuli/cn.soloho.fuli.ui.MainActivity",
+    "cn.soloho.fuli/cn.soloho.fuli.view.SplashActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Huaxiong",
+  "components": [
+    "cn.toput.hx/cn.toput.hx.android.activity.LoginActivity",
+    "cn.toput.hx/cn.toput.hx.android.activity.ShanPinActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Tencent qq secure",
+  "components": [
+    "com.tencent.token/com.tencent.token.ui.LogoActivity",
+    "com.tencent.tokes/com.tencent.token.ui.LogoActivity"
+  ]
+}

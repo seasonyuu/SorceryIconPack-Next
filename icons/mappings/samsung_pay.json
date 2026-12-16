@@ -1,0 +1,7 @@
+{
+  "name": "Samsung pay",
+  "components": [
+    "com.samsung.android.spay/com.samsung.android.spay.InitActivity",
+    "com.samsung.android.spay/com.samsung.android.spay.ui.SpayMainActivity"
+  ]
+}

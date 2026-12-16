@@ -1,0 +1,6 @@
+{
+  "name": "Evie launcher",
+  "components": [
+    "is.shortcut/com.voxel.launcher3.Launcher"
+  ]
+}

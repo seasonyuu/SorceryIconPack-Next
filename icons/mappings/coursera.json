@@ -1,0 +1,6 @@
+{
+  "name": "Coursera",
+  "components": [
+    "org.coursera.android/org.coursera.android.MainActivity"
+  ]
+}

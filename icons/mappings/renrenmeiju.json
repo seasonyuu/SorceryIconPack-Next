@@ -1,0 +1,9 @@
+{
+  "name": "Renrenmeiju",
+  "components": [
+    "com.yyets.pro/com.qihoo.util.StartActivity",
+    "com.yyets.pro/com.stub.stub01.Stub01",
+    "com.yyets.zimuzu/com.qihoo.util.StartActivity",
+    "com.zhongduomei.rrmj.society/com.zhongduomei.rrmj.society.ui.AppSplashActivity"
+  ]
+}

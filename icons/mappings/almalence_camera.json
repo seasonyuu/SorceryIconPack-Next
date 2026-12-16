@@ -1,0 +1,6 @@
+{
+  "name": "Almalence camera",
+  "components": [
+    "com.almalence.opencam_plus/com.almalence.opencam_plus.MainScreen"
+  ]
+}

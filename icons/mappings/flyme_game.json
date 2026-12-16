@@ -1,0 +1,7 @@
+{
+  "name": "Flyme game",
+  "components": [
+    "com.meizu.flyme.gamecenter/com.meizu.flyme.gamecenter.GameMainTabActivity",
+    "com.meizu.flyme.gamecenter/com.meizu.flyme.gamecenter.activity.GameMainActivity"
+  ]
+}

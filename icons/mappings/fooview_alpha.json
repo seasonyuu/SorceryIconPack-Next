@@ -1,0 +1,6 @@
+{
+  "name": "Fooview alpha",
+  "components": [
+    "com.fooview.android.fooview/com.fooview.android.fooview.MainActivity"
+  ]
+}

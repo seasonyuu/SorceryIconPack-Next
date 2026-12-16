@@ -1,0 +1,6 @@
+{
+  "name": "Qunidaye browser",
+  "components": [
+    "com.xloger.exlink.app/com.xloger.exlink.app.activity.XposedIntoActivity"
+  ]
+}

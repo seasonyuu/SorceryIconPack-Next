@@ -1,0 +1,6 @@
+{
+  "name": "Tencent ttpic",
+  "components": [
+    "com.tencent.ttpic/com.tencent.ttpic.module.MainActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Ireader",
+  "components": [
+    "com.chaozh.iReader/com.chaozh.iReader.ui.activity.WelcomeActivity",
+    "com.chaozh.iReaderFree/com.chaozh.iReader.ui.activity.WelcomeActivity"
+  ]
+}

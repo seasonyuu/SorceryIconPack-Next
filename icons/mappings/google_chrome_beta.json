@@ -1,0 +1,6 @@
+{
+  "name": "Google chrome beta",
+  "components": [
+    "com.chrome.beta/com.google.android.apps.chrome.Main"
+  ]
+}

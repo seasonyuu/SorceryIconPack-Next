@@ -1,0 +1,6 @@
+{
+  "name": "Mcdonald",
+  "components": [
+    "com.mcdonalds.app/com.mcdonalds.app.startup.SplashActivity"
+  ]
+}

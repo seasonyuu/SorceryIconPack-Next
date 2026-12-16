@@ -1,0 +1,6 @@
+{
+  "name": "Youyaoqimanhua",
+  "components": [
+    "com.u17.comic.phone/com.u17.comic.phone.activitys.FirstActivity"
+  ]
+}

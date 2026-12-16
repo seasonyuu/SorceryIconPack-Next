@@ -1,0 +1,6 @@
+{
+  "name": "Jianjie calendar",
+  "components": [
+    "com.scliang.bqcalendar/com.scliang.bqcalendar.MainActivity"
+  ]
+}

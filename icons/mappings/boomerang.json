@@ -1,0 +1,6 @@
+{
+  "name": "Boomerang",
+  "components": [
+    "com.instagram.boomerang/com.instagram.boomerang.BoomerangActivity"
+  ]
+}

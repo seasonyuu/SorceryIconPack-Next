@@ -1,0 +1,6 @@
+{
+  "name": "Flux",
+  "components": [
+    "com.justgetflux.flux/com.justgetflux.flux.FluxActivity"
+  ]
+}

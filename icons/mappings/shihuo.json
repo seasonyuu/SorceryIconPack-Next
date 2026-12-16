@@ -1,0 +1,7 @@
+{
+  "name": "Shihuo",
+  "components": [
+    "com.hupu.shihuo/com.hupu.shihuo.view.WelcomeActivity",
+    "com.hupu.shihuo/com.hupu.shihuo.view.activity.WelcomeActivity"
+  ]
+}

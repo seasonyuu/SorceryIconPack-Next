@@ -1,0 +1,6 @@
+{
+  "name": "Flyme read",
+  "components": [
+    "com.meizu.media.reader/com.meizu.media.reader.ReaderMainActivity"
+  ]
+}

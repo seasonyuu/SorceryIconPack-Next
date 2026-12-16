@@ -1,0 +1,7 @@
+{
+  "name": "Gms installer",
+  "components": [
+    "com.howie.gserverinstall/com.howie.gserverinstall.ui.MainActivity",
+    "com.howie.gserverinstall/com.howie.gserverinstallintel.activities.MainActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Meeye iconpack",
+  "components": [
+    "com.yeyebbc.meeye.iconpack/com.yeyebbc.meeye.iconpack.activities.SplashActivity",
+    "com.yeyebbc.play.meeye.iconpack/com.yeyebbc.play.meeye.iconpack.activities.SplashActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Shanbay listen",
+  "components": [
+    "com.shanbay.listen/com.shanbay.listen.activity.SplashActivity",
+    "com.shanbay.listen/com.shanbay.listen.startup.SplashActivity"
+  ]
+}

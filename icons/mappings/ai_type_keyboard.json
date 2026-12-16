@@ -1,0 +1,6 @@
+{
+  "name": "Ai type keyboard",
+  "components": [
+    "com.aitype.android/com.aitype.android.ui.installation.AItypeMainWindow"
+  ]
+}

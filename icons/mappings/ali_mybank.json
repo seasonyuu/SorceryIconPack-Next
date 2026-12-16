@@ -1,0 +1,6 @@
+{
+  "name": "Ali mybank",
+  "components": [
+    "com.mybank.android.phone/com.mybank.android.phone.MainActivity"
+  ]
+}

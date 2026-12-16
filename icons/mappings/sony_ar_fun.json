@@ -1,0 +1,6 @@
+{
+  "name": "Sony ar fun",
+  "components": [
+    "com.sonymobile.androidapp.cameraaddon.arfun/com.sonymobile.androidapp.cameraaddon.arfun.ARfunApp"
+  ]
+}

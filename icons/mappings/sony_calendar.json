@@ -1,0 +1,6 @@
+{
+  "name": "Sony calendar",
+  "components": [
+    "com.sonymobile.calendar/com.sonymobile.calendar.LaunchActivity"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Ifanr",
+  "components": [
+    "com.ifanr.activitys/com.ifanr.activitys.activity.LaunchActivity",
+    "com.ifanr.activitys/com.ifanr.activitys.ui.launch.LaunchActivity",
+    "com.ifanr.activitys/com.qihoo.util.StartActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Mctools",
+  "components": [
+    "com.duowan.groundhog.mctools/com.duowan.groundhog.mctools.activity.StarActivity"
+  ]
+}

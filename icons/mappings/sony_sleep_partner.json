@@ -1,0 +1,6 @@
+{
+  "name": "Sony sleep partner",
+  "components": [
+    "com.sonymobile.sleeppartner.xperialabs/com.sonymobile.sleeppartner.presenter.WelcomeActivity"
+  ]
+}

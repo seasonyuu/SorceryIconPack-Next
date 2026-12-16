@@ -1,0 +1,8 @@
+{
+  "name": "Samsung clock",
+  "components": [
+    "com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.ClockPackage",
+    "com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.TabletClockPackage",
+    "com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.alarm.Alarm"
+  ]
+}

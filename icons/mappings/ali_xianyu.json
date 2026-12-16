@@ -1,0 +1,11 @@
+{
+  "name": "Ali xianyu",
+  "components": [
+    "com.taobao.fleamarket/com.taobao.fleamarket.activity.InitActivity",
+    "com.taobao.idlefish/com.taobao.fleamarket.activity.InitActivity",
+    "com.taobao.idlefish/com.taobao.fleamarket.activity.InitActivity.Rect",
+    "com.taobao.idlefish/com.taobao.fleamarket.activity.InitActivity.Round",
+    "com.taobao.idlefish/com.taobao.fleamarket.home.activity.InitActivity",
+    "com.taobao.idlefish/com.taobao.fleamarket.home.activity.InitActivity.Round"
+  ]
+}

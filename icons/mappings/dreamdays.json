@@ -1,0 +1,6 @@
+{
+  "name": "Dreamdays",
+  "components": [
+    "com.guxiu.dreamdays_l/al.com.dreamdays.activity.ALWelcomeActivity"
+  ]
+}

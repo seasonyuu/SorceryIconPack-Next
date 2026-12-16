@@ -1,0 +1,7 @@
+{
+  "name": "Sony playstation network",
+  "components": [
+    "com.scee.psxandroid/com.scee.psxandroid.activity.TopActivity",
+    "com.sony.snei.psnportal/com.sony.snei.psnportal.MainActivity"
+  ]
+}

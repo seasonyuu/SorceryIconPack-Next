@@ -1,0 +1,10 @@
+{
+  "name": "Apk editor",
+  "components": [
+    "com.gmail.heagoo.apkeditor.pro/com.gmail.heagoo.apkeditor.MainActivity",
+    "com.gmail.heagoo.apkeditor.pro/com.gmail.heagoo.apkeditor.MainActivity-New1",
+    "com.gmail.heagoo.apkeditor.pro/com.gmail.heagoo.apkeditor.MainActivity-New2",
+    "com.gmail.heagoo.apkeditor.pro/com.gmail.heagoo.apkeditor.MainActivity-New4",
+    "com.gmail.heagoo.apkeditor.pro/com.gmail.heagoo.apkeditor.MainActivity-Old"
+  ]
+}

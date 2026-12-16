@@ -1,0 +1,7 @@
+{
+  "name": "Cnn news",
+  "components": [
+    "com.cnn.mobile.android.phone/com.cnn.mobile.android.phone.features.splash.SplashActivity",
+    "com.cnn.mobile.android.phone/com.cnn.mobile.android.phone.ui.SplashActivity"
+  ]
+}

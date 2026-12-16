@@ -1,0 +1,8 @@
+{
+  "name": "Game shadowmatic",
+  "components": [
+    "com.triadastudio.shadowmatic/com.inject.InjectActivity",
+    "com.triadastudio.shadowmatic/com.qihoo.util.StartActivity",
+    "com.triadastudio.shadowmatic/com.triadastudio.shadowmatic.ShadowmaticNativeActivity"
+  ]
+}

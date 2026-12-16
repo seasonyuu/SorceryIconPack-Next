@@ -1,0 +1,6 @@
+{
+  "name": "Oneplus filemanager",
+  "components": [
+    "com.oneplus.filemanager/com.oneplus.filemanager.HomePageActivity"
+  ]
+}

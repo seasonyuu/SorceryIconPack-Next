@@ -1,0 +1,6 @@
+{
+  "name": "Blud mail",
+  "components": [
+    "me.bluemail.mail/com.trtf.blue.activity.Accounts"
+  ]
+}

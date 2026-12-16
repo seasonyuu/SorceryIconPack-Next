@@ -1,0 +1,8 @@
+{
+  "name": "Bluelight filter",
+  "components": [
+    "com.geekslab.eyeprotection/com.geekslab.eyeprotection.MainActivity",
+    "jp.ne.hardyinfinity.bluelightfilter.free/jp.ne.hardyinfinity.bluelightfilter.free.StartActivity",
+    "jp.ne.hardyinfinity.bluelightfilter.nightmode/jp.ne.hardyinfinity.bluelightfilter.nightmode.SettingActivity"
+  ]
+}

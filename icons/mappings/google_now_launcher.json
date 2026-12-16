@@ -1,0 +1,6 @@
+{
+  "name": "Google now launcher",
+  "components": [
+    "com.google.android.launcher/com.google.android.launcher.StubApp"
+  ]
+}

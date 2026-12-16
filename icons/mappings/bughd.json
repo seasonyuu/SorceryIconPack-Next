@@ -1,0 +1,6 @@
+{
+  "name": "Bughd",
+  "components": [
+    "com.bughd.client/com.bughd.client.Activity.LoadingActivity"
+  ]
+}

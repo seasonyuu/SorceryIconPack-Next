@@ -1,0 +1,6 @@
+{
+  "name": "Weche",
+  "components": [
+    "cn.buding.martin/cn.buding.martin.activity.SplashActivity"
+  ]
+}

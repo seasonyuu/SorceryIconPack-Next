@@ -1,0 +1,7 @@
+{
+  "name": "Nga player community",
+  "components": [
+    "gov.pianzong.androidnga/com.qihoo.util.StartActivity",
+    "gov.pianzong.androidnga/gov.pianzong.androidnga.activity.LoadingActivity"
+  ]
+}

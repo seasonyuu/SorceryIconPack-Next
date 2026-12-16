@@ -1,0 +1,6 @@
+{
+  "name": "Battery taskmaster",
+  "components": [
+    "cn.jianyu.taskmaster/cn.jianyu.taskmaster.activities.MainActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Linkedin",
+  "components": [
+    "com.linkedin.android/com.linkedin.android.authenticator.LaunchActivity"
+  ]
+}

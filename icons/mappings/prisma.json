@@ -1,0 +1,7 @@
+{
+  "name": "Prisma",
+  "components": [
+    "com.neuralprisma/com.prisma.activity.CameraActivity",
+    "com.neuralprisma/com.prisma.ui.starter.StarterActivity"
+  ]
+}

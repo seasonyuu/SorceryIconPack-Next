@@ -1,0 +1,6 @@
+{
+  "name": "Mega",
+  "components": [
+    "mega.privacy.android.app/mega.privacy.android.app.LauncherActivity"
+  ]
+}

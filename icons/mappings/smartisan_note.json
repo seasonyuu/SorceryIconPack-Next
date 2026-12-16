@@ -1,0 +1,7 @@
+{
+  "name": "Smartisan note",
+  "components": [
+    "com.smartisan.notes/com.smartisan.notes.NewNotesActivity",
+    "com.smartisan.notes/com.smartisan.notes.NotesActivity"
+  ]
+}

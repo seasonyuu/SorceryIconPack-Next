@@ -1,0 +1,6 @@
+{
+  "name": "Flat style bar indicators",
+  "components": [
+    "com.bocharov.xposed.fsbi/com.bocharov.xposed.fsbi.settings.Main"
+  ]
+}

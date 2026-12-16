@@ -1,0 +1,6 @@
+{
+  "name": "Netease gacha",
+  "components": [
+    "com.netease.gacha/com.netease.gacha.module.splash.activity.SplashActivity"
+  ]
+}

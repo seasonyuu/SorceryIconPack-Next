@@ -1,0 +1,6 @@
+{
+  "name": "Every wiki",
+  "components": [
+    "net.nebulium.wiki/net.nebulium.wiki.activities.BrowserActivity"
+  ]
+}

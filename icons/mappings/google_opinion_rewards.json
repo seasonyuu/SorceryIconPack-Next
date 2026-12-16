@@ -1,0 +1,6 @@
+{
+  "name": "Google opinion rewards",
+  "components": [
+    "com.google.android.apps.paidtasks/com.google.android.apps.paidtasks.LaunchActivity"
+  ]
+}

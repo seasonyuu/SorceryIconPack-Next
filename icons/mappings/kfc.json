@@ -1,0 +1,6 @@
+{
+  "name": "Kfc",
+  "components": [
+    "com.yek.android.kfc.activitys/com.yum.brandkfc.SplashAct"
+  ]
+}

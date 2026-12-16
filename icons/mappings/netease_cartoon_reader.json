@@ -1,0 +1,7 @@
+{
+  "name": "Netease cartoon reader",
+  "components": [
+    "com.netease.cartoonreader/com.netease.cartoonreader.activity.ComicStartFlashActivity",
+    "com.netease.cartoonreader/com.qihoo.util.StartActivity"
+  ]
+}

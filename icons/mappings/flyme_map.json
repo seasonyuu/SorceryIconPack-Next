@@ -1,0 +1,6 @@
+{
+  "name": "Flyme map",
+  "components": [
+    "com.meizu.net.map/com.meizu.net.map.MainMapActivity"
+  ]
+}

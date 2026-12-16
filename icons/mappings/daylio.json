@@ -1,0 +1,6 @@
+{
+  "name": "Daylio",
+  "components": [
+    "net.daylio/net.daylio.activities.OverviewActivity"
+  ]
+}

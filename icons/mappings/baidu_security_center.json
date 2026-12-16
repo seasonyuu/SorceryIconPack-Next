@@ -1,0 +1,6 @@
+{
+  "name": "Baidu security center",
+  "components": [
+    "com.baidu.passport.securitycenter/com.baidu.passport.securitycenter.activity.SplashActivity"
+  ]
+}

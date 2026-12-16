@@ -1,0 +1,7 @@
+{
+  "name": "Xingse",
+  "components": [
+    "cn.danatech.xingseapp/com.qihoo.util.StartActivity",
+    "cn.danatech.xingseapp/com.xingse.app.pages.startup.SplashScreenActivity"
+  ]
+}

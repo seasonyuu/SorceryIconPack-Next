@@ -1,0 +1,6 @@
+{
+  "name": "Acfun",
+  "components": [
+    "tv.acfundanmaku.video/tv.acfun.core.view.activity.SplashActivity"
+  ]
+}

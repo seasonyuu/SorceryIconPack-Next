@@ -1,0 +1,6 @@
+{
+  "name": "Xplore file manager",
+  "components": [
+    "com.lonelycatgames.Xplore/com.lonelycatgames.Xplore.Browser"
+  ]
+}

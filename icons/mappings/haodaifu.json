@@ -1,0 +1,6 @@
+{
+  "name": "Haodaifu",
+  "components": [
+    "com.haodf.android/com.haodf.android.activity.SplashActivity"
+  ]
+}

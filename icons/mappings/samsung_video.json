@@ -1,0 +1,6 @@
+{
+  "name": "Samsung video",
+  "components": [
+    "com.samsung.android.onlinevideo/com.samsung.android.onlinevideo.list.activity.VideoList"
+  ]
+}

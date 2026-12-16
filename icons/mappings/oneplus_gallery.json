@@ -1,0 +1,6 @@
+{
+  "name": "Oneplus gallery",
+  "components": [
+    "com.oneplus.gallery/com.oneplus.gallery.OPGalleryActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Flipboard",
+  "components": [
+    "flipboard.app/flipboard.activities.LaunchActivityAlias"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Taptap",
+  "components": [
+    "com.taptap/com.play.taptap.ui.MainAct"
+  ]
+}

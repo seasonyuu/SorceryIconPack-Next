@@ -1,0 +1,6 @@
+{
+  "name": "Ali dingding",
+  "components": [
+    "com.alibaba.android.rimet/com.alibaba.android.rimet.biz.SplashActivity"
+  ]
+}

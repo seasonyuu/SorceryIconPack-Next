@@ -1,0 +1,6 @@
+{
+  "name": "Rippple",
+  "components": [
+    "mathieumaree.rippple/mathieumaree.rippple.ui.activities.MainActivity"
+  ]
+}

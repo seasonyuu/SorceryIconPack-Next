@@ -1,0 +1,7 @@
+{
+  "name": "Fx file explorer",
+  "components": [
+    "nextapp.fx/nextapp.fx.ui.ExplorerActivity",
+    "nextapp.fx/nextapp.fx.ui.textedit.TextEditorActivity"
+  ]
+}

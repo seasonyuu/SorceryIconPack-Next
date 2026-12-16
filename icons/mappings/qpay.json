@@ -1,0 +1,6 @@
+{
+  "name": "Qpay",
+  "components": [
+    "com.wokee.qpay/com.wokee.qpay.EmptyActivity"
+  ]
+}

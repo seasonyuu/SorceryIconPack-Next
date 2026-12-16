@@ -1,0 +1,6 @@
+{
+  "name": "Huawei phone clone",
+  "components": [
+    "com.hicloud.android.clone/com.huawei.android.clone.activity.sender.ChooseRecevieSendActivity"
+  ]
+}

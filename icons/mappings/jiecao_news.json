@@ -1,0 +1,6 @@
+{
+  "name": "Jiecao news",
+  "components": [
+    "com.jiecao.news.jiecaonews/com.jiecao.news.jiecaonews.view.activity.StartActivity"
+  ]
+}

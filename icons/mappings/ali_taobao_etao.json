@@ -1,0 +1,7 @@
+{
+  "name": "Ali taobao etao",
+  "components": [
+    "com.taobao.etao/com.etao.mobile.start.Welcome",
+    "com.taobao.etao/com.taobao.sns.activity.LaunchActivity"
+  ]
+}

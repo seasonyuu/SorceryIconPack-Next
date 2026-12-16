@@ -1,0 +1,6 @@
+{
+  "name": "Huawei compass",
+  "components": [
+    "com.huawei.compass/com.huawei.compass.MainActivity"
+  ]
+}

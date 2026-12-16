@@ -1,0 +1,6 @@
+{
+  "name": "Douban fm",
+  "components": [
+    "com.douban.radio/com.douban.radio.ui.WelcomeActivity"
+  ]
+}

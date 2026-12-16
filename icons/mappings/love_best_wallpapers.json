@@ -1,0 +1,6 @@
+{
+  "name": "Love best wallpapers",
+  "components": [
+    "com.my.lovebestapplication/com.my.lovebestapplication.LoadingNewActivity"
+  ]
+}

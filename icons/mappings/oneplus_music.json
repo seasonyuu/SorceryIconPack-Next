@@ -1,0 +1,6 @@
+{
+  "name": "Oneplus music",
+  "components": [
+    "net.oneplus.music/net.oneplus.music.activity.MainActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Olympus image share",
+  "components": [
+    "jp.olympusimaging.oishare/jp.olympusimaging.oishare.splash.SplashActivity"
+  ]
+}

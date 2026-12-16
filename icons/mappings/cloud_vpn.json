@@ -1,0 +1,7 @@
+{
+  "name": "Cloud vpn",
+  "components": [
+    "net.bypass.vpn/com.qihoo.util.StartActivity",
+    "net.bypass.vpn/net.bypass.vpn.ui.MainActivity"
+  ]
+}

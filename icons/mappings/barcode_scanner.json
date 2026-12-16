@@ -1,0 +1,6 @@
+{
+  "name": "Barcode scanner",
+  "components": [
+    "com.google.zxing.client.android/com.google.zxing.client.android.CaptureActivity"
+  ]
+}

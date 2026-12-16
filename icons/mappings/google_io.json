@@ -1,0 +1,6 @@
+{
+  "name": "Google io",
+  "components": [
+    "com.google.samples.apps.iosched/com.google.samples.apps.iosched.explore.ExploreIOActivity"
+  ]
+}

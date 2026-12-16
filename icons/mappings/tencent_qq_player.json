@@ -1,0 +1,7 @@
+{
+  "name": "Tencent qq player",
+  "components": [
+    "com.tencent.research.drop/com.tencent.research.drop.FileManager",
+    "com.tencent.research.drop/com.tencent.research.drop.GuideActivity"
+  ]
+}

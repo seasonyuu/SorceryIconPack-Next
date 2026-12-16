@@ -1,0 +1,6 @@
+{
+  "name": "Samsung game tunner",
+  "components": [
+    "com.samsung.android.gametuner.thin/com.samsung.android.gametuner.thin.activity.SplashActivity"
+  ]
+}

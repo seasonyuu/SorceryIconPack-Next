@@ -1,0 +1,6 @@
+{
+  "name": "Sound recorder",
+  "components": [
+    "com.android.soundrecorder/com.android.soundrecorder.SoundRecorder"
+  ]
+}

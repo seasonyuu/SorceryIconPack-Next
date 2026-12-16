@@ -1,0 +1,7 @@
+{
+  "name": "Fanliwang",
+  "components": [
+    "com.fanli.android.apps/com.fanli.android.activity.SplashActivity",
+    "com.fanli.android.apps/com.fanli.android.basicarc.ui.activity.SplashActivity"
+  ]
+}

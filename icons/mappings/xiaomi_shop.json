@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi shop",
+  "components": [
+    "com.xiaomi.shop/com.xiaomi.shop.activity.MainTabActivity"
+  ]
+}

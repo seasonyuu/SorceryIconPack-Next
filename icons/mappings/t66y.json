@@ -1,0 +1,7 @@
+{
+  "name": "T66y",
+  "components": [
+    "com.cl.newt66y/com.cl.newt66y.MainActivity",
+    "com.cl.tjdzj.newt66y/com.qihoo.util.StartActivity"
+  ]
+}

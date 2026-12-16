@@ -1,0 +1,6 @@
+{
+  "name": "Adobe photoshop",
+  "components": [
+    "com.adobe.psmobile/com.adobe.psmobile.SplashScreen"
+  ]
+}

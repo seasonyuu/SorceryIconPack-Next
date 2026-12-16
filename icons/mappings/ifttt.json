@@ -1,0 +1,7 @@
+{
+  "name": "Ifttt",
+  "components": [
+    "com.ifttt.ifttt/com.ifttt.ifttt.HomeActivity",
+    "com.ifttt.ifttt/com.ifttt.ifttt.home.HomeActivity"
+  ]
+}

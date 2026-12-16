@@ -1,0 +1,6 @@
+{
+  "name": "Jiemian news",
+  "components": [
+    "com.jiemian.news/com.jiemian.news.activity.SplashActivity"
+  ]
+}

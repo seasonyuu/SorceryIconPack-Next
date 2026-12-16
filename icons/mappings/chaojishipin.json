@@ -1,0 +1,9 @@
+{
+  "name": "Chaojishipin",
+  "components": [
+    "com.chaojishipin.sarrs/com.chaojishipin.custom.activity.ChaojishipinSplashActivity",
+    "com.chaojishipin.sarrs/com.chaojishipin.sarrs.activity.ChaojishipinSplashActivity",
+    "com.chaojishipin.sarrs/com.elinkway.infinitemovies.ui.activity.SplashActivity",
+    "com.chaojishipin.sarrs/com.qihoo.util.StartActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Game the last banacat",
+  "components": [
+    "com.StudioHORANG.TheLastBanacat/com.unity3d.player.UnityPlayerActivity"
+  ]
+}

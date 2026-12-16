@@ -1,0 +1,6 @@
+{
+  "name": "Blizzard wow armory",
+  "components": [
+    "com.blizzard.wow/com.blizzard.wow.app.page.PageActivity"
+  ]
+}

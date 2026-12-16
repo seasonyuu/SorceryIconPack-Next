@@ -1,0 +1,6 @@
+{
+  "name": "Android authority",
+  "components": [
+    "com.androidauthority.app/com.androidauthority.app.ui.activity.SplashActivity"
+  ]
+}

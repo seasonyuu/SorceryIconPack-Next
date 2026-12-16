@@ -1,0 +1,7 @@
+{
+  "name": "Flyme wallet",
+  "components": [
+    "com.meizu.flyme.wallet/com.meizu.flyme.wallet.activity.LaunchActivity",
+    "com.meizu.flyme.wallet/com.meizu.flyme.wallet.activity.WalletTabActivity"
+  ]
+}

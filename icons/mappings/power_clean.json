@@ -1,0 +1,6 @@
+{
+  "name": "Power clean",
+  "components": [
+    "com.lionmobi.powerclean/com.lionmobi.powerclean.activity.SplashActivity"
+  ]
+}

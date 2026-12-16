@@ -1,0 +1,6 @@
+{
+  "name": "Android central",
+  "components": [
+    "com.androidcentral.app/com.androidcentral.app.HomeActivity"
+  ]
+}

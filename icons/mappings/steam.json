@@ -1,0 +1,6 @@
+{
+  "name": "Steam",
+  "components": [
+    "com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.MainActivity"
+  ]
+}

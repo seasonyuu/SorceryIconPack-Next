@@ -1,0 +1,9 @@
+{
+  "name": "One",
+  "components": [
+    "one.hh.oneclient/com.qihoo.util.StartActivity",
+    "one.hh.oneclient/com.stub.plugin.Stub01",
+    "one.hh.oneclient/com.stub.stub01.Stub01",
+    "one.hh.oneclient/one.hh.oneclient.activitys.OneClient"
+  ]
+}

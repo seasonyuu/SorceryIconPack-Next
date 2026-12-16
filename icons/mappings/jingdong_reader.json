@@ -1,0 +1,8 @@
+{
+  "name": "Jingdong reader",
+  "components": [
+    "com.jingdong.app.reader/com.jingdong.app.reader.MainActivity",
+    "com.jingdong.app.reader/com.jingdong.app.reader.activity.MainActivity",
+    "com.jingdong.app.reader/com.jingdong.app.reader.main_activity.view.MainActivity"
+  ]
+}

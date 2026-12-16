@@ -1,0 +1,6 @@
+{
+  "name": "Ttbook",
+  "components": [
+    "com.martian.ttbook/com.martian.mibook.EnterActivity"
+  ]
+}

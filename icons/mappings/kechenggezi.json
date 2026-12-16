@@ -1,0 +1,7 @@
+{
+  "name": "Kechenggezi",
+  "components": [
+    "fm.jihua.kecheng/fm.jihua.kecheng.ui.activity.BaseSplashActivity",
+    "fm.jihua.kecheng/fm.jihua.kecheng.ui.activity.home.HomeActivity"
+  ]
+}

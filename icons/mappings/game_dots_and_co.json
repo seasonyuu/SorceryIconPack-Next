@@ -1,0 +1,7 @@
+{
+  "name": "Game dots and co",
+  "components": [
+    "com.weplaydots.plus/com.appboy.unity.prime31compatible.AppboyUnityPlayerNativeActivity",
+    "com.weplaydots.plus/com.weplaydots.plus.PlusActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Oneplus contacts",
+  "components": [
+    "com.android.contacts/com.oneplus.contacts.activities.OPPeopleActivity"
+  ]
+}

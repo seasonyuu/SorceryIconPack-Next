@@ -1,0 +1,6 @@
+{
+  "name": "Icbc bank",
+  "components": [
+    "com.icbc/com.icbc.activity.init.LoadingActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Google androidify",
+  "components": [
+    "com.google.android.apps.androidify/com.google.android.apps.androidify.Androidify"
+  ]
+}

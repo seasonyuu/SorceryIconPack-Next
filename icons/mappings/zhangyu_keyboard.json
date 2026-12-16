@@ -1,0 +1,6 @@
+{
+  "name": "Zhangyu keyboard",
+  "components": [
+    "com.komoxo.octopusime/com.komoxo.chocolateime.activity.SettingActivity"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Jinritoutiao",
+  "components": [
+    "com.ss.android.article.lite/com.ss.android.article.lite.activity.SplashActivity",
+    "com.ss.android.article.news/com.ss.android.article.news.MainActivityBadge0",
+    "com.ss.android.article.news/com.ss.android.article.news.activity.MainActivity",
+    "com.ss.android.article.news/com.ss.android.article.news.activity.SplashActivity",
+    "com.ss.android.article.news/com.ss.android.article.news.activity.SplashBadgeActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Facebook messenger",
+  "components": [
+    "com.facebook.orca/com.facebook.orca.auth.StartScreenActivity"
+  ]
+}

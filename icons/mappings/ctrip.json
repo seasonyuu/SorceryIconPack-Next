@@ -1,0 +1,11 @@
+{
+  "name": "Ctrip",
+  "components": [
+    "ctrip.android.view/ctrip.android.view.home.CtripDeclarationActivity",
+    "ctrip.android.view/ctrip.android.view.home.CtripSplashActivity",
+    "ctrip.android.view/ctrip.android.view.splash.CtripSplashActivity",
+    "ctrip.android.view/ctrip.android.view.view.CtripDeclarationActivity",
+    "ctrip.android.view/ctrip.base.ui.splash.CtripSplashActivity",
+    "ctrip.android.view/ctrip.business.splash.CtripSplashActivity"
+  ]
+}

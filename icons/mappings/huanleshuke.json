@@ -1,0 +1,6 @@
+{
+  "name": "Huanleshuke",
+  "components": [
+    "com.kuangxiang.novel/com.kuangxiang.novel.activity.WelcomeActivity"
+  ]
+}

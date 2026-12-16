@@ -1,0 +1,6 @@
+{
+  "name": "Flyme video",
+  "components": [
+    "com.meizu.media.video/com.meizu.media.video.VideoMainActivity"
+  ]
+}

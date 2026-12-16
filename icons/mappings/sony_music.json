@@ -1,0 +1,6 @@
+{
+  "name": "Sony music",
+  "components": [
+    "com.sonyericsson.music/com.sonyericsson.music.MusicActivity"
+  ]
+}

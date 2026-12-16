@@ -1,0 +1,6 @@
+{
+  "name": "Spdbccc",
+  "components": [
+    "com.spdbccc.app/com.spdbccc.app.activity.SplashActivity"
+  ]
+}

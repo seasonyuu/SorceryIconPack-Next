@@ -1,0 +1,6 @@
+{
+  "name": "Tencent qq sport",
+  "components": [
+    "com.tencent.qqsports/com.tencent.qqsports.ui.SplashActivity"
+  ]
+}

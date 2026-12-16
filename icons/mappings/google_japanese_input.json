@@ -1,0 +1,6 @@
+{
+  "name": "Google japanese input",
+  "components": [
+    "com.google.android.inputmethod.japanese/com.google.android.apps.inputmethod.libs.framework.core.LauncherActivity"
+  ]
+}

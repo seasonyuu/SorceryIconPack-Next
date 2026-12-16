@@ -1,0 +1,10 @@
+{
+  "name": "Supersu material",
+  "components": [
+    "eu.chainfire.supersu/eu.chainfire.supersu.MainActivity-Chip",
+    "eu.chainfire.supersu/eu.chainfire.supersu.MainActivity-Material",
+    "eu.chainfire.supersu/eu.chainfire.supersu.MainActivity-Original",
+    "eu.chainfire.supersu/eu.chainfire.supersu.MainActivity-SuperAndy",
+    "eu.chainfire.supersu/eu.chainfire.supersu.MainActivity-SuperSU"
+  ]
+}

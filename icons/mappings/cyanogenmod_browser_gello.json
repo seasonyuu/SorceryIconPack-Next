@@ -1,0 +1,6 @@
+{
+  "name": "Cyanogenmod browser gello",
+  "components": [
+    "org.cyanogenmod.gello.browser/com.android.browser.BrowserLauncher"
+  ]
+}

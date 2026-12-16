@@ -1,0 +1,7 @@
+{
+  "name": "Tujiedianying",
+  "components": [
+    "com.wzm.moviepic/com.wzm.moviepic.SplashActivity",
+    "com.wzm.moviepic/com.wzm.moviepic.ui.activity.SplashActivity"
+  ]
+}

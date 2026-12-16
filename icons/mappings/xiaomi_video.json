@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi video",
+  "components": [
+    "com.miui.video/com.miui.video.HomeActivity"
+  ]
+}

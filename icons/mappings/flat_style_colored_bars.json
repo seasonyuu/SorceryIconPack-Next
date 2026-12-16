@@ -1,0 +1,6 @@
+{
+  "name": "Flat style colored bars",
+  "components": [
+    "com.bocharov.xposed.fscb/com.bocharov.xposed.fscb.settings.ModuleSettings"
+  ]
+}

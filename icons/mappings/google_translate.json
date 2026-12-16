@@ -1,0 +1,6 @@
+{
+  "name": "Google translate",
+  "components": [
+    "com.google.android.apps.translate/com.google.android.apps.translate.TranslateActivity"
+  ]
+}

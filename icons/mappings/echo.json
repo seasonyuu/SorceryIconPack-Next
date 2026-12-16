@@ -1,0 +1,7 @@
+{
+  "name": "Echo",
+  "components": [
+    "com.kibey.echo/com.kibey.echo.ui.account.EchoDexLoadingActivity",
+    "com.kibey.echo/com.kibey.echo.ui.account.EchoLoadingActivity"
+  ]
+}

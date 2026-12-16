@@ -1,0 +1,10 @@
+{
+  "name": "Kuaiya",
+  "components": [
+    "com.dewmobile.kuaiya.play/com.dewmobile.kuaiya.act.DmStartupActivity",
+    "com.dewmobile.kuaiya.play/com.dewmobile.kuaiya.activity.DmStartupActivity",
+    "com.dewmobile.kuaiya.play/com.dewmobile.kuaiya.activity.MainActivity",
+    "com.dewmobile.kuaiya/com.dewmobile.kuaiya.act.DmStartupActivity",
+    "com.dewmobile.kuaiya/com.dewmobile.kuaiya.activity.DmStartupActivity"
+  ]
+}

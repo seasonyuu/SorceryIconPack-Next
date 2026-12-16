@@ -1,0 +1,8 @@
+{
+  "name": "App backup restore transfer",
+  "components": [
+    "mobi.infolife.appbackup/mobi.infolife.appbackup.ui.screen.mainpage.HomeActivity",
+    "mobi.infolife.appbackup/mobi.infolife.appbackup.ui.screen.welcome.ActivityGuide6",
+    "mobi.infolife.appbackuppro/mobi.infolife.appbackup.ui.screen.mainpage.HomeActivity"
+  ]
+}

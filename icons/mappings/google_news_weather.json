@@ -1,0 +1,6 @@
+{
+  "name": "Google news weather",
+  "components": [
+    "com.google.android.apps.genie.geniewidget/com.google.android.apps.genie.geniewidget.activities.NewsActivity"
+  ]
+}

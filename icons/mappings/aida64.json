@@ -1,0 +1,6 @@
+{
+  "name": "Aida64",
+  "components": [
+    "com.finalwire.aida64/com.finalwire.aida64.HHMainActivity"
+  ]
+}

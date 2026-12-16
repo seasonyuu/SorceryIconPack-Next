@@ -1,0 +1,7 @@
+{
+  "name": "Xiaomi account",
+  "components": [
+    "com.xiaomi.account/com.xiaomi.account.ui.AccountSettingsActivity",
+    "com.xiaomi.account/com.xiaomi.account.ui.MainAccountActivity"
+  ]
+}

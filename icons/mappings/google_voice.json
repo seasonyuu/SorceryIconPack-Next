@@ -1,0 +1,6 @@
+{
+  "name": "Google voice",
+  "components": [
+    "com.google.android.apps.googlevoice/com.google.android.apps.googlevoice.SplashActivity"
+  ]
+}

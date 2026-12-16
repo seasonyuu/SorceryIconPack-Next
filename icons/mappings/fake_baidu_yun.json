@@ -1,0 +1,9 @@
+{
+  "name": "Fake baidu yun",
+  "components": [
+    "com.downloading.main.baiduyundownload/com.downloading.main.baiduyundownload.home.DrawerHomeActivity",
+    "com.downloading.main.baiduyundownload/com.downloading.main.baiduyundownload.home.HomeFileActivity",
+    "com.downloading.main.baiduyundownload/com.downloading.main.baiduyundownload.splash.S",
+    "com.downloading.main.baiduyundownload/com.downloading.main.baiduyundownload.splash.SplashActivity"
+  ]
+}

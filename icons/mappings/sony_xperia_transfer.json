@@ -1,0 +1,6 @@
+{
+  "name": "Sony xperia transfer",
+  "components": [
+    "com.sonymobile.xperiatransfermobile/com.sonymobile.xperiatransfermobile.ui.LaunchActivity"
+  ]
+}

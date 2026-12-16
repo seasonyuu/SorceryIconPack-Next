@@ -1,0 +1,7 @@
+{
+  "name": "Google messenger",
+  "components": [
+    "com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity",
+    "com.google.android.apps.messaging/com.mplus.lib.Main_ff263238"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Baidu waimai",
+  "components": [
+    "com.baidu.lbs.waimai/com.baidu.lbs.waimai.SplashActivity"
+  ]
+}

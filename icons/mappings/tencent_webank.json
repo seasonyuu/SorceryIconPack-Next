@@ -1,0 +1,7 @@
+{
+  "name": "Tencent webank",
+  "components": [
+    "com.webank.wemoney/com.webank.wemoney.EmptyActivity",
+    "com.webank.wemoney/com.webank.wemoney.MainActivity"
+  ]
+}

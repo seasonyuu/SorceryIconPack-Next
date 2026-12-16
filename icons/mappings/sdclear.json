@@ -1,0 +1,6 @@
+{
+  "name": "Sdclear",
+  "components": [
+    "com.ktls.fileinfo/com.ktls.fileinfo.MainSDClear"
+  ]
+}

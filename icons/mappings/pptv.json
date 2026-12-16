@@ -1,0 +1,9 @@
+{
+  "name": "Pptv",
+  "components": [
+    "com.pplive.androidphone.nubia/com.pplive.androidphone.ui.FirstActivity",
+    "com.pplive.androidphone/com.pplive.androidphone.StartActivity",
+    "com.pplive.androidphone/com.pplive.androidphone.ui.FirstActivity",
+    "com.pplive.androidphone/com.qihoo.util.StartActivity"
+  ]
+}

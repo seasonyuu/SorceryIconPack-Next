@@ -1,0 +1,6 @@
+{
+  "name": "Samsung contacts",
+  "components": [
+    "com.samsung.android.contacts/com.android.contacts.activities.PeopleActivity"
+  ]
+}

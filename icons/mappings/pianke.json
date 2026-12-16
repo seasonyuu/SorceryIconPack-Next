@@ -1,0 +1,6 @@
+{
+  "name": "Pianke",
+  "components": [
+    "com.pianke.client/com.pianke.client.ui.activity.SplashActivity"
+  ]
+}

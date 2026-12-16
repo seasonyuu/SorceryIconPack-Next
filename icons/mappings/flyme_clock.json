@@ -1,0 +1,7 @@
+{
+  "name": "Flyme clock",
+  "components": [
+    "com.android.alarmclock/com.meizu.flyme.alarmclock.AlarmClock",
+    "com.android.alarmclock/com.meizu.flyme.alarmclock.DeskClock"
+  ]
+}

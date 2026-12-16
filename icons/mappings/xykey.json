@@ -1,0 +1,6 @@
+{
+  "name": "Xykey",
+  "components": [
+    "com.naxy.xykey/com.naxy.xykey.activity.ActivityMain"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Readlaw",
+  "components": [
+    "com.tiantonglaw.readlaw/com.tiantonglaw.readlaw.LaunchActivity",
+    "com.tiantonglaw.readlaw/com.tiantonglaw.readlaw.main.LoadingActivity"
+  ]
+}

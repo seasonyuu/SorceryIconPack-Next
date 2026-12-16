@@ -1,0 +1,6 @@
+{
+  "name": "Tencent file manager",
+  "components": [
+    "com.tencent.FileManager/com.fteam.openmaster.SplashActivity"
+  ]
+}

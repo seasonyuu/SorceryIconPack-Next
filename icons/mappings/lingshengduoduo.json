@@ -1,0 +1,6 @@
+{
+  "name": "Lingshengduoduo",
+  "components": [
+    "com.shoujiduoduo.ringtone/com.shoujiduoduo.ringtone.activity.WelcomeActivity"
+  ]
+}

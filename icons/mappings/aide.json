@@ -1,0 +1,6 @@
+{
+  "name": "Aide",
+  "components": [
+    "com.aide.ui/com.aide.ui.MainActivity"
+  ]
+}

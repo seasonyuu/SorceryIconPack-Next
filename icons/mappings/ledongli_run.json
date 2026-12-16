@@ -1,0 +1,6 @@
+{
+  "name": "Ledongli run",
+  "components": [
+    "cn.ledongli.runner/cn.ledongli.runner.ui.activity.SplashScreenActivity"
+  ]
+}

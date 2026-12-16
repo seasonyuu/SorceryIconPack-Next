@@ -1,0 +1,13 @@
+{
+  "name": "Wifi key",
+  "components": [
+    "com.halo.wifikey.wifilocating/com.halo.wifikey.wifilocating.ui.activity.WelcomeActivity",
+    "com.halo.wifikey.wifilocating/com.lantern.launcher.ui.MainActivity",
+    "com.halo.wifikey.wifilocating/com.qihoo.util.StartActivity",
+    "com.lfqy.wifilocating/com.lfqy.wifilocating.ui.activity.HomeActivity",
+    "com.snda.wifilocating/com.lantern.launcher.ui.MainActivity",
+    "com.snda.wifilocating/com.qihoo.util.StartActivity",
+    "com.snda.wifilocating/com.snda.wifilocating.ui.activity.HomeActivity",
+    "com.snda.wifilocating/com.snda.wifilocating.ui.activity.WelcomeActivity"
+  ]
+}

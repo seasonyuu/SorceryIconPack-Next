@@ -1,0 +1,6 @@
+{
+  "name": "Game tencent hlddz",
+  "components": [
+    "com.qqgame.hlddz/com.qqgame.hlddz.NewHLDDZ"
+  ]
+}

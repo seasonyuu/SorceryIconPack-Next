@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi settings",
+  "components": [
+    "com.android.settings/com.android.settings.MiuiSettings"
+  ]
+}

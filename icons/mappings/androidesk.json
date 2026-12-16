@@ -1,0 +1,7 @@
+{
+  "name": "Androidesk",
+  "components": [
+    "com.androidesk/com.adesk.picasso.view.HomeActivity",
+    "com.androidesk/com.adesk.picasso.view.MainActivity"
+  ]
+}

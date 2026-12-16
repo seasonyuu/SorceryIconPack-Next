@@ -1,0 +1,6 @@
+{
+  "name": "Android nify",
+  "components": [
+    "tk.wasdennnoch.androidn_ify/tk.wasdennnoch.androidn_ify.SettingsAlias"
+  ]
+}

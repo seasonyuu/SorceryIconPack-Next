@@ -1,0 +1,6 @@
+{
+  "name": "Alibaba",
+  "components": [
+    "com.alibaba.wireless/com.alibaba.wireless.v5.LauncherActivity"
+  ]
+}

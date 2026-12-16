@@ -1,0 +1,12 @@
+{
+  "name": "Nico stytool nilimengmeng",
+  "components": [
+    "nico.styTool/dump.g.d",
+    "nico.styTool/nico.SimpleActivity",
+    "nico.styTool/nico.styTool.MainActivity",
+    "nico.styTool/nico.styTool.MainTab_smali",
+    "nico.styTool/nico.styTool.SplashActivity",
+    "nico.styTool/nico.styTool.i",
+    "nico.styTool/nico.styTool.proguard"
+  ]
+}

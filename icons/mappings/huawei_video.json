@@ -1,0 +1,6 @@
+{
+  "name": "Huawei video",
+  "components": [
+    "com.huawei.himovie/com.huawei.himovie.ui.login.SplashScreenActivity"
+  ]
+}

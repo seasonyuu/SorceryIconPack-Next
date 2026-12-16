@@ -1,0 +1,6 @@
+{
+  "name": "Keep health",
+  "components": [
+    "com.gotokeep.keep/com.gotokeep.keep.activity.SplashActivity"
+  ]
+}

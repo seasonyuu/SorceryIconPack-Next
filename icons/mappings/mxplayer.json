@@ -1,0 +1,10 @@
+{
+  "name": "Mxplayer",
+  "components": [
+    "com.mxtech.videoplayer.ad/com.mxtech.videoplayer.ad.ActivityMediaList",
+    "com.mxtech.videoplayer.ad/com.mxtech.videoplayer.pro.ActivityMediaList",
+    "com.mxtech.videoplayer.pro/com.mxtech.videoplayer.ActivityMediaList",
+    "com.mxtech.videoplayer.pro/com.mxtech.videoplayer.ad.ActivityMediaList",
+    "com.mxtech.videoplayer.pro/com.mxtech.videoplayer.pro.ActivityMediaList"
+  ]
+}

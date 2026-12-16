@@ -1,0 +1,6 @@
+{
+  "name": "Chelaile",
+  "components": [
+    "com.ygkj.chelaile.standard/dev.xesam.chelaile.app.module.func.SplashActivity"
+  ]
+}

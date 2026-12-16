@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi calendar",
+  "components": [
+    "com.android.calendar/com.android.calendar.homepage.AllInOneActivity"
+  ]
+}

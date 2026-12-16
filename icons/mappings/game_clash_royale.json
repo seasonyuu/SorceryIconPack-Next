@@ -1,0 +1,22 @@
+{
+  "name": "Game clash royale",
+  "components": [
+    "com.supercell.clashroyale.baidu/com.supercell.clashroyale.GameAppKunlun",
+    "com.supercell.clashroyale.ewan.leshi/cn.ewan.supersdk.activity.SplashActivity",
+    "com.supercell.clashroyale.ewan/cn.ewan.supersdk.activity.SplashActivity",
+    "com.supercell.clashroyale.guopan/com.xx.proxy.demo.MainActivityProxy",
+    "com.supercell.clashroyale.huawei/com.supercell.clashroyale.GameAppKunlun",
+    "com.supercell.clashroyale.kunlun/com.supercell.clashroyale.GameAppKunlun",
+    "com.supercell.clashroyale.lenovo/com.lenovo.lsf.gamesdk.ui.WelcomeActivity",
+    "com.supercell.clashroyale.m7659.bsj/com.anguotech.xsdk.xactivity.XsdkSplashActivity",
+    "com.supercell.clashroyale.mi/com.supercell.clashroyale.mi.GameAppXiaomi",
+    "com.supercell.clashroyale.mz/com.supercell.clashroyale.GameAppKunlun",
+    "com.supercell.clashroyale.nearme.gamecenter/com.supercell.clashroyale.GameAppKunlun",
+    "com.supercell.clashroyale.qihoo/com.supercell.clashroyale.GameAppKunlun",
+    "com.supercell.clashroyale.uc/com.supercell.clashroyale.uc.GameApp",
+    "com.supercell.clashroyale.vivo/com.supercell.clashroyale.GameAppKunlun",
+    "com.supercell.clashroyale.wdj/com.supercell.clashroyale.GameAppKunlun",
+    "com.supercell.clashroyale/com.supercell.clashroyale.GameApp",
+    "com.tencent.tmgp.supercell.clashroyale/com.tencent.tmgp.supercell.clashroyale.GameAppTencent"
+  ]
+}

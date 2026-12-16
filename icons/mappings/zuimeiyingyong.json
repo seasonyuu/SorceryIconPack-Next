@@ -1,0 +1,6 @@
+{
+  "name": "Zuimeiyingyong",
+  "components": [
+    "com.brixd.niceapp/com.brixd.niceapp.activity.SplashActivity"
+  ]
+}

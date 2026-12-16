@@ -1,0 +1,9 @@
+{
+  "name": "Samsung music",
+  "components": [
+    "com.sec.android.app.music/com.samsung.android.app.music.common.activity.MusicMainActivity",
+    "com.sec.android.app.music/com.samsung.musicplus.MusicMainActivity",
+    "com.sec.android.app.music/com.sec.android.app.music.MusicActionTabActivity",
+    "com.sec.android.app.music/com.sec.android.app.music.common.activity.MusicMainActivity"
+  ]
+}

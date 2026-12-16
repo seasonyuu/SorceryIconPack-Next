@@ -1,0 +1,6 @@
+{
+  "name": "Faceq",
+  "components": [
+    "com.miantan.myoface/com.miantan.myoface.LoadingPageActivity"
+  ]
+}

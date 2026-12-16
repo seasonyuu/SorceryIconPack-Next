@@ -1,0 +1,6 @@
+{
+  "name": "Haibei music",
+  "components": [
+    "com.hiby.music/com.hiby.music.Activity.StartActivity"
+  ]
+}

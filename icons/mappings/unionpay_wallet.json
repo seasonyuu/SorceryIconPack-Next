@@ -1,0 +1,6 @@
+{
+  "name": "Unionpay wallet",
+  "components": [
+    "com.unionpay/com.unionpay.activity.UPActivityWelcome"
+  ]
+}

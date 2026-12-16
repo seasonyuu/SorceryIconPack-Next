@@ -1,0 +1,6 @@
+{
+  "name": "Zhimibeidanci",
+  "components": [
+    "cn.edu.zjicm.wordsnet_d/cn.edu.zjicm.wordsnet_d.ui.activity.WelcomeActivity"
+  ]
+}

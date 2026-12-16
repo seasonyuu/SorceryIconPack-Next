@@ -1,0 +1,6 @@
+{
+  "name": "Dongdong",
+  "components": [
+    "com.mandian.android.dongdong/cc.pacer.androidapp.ui.splash.SplashActivity"
+  ]
+}

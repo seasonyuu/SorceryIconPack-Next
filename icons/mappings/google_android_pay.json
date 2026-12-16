@@ -1,0 +1,6 @@
+{
+  "name": "Google android pay",
+  "components": [
+    "com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.cardlist.CardListActivity"
+  ]
+}

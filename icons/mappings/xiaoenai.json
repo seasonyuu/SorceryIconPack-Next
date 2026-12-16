@@ -1,0 +1,7 @@
+{
+  "name": "Xiaoenai",
+  "components": [
+    "com.xiaoenai.app/com.xiaoenai.app.classes.startup.LauncherActivity",
+    "com.xiaoenai.app/com.xiaoenai.app.presentation.launcher.LauncherActivity"
+  ]
+}

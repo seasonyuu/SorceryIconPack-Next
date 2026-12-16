@@ -1,0 +1,7 @@
+{
+  "name": "Sonkwoapp game",
+  "components": [
+    "com.sonkwoapp/com.qihoo.util.StartActivity",
+    "com.sonkwoapp/com.sonkwoapp.MainActivity"
+  ]
+}

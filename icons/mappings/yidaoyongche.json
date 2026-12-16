@@ -1,0 +1,8 @@
+{
+  "name": "Yidaoyongche",
+  "components": [
+    "com.yongche.android/com.qihoo.util.StartActivity",
+    "com.yongche.android/com.yongche.android.YDBiz.Welcome.LoadingActivity",
+    "com.yongche.android/com.yongche.android.welcome.LoadingActivity"
+  ]
+}

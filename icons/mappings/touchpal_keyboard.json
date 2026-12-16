@@ -1,0 +1,7 @@
+{
+  "name": "Touchpal keyboard",
+  "components": [
+    "com.cootek.smartinputv5/com.cootek.smartinput5.GateActivity",
+    "com.cootek.smartinputv5/com.cootek.smartinput5.TouchPalOption"
+  ]
+}

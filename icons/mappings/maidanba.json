@@ -1,0 +1,6 @@
+{
+  "name": "Maidanba",
+  "components": [
+    "com.bankcomm.maidanba/com.bankcomm.maidanba.activity.SplashActivity"
+  ]
+}

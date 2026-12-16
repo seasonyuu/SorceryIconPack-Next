@@ -1,0 +1,6 @@
+{
+  "name": "Magicmagnet",
+  "components": [
+    "com.magicmagnet/com.magicmagnet.common.SplashActivity"
+  ]
+}

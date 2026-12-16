@@ -1,0 +1,6 @@
+{
+  "name": "Cam card",
+  "components": [
+    "com.intsig.BizCardReader/com.intsig.camcard.BcrFirstLaunchGuide"
+  ]
+}

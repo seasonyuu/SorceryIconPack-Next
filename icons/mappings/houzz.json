@@ -1,0 +1,6 @@
+{
+  "name": "Houzz",
+  "components": [
+    "com.houzz.app/com.houzz.app.SplashScreenActivity"
+  ]
+}

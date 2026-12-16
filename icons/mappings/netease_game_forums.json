@@ -1,0 +1,6 @@
+{
+  "name": "Netease game forums",
+  "components": [
+    "com.netease.gameforums/com.netease.gameforums.app.StartActivity"
+  ]
+}

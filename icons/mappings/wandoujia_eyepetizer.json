@@ -1,0 +1,6 @@
+{
+  "name": "Wandoujia eyepetizer",
+  "components": [
+    "com.wandoujia.eyepetizer/com.wandoujia.eyepetizer.ui.activity.LandingActivity"
+  ]
+}

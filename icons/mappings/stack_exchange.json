@@ -1,0 +1,6 @@
+{
+  "name": "Stack exchange",
+  "components": [
+    "com.stackexchange.marvin/com.stackexchange.marvin.ui.LaunchActivity"
+  ]
+}

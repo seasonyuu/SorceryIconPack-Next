@@ -1,0 +1,7 @@
+{
+  "name": "Adsafe",
+  "components": [
+    "com.adsafe/com.adsafe.LeadFirstActivity",
+    "com.adsafe/com.adsafe.ui.activity.LeadFirstActivity"
+  ]
+}

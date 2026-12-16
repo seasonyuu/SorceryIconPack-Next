@@ -1,0 +1,7 @@
+{
+  "name": "Clipboard plus",
+  "components": [
+    "cn.cyt.clipboardplus/cn.cyt.clipboardplus.activity.GuideActivity",
+    "cn.cyt.clipboardplus/cn.cyt.clipboardplus.activity.MainActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Blizzard authenticator",
+  "components": [
+    "com.blizzard.bma/com.blizzard.bma.ui.welcome.SplashActivity"
+  ]
+}

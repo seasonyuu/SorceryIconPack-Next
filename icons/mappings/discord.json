@@ -1,0 +1,8 @@
+{
+  "name": "Discord",
+  "components": [
+    "com.discord/com.discord.screens.ScreenAux$Main",
+    "com.discord/com.discord.screens.ScreenLoading",
+    "com.discord/com.discord.screens.ScreenMain"
+  ]
+}

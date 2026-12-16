@@ -1,0 +1,6 @@
+{
+  "name": "Hua timetravel",
+  "components": [
+    "com.example.jiaqichen.timetravel/com.example.jiaqichen.timetravel.Dispatcher"
+  ]
+}

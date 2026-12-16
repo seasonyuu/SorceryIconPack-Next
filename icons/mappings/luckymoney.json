@@ -1,0 +1,6 @@
+{
+  "name": "Luckymoney",
+  "components": [
+    "com.wuxianlin.luckymoney/com.wuxianlin.luckymoney.SettingsActivity"
+  ]
+}

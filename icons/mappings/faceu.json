@@ -1,0 +1,7 @@
+{
+  "name": "Faceu",
+  "components": [
+    "com.lemon.faceu/com.lemon.faceu.camera.CameraActivity",
+    "com.lemon.faceu/com.lemon.faceu.login.LoadingPageActivity"
+  ]
+}

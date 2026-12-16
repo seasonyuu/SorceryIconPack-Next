@@ -1,0 +1,6 @@
+{
+  "name": "Microsoft groove music",
+  "components": [
+    "com.microsoft.xboxmusic/com.microsoft.xboxmusic.uex.ui.signin.SignInActivity"
+  ]
+}

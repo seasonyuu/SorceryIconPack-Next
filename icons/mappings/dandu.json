@@ -1,0 +1,7 @@
+{
+  "name": "Dandu",
+  "components": [
+    "com.onewaystreet.weread/com.onewaystreet.weread.activity.HomePageActivity",
+    "com.onewaystreet.weread/com.qihoo.util.StartActivity"
+  ]
+}

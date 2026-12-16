@@ -1,0 +1,6 @@
+{
+  "name": "Google fit",
+  "components": [
+    "com.google.android.apps.fitness/com.google.android.apps.fitness.welcome.WelcomeActivity"
+  ]
+}

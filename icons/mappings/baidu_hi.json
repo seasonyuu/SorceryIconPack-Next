@@ -1,0 +1,6 @@
+{
+  "name": "Baidu hi",
+  "components": [
+    "com.baidu.hi/com.baidu.hi.activities.Logo"
+  ]
+}

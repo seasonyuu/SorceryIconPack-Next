@@ -1,0 +1,6 @@
+{
+  "name": "Wandoujia tongzhiqingli",
+  "components": [
+    "com.wandoujia.notification/com.wandoujia.notification.activity.InboxActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Tuiku",
+  "components": [
+    "com.tuicool.activity/com.tuicool.activity.Start0Activity",
+    "com.tuicool.activity/com.tuicool.activity.StartActivity"
+  ]
+}

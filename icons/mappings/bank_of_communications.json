@@ -1,0 +1,7 @@
+{
+  "name": "Bank of communications",
+  "components": [
+    "com.bankcomm.Bankcomm/com.bankcomm.config.ConfigActivity",
+    "com.bankcomm/com.bankcomm.ui.SplashScreenActivity"
+  ]
+}

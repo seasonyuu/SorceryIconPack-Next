@@ -1,0 +1,6 @@
+{
+  "name": "A51job",
+  "components": [
+    "com.job.android/com.job.android.pages.common.OpenImageActivity"
+  ]
+}

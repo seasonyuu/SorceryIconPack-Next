@@ -1,0 +1,7 @@
+{
+  "name": "Tencent qq lite",
+  "components": [
+    "com.tencent.qqlite/com.tencent.mobileqq.activity.SplashActivity",
+    "com.tencent.qqlite/com.tencent.qqlite.activity.SplashActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Sspai",
+  "components": [
+    "com.sspai.client/com.sspai.client.ui.activity.SplashActivity"
+  ]
+}

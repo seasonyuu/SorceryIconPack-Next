@@ -1,0 +1,9 @@
+{
+  "name": "Ofo bicycler",
+  "components": [
+    "so.ofo.labofo/com.qihoo.util.StartActivity",
+    "so.ofo.labofo/com.stub.stub01.Stub01",
+    "so.ofo.labofo/so.ofo.labofo.activities.EntryActivity",
+    "so.ofo.labofo/so.ofo.labofo.activities.journey.JourneyActivity"
+  ]
+}

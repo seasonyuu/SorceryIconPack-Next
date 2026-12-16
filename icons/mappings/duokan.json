@@ -1,0 +1,7 @@
+{
+  "name": "Duokan",
+  "components": [
+    "com.duokan.hdreader/com.duokan.hdreader.DkReaderActivity",
+    "com.duokan.reader/com.duokan.reader.DkReaderActivity"
+  ]
+}

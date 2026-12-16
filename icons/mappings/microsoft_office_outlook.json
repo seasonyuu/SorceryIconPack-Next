@@ -1,0 +1,6 @@
+{
+  "name": "Microsoft office outlook",
+  "components": [
+    "com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity"
+  ]
+}

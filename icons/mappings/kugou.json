@@ -1,0 +1,6 @@
+{
+  "name": "Kugou",
+  "components": [
+    "com.kugou.android/com.kugou.android.app.splash.SplashActivity"
+  ]
+}

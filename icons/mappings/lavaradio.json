@@ -1,0 +1,6 @@
+{
+  "name": "Lavaradio",
+  "components": [
+    "com.lovinc.radio/com.lovinc.radio.ui.LavaWelcomeActivity"
+  ]
+}

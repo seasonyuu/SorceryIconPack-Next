@@ -1,0 +1,6 @@
+{
+  "name": "Adobe shape",
+  "components": [
+    "com.adobe.creativeapps.shape/com.adobe.creativeapps.shape.switchToCapture.GatherSubAppsEOLActivity"
+  ]
+}

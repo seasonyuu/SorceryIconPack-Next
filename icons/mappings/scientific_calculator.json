@@ -1,0 +1,6 @@
+{
+  "name": "Scientific calculator",
+  "components": [
+    "com.realmax.calcpro/realmax.calc.main.MainActivity"
+  ]
+}

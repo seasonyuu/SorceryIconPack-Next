@@ -1,0 +1,6 @@
+{
+  "name": "Caller info",
+  "components": [
+    "org.xdty.callerinfo/org.xdty.callerinfo.activity.MainActivity"
+  ]
+}

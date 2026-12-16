@@ -1,0 +1,6 @@
+{
+  "name": "Flyme camera",
+  "components": [
+    "com.meizu.media.camera/com.meizu.media.camera.CameraLauncher"
+  ]
+}

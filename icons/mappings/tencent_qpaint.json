@@ -1,0 +1,6 @@
+{
+  "name": "Tencent qpaint",
+  "components": [
+    "com.tencent.qpaint/com.tencent.qpaint.gallery.GalleryActivity"
+  ]
+}

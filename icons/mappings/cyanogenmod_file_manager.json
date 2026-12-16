@@ -1,0 +1,7 @@
+{
+  "name": "Cyanogenmod file manager",
+  "components": [
+    "com.cyanogenmod.filemanager/com.cyanogenmod.filemanager.activities.LoadActivity",
+    "com.cyanogenmod.filemanager/com.cyanogenmod.filemanager.activities.NavigationActivity"
+  ]
+}

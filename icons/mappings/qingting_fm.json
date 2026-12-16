@@ -1,0 +1,7 @@
+{
+  "name": "Qingting fm",
+  "components": [
+    "fm.qingting.qtradio/fm.qingting.qtradio.QTRadioActivity",
+    "fm.qingting.qtradio/fm.qingting.qtradio.WelcomeActivity"
+  ]
+}

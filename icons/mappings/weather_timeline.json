@@ -1,0 +1,6 @@
+{
+  "name": "Weather timeline",
+  "components": [
+    "com.samruston.weather/com.samruston.weather.MainActivity"
+  ]
+}

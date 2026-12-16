@@ -1,0 +1,6 @@
+{
+  "name": "Pebble",
+  "components": [
+    "com.getpebble.android.basalt/com.getpebble.android.main.activity.MainActivity"
+  ]
+}

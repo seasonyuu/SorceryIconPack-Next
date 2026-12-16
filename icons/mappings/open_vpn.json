@@ -1,0 +1,6 @@
+{
+  "name": "Open vpn",
+  "components": [
+    "net.openvpn.openvpn/net.openvpn.openvpn.OpenVPNClient"
+  ]
+}

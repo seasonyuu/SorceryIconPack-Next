@@ -1,0 +1,7 @@
+{
+  "name": "Nova launcher",
+  "components": [
+    "com.teslacoilsw.launcher/com.android.launcher2.Launcher",
+    "com.teslacoilsw.launcher/com.exple.gexing.qianm.MainActivity"
+  ]
+}

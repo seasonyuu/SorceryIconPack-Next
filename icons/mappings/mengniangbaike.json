@@ -1,0 +1,7 @@
+{
+  "name": "Mengniangbaike",
+  "components": [
+    "org.moegirl.moegirlview/org.moegirl.moepad.SplashActivity",
+    "org.moegirl.moepad/org.moegirl.moepad.SplashActivity"
+  ]
+}

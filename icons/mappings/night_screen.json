@@ -1,0 +1,7 @@
+{
+  "name": "Night screen",
+  "components": [
+    "info.papdt.blackblub/info.papdt.blackblub.ui.LaunchActivity",
+    "info.papdt.blackblub/info.papdt.blackblub.ui.MainActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Whatsapp messenger",
+  "components": [
+    "com.whatsapp/com.whatsapp.Main"
+  ]
+}

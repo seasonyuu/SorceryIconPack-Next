@@ -1,0 +1,6 @@
+{
+  "name": "Ali trip",
+  "components": [
+    "com.taobao.trip/com.alipay.mobile.quinox.LauncherActivity"
+  ]
+}

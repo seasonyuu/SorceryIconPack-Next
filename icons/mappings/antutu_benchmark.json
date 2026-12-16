@@ -1,0 +1,6 @@
+{
+  "name": "Antutu benchmark",
+  "components": [
+    "com.antutu.ABenchMark/com.antutu.ABenchMark.ABenchMarkStart"
+  ]
+}

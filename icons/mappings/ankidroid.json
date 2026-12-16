@@ -1,0 +1,6 @@
+{
+  "name": "Ankidroid",
+  "components": [
+    "com.ichi2.anki/com.ichi2.anki.IntentHandler"
+  ]
+}

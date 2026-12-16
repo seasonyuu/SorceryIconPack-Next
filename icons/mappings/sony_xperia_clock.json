@@ -1,0 +1,6 @@
+{
+  "name": "Sony xperia clock",
+  "components": [
+    "com.sonyericsson.organizer/com.sonyericsson.organizer.Organizer"
+  ]
+}

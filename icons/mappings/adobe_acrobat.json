@@ -1,0 +1,6 @@
+{
+  "name": "Adobe acrobat",
+  "components": [
+    "com.adobe.reader/com.adobe.reader.AdobeReader"
+  ]
+}

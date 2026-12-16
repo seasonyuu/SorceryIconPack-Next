@@ -1,0 +1,7 @@
+{
+  "name": "Mixplorer",
+  "components": [
+    "com.mixplorer/com.mixplorer.activities.BrowseActivity",
+    "com.mixplorer/com.mixplorer.activities.TextEditorActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Huawei honor read",
+  "components": [
+    "com.huawei.hnreader/com.qq.reader.activity.MainFragmentActivity",
+    "com.huawei.hnreader/com.qq.reader.activity.SplashActivity"
+  ]
+}

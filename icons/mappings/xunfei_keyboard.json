@@ -1,0 +1,11 @@
+{
+  "name": "Xunfei keyboard",
+  "components": [
+    "com.iflytek.inputmethod.google/com.iflytek.inputmethod.LauncherActivity",
+    "com.iflytek.inputmethod.google/com.iflytek.inputmethod.google.LauncherActivity",
+    "com.iflytek.inputmethod.oem/com.iflytek.inputmethod.oem.LauncherActivity",
+    "com.iflytek.inputmethod/com.iflytek.inputmethod.FlyImeLauncherActivity",
+    "com.iflytek.inputmethod/com.iflytek.inputmethod.LauncherActivity",
+    "com.iflytek.inputmethod/com.iflytek.inputmethod.WizardActivity"
+  ]
+}

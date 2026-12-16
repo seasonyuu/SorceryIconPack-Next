@@ -1,0 +1,6 @@
+{
+  "name": "Tencent qq hd",
+  "components": [
+    "com.tencent.minihd.qq/com.tencent.mobileqq.activity.SplashActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Sogou chat",
+  "components": [
+    "com.sogouchat/com.sogouchat.SplashActivity"
+  ]
+}

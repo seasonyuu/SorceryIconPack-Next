@@ -1,0 +1,6 @@
+{
+  "name": "Trip suitcase",
+  "components": [
+    "com.focustech.suitcase/com.focustech.suitcase.business.load.activity.LoadActivity"
+  ]
+}

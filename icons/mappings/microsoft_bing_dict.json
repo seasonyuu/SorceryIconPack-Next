@@ -1,0 +1,6 @@
+{
+  "name": "Microsoft bing dict",
+  "components": [
+    "bingdic.android.activity/bingdic.android.activity.SplashscreenActivity"
+  ]
+}

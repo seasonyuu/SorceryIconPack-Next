@@ -1,0 +1,6 @@
+{
+  "name": "Kmplayer",
+  "components": [
+    "com.kmplayer/com.kmplayer.activity.SplashActivity"
+  ]
+}

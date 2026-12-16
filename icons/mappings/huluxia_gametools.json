@@ -1,0 +1,7 @@
+{
+  "name": "Huluxia gametools",
+  "components": [
+    "com.huluxia.gametools/com.huluxia.gametools.MainActivity",
+    "com.huluxia.gametools/com.huluxia.gametools.ui.MainActivity.AppStart"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Google play service",
+  "components": [
+    "com.google.android.gms/com.google.android.gms.MainActivity",
+    "com.google.android.gms/com.google.android.gms.app.settings.GoogleSettingsActivity",
+    "com.google.android.gms/com.google.android.gms.common.settings.GoogleSettingsActivity",
+    "com.google.android.gms/com.waterdaaan.cpufloat.MainActivity",
+    "com.google.android.gms/org.microg.gms.ui.SettingsActivity"
+  ]
+}

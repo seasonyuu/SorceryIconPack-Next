@@ -1,0 +1,6 @@
+{
+  "name": "Rikkagram",
+  "components": [
+    "rikka.rikkagram/org.telegram.ui.LaunchActivity"
+  ]
+}

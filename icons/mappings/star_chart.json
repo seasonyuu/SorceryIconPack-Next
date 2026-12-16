@@ -1,0 +1,7 @@
+{
+  "name": "Star chart",
+  "components": [
+    "com.escapistgames.starchart/com.escapistgames.starchart.StarChart",
+    "com.escapistgames.starchart/com.escapistgames.starchartgoogleplay.StarChart"
+  ]
+}

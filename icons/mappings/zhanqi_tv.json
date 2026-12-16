@@ -1,0 +1,7 @@
+{
+  "name": "Zhanqi tv",
+  "components": [
+    "com.gameabc.zhanqiAndroid/com.gameabc.zhanqiAndroid.Activty.LaunchActivity",
+    "com.gameabc.zhanqiAndroid/com.qihoo.util.StartActivity"
+  ]
+}

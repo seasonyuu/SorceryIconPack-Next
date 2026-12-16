@@ -1,0 +1,9 @@
+{
+  "name": "Xmvideoplayer",
+  "components": [
+    "cn.xm.xmvideoplayer/cn.xm.xmvideoplayer.ui.act_Splash",
+    "cn.xm.xmvideoplayer/com.app.gaolonglong.gankgirl.view.activity.SplashActivity",
+    "cn.xm.xmvideoplayer/com.qihoo.util.StartActivity",
+    "cn.xm.xmvideoplayer/com.xm.xmvideo.ui.activity.SplashActivity"
+  ]
+}

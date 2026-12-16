@@ -1,0 +1,6 @@
+{
+  "name": "Linguee",
+  "components": [
+    "com.linguee.linguee/com.linguee.linguee.MainActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Kitchen stories",
+  "components": [
+    "com.ajnsnewmedia.kitchenstories/com.ajnsnewmedia.kitchenstories.ui.SplashActivity"
+  ]
+}

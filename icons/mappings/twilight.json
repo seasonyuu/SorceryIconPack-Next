@@ -1,0 +1,6 @@
+{
+  "name": "Twilight",
+  "components": [
+    "com.urbandroid.lux/com.urbandroid.lux.MainActivity"
+  ]
+}

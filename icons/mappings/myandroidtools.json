@@ -1,0 +1,8 @@
+{
+  "name": "Myandroidtools",
+  "components": [
+    "cn.wq.myandroidtools/cn.wq.myandroidtools.MainActivity",
+    "cn.wq.myandroidtoolspro/cn.wq.myandroidtoolspro.MainActivity",
+    "cn.wq.myandroidtoolspro/cn.wq.myandroidtoolspro.MainDarkActivity"
+  ]
+}

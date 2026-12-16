@@ -1,0 +1,6 @@
+{
+  "name": "Samsung calendar",
+  "components": [
+    "com.samsung.android.calendar/com.android.calendar.AllInOneActivity"
+  ]
+}

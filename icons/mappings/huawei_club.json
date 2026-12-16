@@ -1,0 +1,6 @@
+{
+  "name": "Huawei club",
+  "components": [
+    "com.huawei.fans/com.huawei.fans.activity.MainActivity"
+  ]
+}

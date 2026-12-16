@@ -1,0 +1,6 @@
+{
+  "name": "Action launcher",
+  "components": [
+    "com.actionlauncher.playstore/com.actionlauncher.ActionLauncherActivity"
+  ]
+}

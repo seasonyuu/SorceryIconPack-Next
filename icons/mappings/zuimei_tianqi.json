@@ -1,0 +1,6 @@
+{
+  "name": "Zuimei tianqi",
+  "components": [
+    "com.icoolme.android.weather/com.icoolme.android.weather.activity.SmartWeatherActivity"
+  ]
+}

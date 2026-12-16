@@ -1,0 +1,7 @@
+{
+  "name": "Sony movie maker",
+  "components": [
+    "com.sonymobile.moviecreator.rmm/com.sonymobile.moviecreator.rmm.HighlightListActivity",
+    "com.sonymobile.moviecreator.rmm/com.sonymobile.moviecreator.rmm.LaunchActivity"
+  ]
+}

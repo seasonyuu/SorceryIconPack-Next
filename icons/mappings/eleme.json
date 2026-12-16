@@ -1,0 +1,6 @@
+{
+  "name": "Eleme",
+  "components": [
+    "me.ele/me.ele.Launcher"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Flickr",
+  "components": [
+    "com.yahoo.mobile.client.android.flickr/com.yahoo.mobile.client.android.flickr.ui.misc.LoginActivity"
+  ]
+}

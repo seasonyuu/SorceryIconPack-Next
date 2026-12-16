@@ -1,0 +1,7 @@
+{
+  "name": "Zuiyou",
+  "components": [
+    "cn.xiaochuankeji.tieba/cn.xiaochuankeji.tieba.ui.base.SplashActivity",
+    "cn.xiaochuankeji.tieba/com.qihoo.util.StartActivity"
+  ]
+}

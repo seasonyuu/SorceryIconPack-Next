@@ -1,0 +1,6 @@
+{
+  "name": "Viper fx",
+  "components": [
+    "com.audlabs.viperfx/com.audlabs.viperfx.main.MainActivity"
+  ]
+}

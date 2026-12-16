@@ -1,0 +1,6 @@
+{
+  "name": "Hydrogen wallpager",
+  "components": [
+    "cn.zhj.hydrogenwallpager/cn.zhj.hydrogenwallpager.view.MainActivity"
+  ]
+}

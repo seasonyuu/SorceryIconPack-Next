@@ -1,0 +1,6 @@
+{
+  "name": "Call vibrator",
+  "components": [
+    "cn.yo2.aquarium.callvibrator/io.github.yutouji0917.callvibrator.MainActivity"
+  ]
+}

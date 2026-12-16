@@ -1,0 +1,6 @@
+{
+  "name": "Sony background defocus",
+  "components": [
+    "com.sonymobile.backgrounddefocus/com.sonymobile.backgrounddefocus.ViewFinderActivity"
+  ]
+}

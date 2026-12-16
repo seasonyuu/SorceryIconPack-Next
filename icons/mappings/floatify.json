@@ -1,0 +1,6 @@
+{
+  "name": "Floatify",
+  "components": [
+    "com.jamworks.floatify/com.jamworks.floatify.HomeActivity"
+  ]
+}

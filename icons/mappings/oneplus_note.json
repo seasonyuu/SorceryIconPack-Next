@@ -1,0 +1,6 @@
+{
+  "name": "Oneplus note",
+  "components": [
+    "com.oneplus.note/com.oneplus.note.ui.MainActivity"
+  ]
+}

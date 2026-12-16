@@ -1,0 +1,6 @@
+{
+  "name": "Titanium backup",
+  "components": [
+    "com.keramidas.TitaniumBackup/com.keramidas.TitaniumBackup.MainActivity"
+  ]
+}

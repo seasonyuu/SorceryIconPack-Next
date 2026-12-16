@@ -1,0 +1,6 @@
+{
+  "name": "Microsoft mimicker alarm",
+  "components": [
+    "com.microsoft.mimickeralarm/com.microsoft.mimickeralarm.appcore.AlarmMainActivity"
+  ]
+}

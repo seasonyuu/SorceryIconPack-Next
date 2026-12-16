@@ -1,0 +1,6 @@
+{
+  "name": "Money lover",
+  "components": [
+    "com.bookmark.money/com.zoostudio.moneylover.ui.ActivitySplash"
+  ]
+}

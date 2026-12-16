@@ -1,0 +1,8 @@
+{
+  "name": "Netease kaola",
+  "components": [
+    "com.kaola/com.kaola.modules.boot.splash.SplashActivity",
+    "com.kaola/com.kaola.spring.ui.welcome.SplashActivity",
+    "com.kaola/com.qihoo.util.StartActivity"
+  ]
+}

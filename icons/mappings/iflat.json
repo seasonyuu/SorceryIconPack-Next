@@ -1,0 +1,8 @@
+{
+  "name": "Iflat",
+  "components": [
+    "com.theme.mumu.flat/com.afollestad.polar.ui.MainActivity",
+    "com.theme.mumu.flat/com.afollestad.polar.ui.SplashScreen",
+    "com.theme.mumu.flat/com.theme.mumu.flat.MainActivity"
+  ]
+}

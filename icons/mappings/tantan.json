@@ -1,0 +1,6 @@
+{
+  "name": "Tantan",
+  "components": [
+    "com.p1.mobile.putong/com.p1.mobile.putong.ui.splash.SplashAct"
+  ]
+}

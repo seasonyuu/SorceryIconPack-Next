@@ -1,0 +1,11 @@
+{
+  "name": "Shoujileyuan",
+  "components": [
+    "cn.com.shouji.market/cn.com.shouji.market.LogoActivity",
+    "cn.com.shouji.market/cn.com.shouji.market.MainActivity",
+    "cn.com.shouji.market/cn.com.shouji.market.MainTabActivity",
+    "cn.com.shouji.market/com.qihoo.util.StartActivity",
+    "cn.com.shouji.market/com.stub.plugin.Stub01",
+    "cn.com.shouji.market/com.stub.stub01.Stub01"
+  ]
+}

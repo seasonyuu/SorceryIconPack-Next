@@ -1,0 +1,6 @@
+{
+  "name": "Google hangouts",
+  "components": [
+    "com.google.android.talk/com.google.android.talk.SigningInActivity"
+  ]
+}

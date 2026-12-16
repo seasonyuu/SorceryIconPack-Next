@@ -1,0 +1,6 @@
+{
+  "name": "Game carrot 3",
+  "components": [
+    "com.tencent.tmgp.carrot3/com.tencent.tmgp.carrot3.CarrotFantasy"
+  ]
+}

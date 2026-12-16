@@ -1,0 +1,9 @@
+{
+  "name": "Adobe air",
+  "components": [
+    "com.adobe.air/com.adobe.air.AIRUpdateDialog",
+    "com.adobe.air/com.adobe.air.AdobeAIR",
+    "com.adobe.air/com.adobe.air.AdobeAIRMainActivity",
+    "com.adobe.air/com.adobe.air.RemoteDebuggerListenerDialog"
+  ]
+}

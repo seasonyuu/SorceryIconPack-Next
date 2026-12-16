@@ -1,0 +1,6 @@
+{
+  "name": "Blockchain",
+  "components": [
+    "piuk.blockchain.android/piuk.blockchain.android.ui.launcher.LauncherActivity"
+  ]
+}

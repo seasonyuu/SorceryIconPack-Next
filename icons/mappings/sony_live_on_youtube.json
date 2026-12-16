@@ -1,0 +1,6 @@
+{
+  "name": "Sony live on youtube",
+  "components": [
+    "com.sonymobile.camera.addon.livefromsonyxperia/com.sonymobile.camera.addon.livefromsonyxperia.view.ActivityMain"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Everphoto",
+  "components": [
+    "tc.everphoto/everphoto.ui.feature.splash.SplashActivity"
+  ]
+}

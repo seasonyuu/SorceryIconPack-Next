@@ -1,0 +1,11 @@
+{
+  "name": "Appenv",
+  "components": [
+    "com.sollyu.android.appenv.dev/com.sollyu.android.appenv.activity.SplashActivity",
+    "com.sollyu.xposed.hook.model.dev/com.sollyu.xposed.hook.model.MainActivity",
+    "com.sollyu.xposed.hook.model/com.sollyu.android.appenv.activity.SplashActivity",
+    "com.sollyu.xposed.hook.model/com.sollyu.android.appenv.activitys.ActivitySplashAlias",
+    "com.sollyu.xposed.hook.model/com.sollyu.xposed.hook.model.MainActivity",
+    "com.sollyu.xposed.hook.model/com.sollyu.xposed.hook.model.launcher"
+  ]
+}

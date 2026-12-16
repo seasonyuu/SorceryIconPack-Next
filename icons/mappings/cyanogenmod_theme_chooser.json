@@ -1,0 +1,8 @@
+{
+  "name": "Cyanogenmod theme chooser",
+  "components": [
+    "org.cyanogenmod.theme.chooser/org.cyanogenmod.theme.chooser.ChooserActivity",
+    "org.cyanogenmod.theme.chooser/org.cyanogenmod.theme.chooser.ChooserLauncher",
+    "org.cyanogenmod.theme.chooser2/org.cyanogenmod.theme.chooser2.ChooserLauncher"
+  ]
+}

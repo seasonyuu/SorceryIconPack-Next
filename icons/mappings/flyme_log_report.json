@@ -1,0 +1,6 @@
+{
+  "name": "Flyme log report",
+  "components": [
+    "com.meizu.logreport/com.meizu.logreport.activity.MainActivity"
+  ]
+}

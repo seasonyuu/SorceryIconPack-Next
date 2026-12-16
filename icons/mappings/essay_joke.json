@@ -1,0 +1,7 @@
+{
+  "name": "Essay joke",
+  "components": [
+    "com.ss.android.essay.joke/com.ss.android.essay.base.main.EssayTabActivity",
+    "com.ss.android.essay.joke/com.ss.android.essay.joke.activity.SplashActivity"
+  ]
+}

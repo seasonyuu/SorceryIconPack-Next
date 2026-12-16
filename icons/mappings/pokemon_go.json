@@ -1,0 +1,7 @@
+{
+  "name": "Pokemon go",
+  "components": [
+    "com.nianticlabs.pokemongo/com.unity3d.player.UnityPlayerActivity",
+    "com.nianticlabs.pokemongo/com.unity3d.player.UnityPlayerNativeActivity"
+  ]
+}

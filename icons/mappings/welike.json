@@ -1,0 +1,6 @@
+{
+  "name": "Welike",
+  "components": [
+    "com.sxy.ui/com.sxy.ui.view.MainActivity"
+  ]
+}

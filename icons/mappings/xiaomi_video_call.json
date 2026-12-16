@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi video call",
+  "components": [
+    "com.mi.vtalk/com.mi.vtalk.business.MiVTalkMainActivity"
+  ]
+}

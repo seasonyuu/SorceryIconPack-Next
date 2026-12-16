@@ -1,0 +1,7 @@
+{
+  "name": "Xiaomi user feedback",
+  "components": [
+    "com.miui.bugreport/com.miui.bugreport.ui.MainActivity",
+    "com.miui.bugreport/com.miui.bugreport.ui.MainTabActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Ibook star",
+  "components": [
+    "com.iBookStar.activity/com.iBookStar.activityComm.Splash",
+    "com.iBookStar.activityOff/com.iBookStar.activityOff.Splash"
+  ]
+}

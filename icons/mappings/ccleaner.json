@@ -1,0 +1,6 @@
+{
+  "name": "Ccleaner",
+  "components": [
+    "com.piriform.ccleaner/com.piriform.ccleaner.ui.activity.MainActivity"
+  ]
+}

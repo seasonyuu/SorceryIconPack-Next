@@ -1,0 +1,6 @@
+{
+  "name": "Huawei backup",
+  "components": [
+    "com.huawei.KoBackup/com.huawei.KoBackup.InitializeActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Smartisan launcher",
+  "components": [
+    "com.smartisanos.home/com.smartisanos.home.Launcher",
+    "com.smartisanos.home/com.smartisanos.launcher.LauncherCover"
+  ]
+}

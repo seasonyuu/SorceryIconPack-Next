@@ -1,0 +1,6 @@
+{
+  "name": "Zeronet",
+  "components": [
+    "net.mkg20001.zeronet/org.kivy.android.PythonActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Ali antfortune",
+  "components": [
+    "com.antfortune.wealth/com.alipay.mobile.quinox.LauncherActivity"
+  ]
+}

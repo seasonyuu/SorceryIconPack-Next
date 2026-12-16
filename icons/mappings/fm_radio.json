@@ -1,0 +1,7 @@
+{
+  "name": "Fm radio",
+  "components": [
+    "com.android.fmradio/com.android.fmradio.FmMainActivity",
+    "com.android.fmradio/com.android.fmradio.FmRadioActivity"
+  ]
+}

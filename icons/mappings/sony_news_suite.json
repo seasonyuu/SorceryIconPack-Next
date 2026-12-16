@@ -1,0 +1,6 @@
+{
+  "name": "Sony news suite",
+  "components": [
+    "com.sony.nfx.app.sfrc/com.sony.nfx.app.sfrc.npam.InitialActivity"
+  ]
+}

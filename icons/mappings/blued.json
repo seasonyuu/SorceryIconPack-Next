@@ -1,0 +1,6 @@
+{
+  "name": "Blued",
+  "components": [
+    "com.soft.blued/com.soft.blued.ui.welcome.FirstActivity"
+  ]
+}

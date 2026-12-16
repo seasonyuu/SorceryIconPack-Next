@@ -1,0 +1,6 @@
+{
+  "name": "Oneplus card",
+  "components": [
+    "com.oneplus.card/com.oneplus.card.entity.activity.CardlistActivity"
+  ]
+}

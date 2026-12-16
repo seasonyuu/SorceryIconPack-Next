@@ -1,0 +1,6 @@
+{
+  "name": "Trello",
+  "components": [
+    "com.trello/com.trello.home.HomeActivity"
+  ]
+}

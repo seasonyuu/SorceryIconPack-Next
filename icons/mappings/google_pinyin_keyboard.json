@@ -1,0 +1,6 @@
+{
+  "name": "Google pinyin keyboard",
+  "components": [
+    "com.google.android.inputmethod.pinyin/com.google.android.apps.inputmethod.libs.framework.core.LauncherActivity"
+  ]
+}

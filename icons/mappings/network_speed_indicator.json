@@ -1,0 +1,6 @@
+{
+  "name": "Network speed indicator",
+  "components": [
+    "tw.fatminmin.xposed.networkspeedindicator/tw.fatminmin.xposed.networkspeedindicator.SettingsActivity"
+  ]
+}

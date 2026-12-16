@@ -1,0 +1,6 @@
+{
+  "name": "Ookla speedtest",
+  "components": [
+    "org.zwanoo.android.speedtest/com.ookla.speedtest.softfacade.MainActivity"
+  ]
+}

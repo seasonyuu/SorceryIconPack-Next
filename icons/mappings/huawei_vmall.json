@@ -1,0 +1,8 @@
+{
+  "name": "Huawei vmall",
+  "components": [
+    "com.vmall.client/com.qihoo.util.StartActivity",
+    "com.vmall.client/com.vmall.client.activity.VmallWapActivity",
+    "com.vmall.client/com.vmall.client.splash.fragment.SplashActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Adobe flash",
+  "components": [
+    "com.adobe.flashplayer/com.adobe.flashplayer.SettingsManager"
+  ]
+}

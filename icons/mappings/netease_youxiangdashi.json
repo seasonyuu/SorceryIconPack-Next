@@ -1,0 +1,6 @@
+{
+  "name": "Netease youxiangdashi",
+  "components": [
+    "com.netease.mail/com.netease.mobimail.activity.LaunchActivity"
+  ]
+}

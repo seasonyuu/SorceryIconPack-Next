@@ -1,0 +1,7 @@
+{
+  "name": "Lbe",
+  "components": [
+    "com.lbe.security.prime/com.lbe.security.ui.SplashActivity",
+    "com.lbe.security/com.lbe.security.ui.SplashActivity"
+  ]
+}

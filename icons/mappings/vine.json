@@ -1,0 +1,6 @@
+{
+  "name": "Vine",
+  "components": [
+    "co.vine.android/co.vine.android.StartActivity"
+  ]
+}

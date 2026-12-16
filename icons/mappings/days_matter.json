@@ -1,0 +1,6 @@
+{
+  "name": "Days matter",
+  "components": [
+    "com.clover.daysmatter/com.clover.daysmatter.ui.activity.MainActivity"
+  ]
+}

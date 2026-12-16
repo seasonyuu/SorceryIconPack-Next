@@ -1,0 +1,6 @@
+{
+  "name": "Los changelog",
+  "components": [
+    "com.vasudevrb.cmchangelog/com.vasudevrb.cmchangelog.view.MainActivity"
+  ]
+}

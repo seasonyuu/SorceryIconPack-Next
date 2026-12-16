@@ -1,0 +1,6 @@
+{
+  "name": "Google weather",
+  "components": [
+    "com.google.android.googlequicksearchbox/com.google.android.apps.gsa.velour.DynamicActivityTrampoline"
+  ]
+}

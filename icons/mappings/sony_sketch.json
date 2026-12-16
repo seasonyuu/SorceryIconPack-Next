@@ -1,0 +1,7 @@
+{
+  "name": "Sony sketch",
+  "components": [
+    "com.sonymobile.sketch/com.adsk.sketchbook.SketchBook",
+    "com.sonymobile.sketch/com.sonymobile.sketch.dashboard.DashboardActivity"
+  ]
+}

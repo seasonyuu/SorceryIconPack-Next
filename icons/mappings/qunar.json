@@ -1,0 +1,6 @@
+{
+  "name": "Qunar",
+  "components": [
+    "com.Qunar/com.mqunar.splash.SplashActivity"
+  ]
+}

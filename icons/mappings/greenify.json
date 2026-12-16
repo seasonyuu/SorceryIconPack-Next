@@ -1,0 +1,7 @@
+{
+  "name": "Greenify",
+  "components": [
+    "com.oasisfeng.greenify.pro/com.oasisfeng.greenify.pro.PilotActivity",
+    "com.oasisfeng.greenify/com.oasisfeng.greenify.GreenifyActivity"
+  ]
+}

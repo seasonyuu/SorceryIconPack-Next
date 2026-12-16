@@ -1,0 +1,6 @@
+{
+  "name": "Autohome mycar",
+  "components": [
+    "com.autohome.mycar/com.autohome.mycar.module.ad.AdActivity"
+  ]
+}

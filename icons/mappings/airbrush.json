@@ -1,0 +1,6 @@
+{
+  "name": "Airbrush",
+  "components": [
+    "com.magicv.airbrush/com.magicv.airbrush.StartupActivity"
+  ]
+}

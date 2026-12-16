@@ -1,0 +1,8 @@
+{
+  "name": "Pomotodo",
+  "components": [
+    "com.pomotodo.android/com.pomotodo.ui.activities.MainActivity",
+    "com.pomotodo/com.pomotodo.ui.activities.MainActivity",
+    "com.pomotodo/com.qihoo.util.StartActivity"
+  ]
+}

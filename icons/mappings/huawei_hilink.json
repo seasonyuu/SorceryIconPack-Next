@@ -1,0 +1,6 @@
+{
+  "name": "Huawei hilink",
+  "components": [
+    "com.huawei.mw/com.huawei.mw.plugin.guide.activity.IntroduceActivity"
+  ]
+}

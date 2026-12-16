@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi theme",
+  "components": [
+    "com.android.thememanager/com.android.thememanager.ThemeResourceTabActivity"
+  ]
+}

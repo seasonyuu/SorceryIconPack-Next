@@ -1,0 +1,11 @@
+{
+  "name": "Es explorer",
+  "components": [
+    "com.estrongs.android.pop.pro/com.estrongs.android.pop.view.FileExplorerActivity",
+    "com.estrongs.android.pop/com.estrongs.android.pop.app.adgad.GdtSplashActivity",
+    "com.estrongs.android.pop/com.estrongs.android.pop.app.openscreenad.NewSplashActivity",
+    "com.estrongs.android.pop/com.estrongs.android.pop.app.openscreenad.SplashActivity",
+    "com.estrongs.android.pop/com.estrongs.android.pop.resmanager.view.FileExplorerActivity",
+    "com.estrongs.android.pop/com.estrongs.android.pop.view.FileExplorerActivity"
+  ]
+}

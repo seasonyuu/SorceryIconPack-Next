@@ -1,0 +1,6 @@
+{
+  "name": "Theinitium",
+  "components": [
+    "com.theinitium.news/com.theinitium.news.ui.activity.StartActivity"
+  ]
+}

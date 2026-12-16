@@ -1,0 +1,6 @@
+{
+  "name": "Google gmail",
+  "components": [
+    "com.google.android.gm/com.google.android.gm.ConversationListActivityGmail"
+  ]
+}

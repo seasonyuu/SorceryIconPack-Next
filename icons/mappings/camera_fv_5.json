@@ -1,0 +1,6 @@
+{
+  "name": "Camera fv 5",
+  "components": [
+    "com.flavionet.android.camera.pro/com.flavionet.android.camera.pro.Main"
+  ]
+}

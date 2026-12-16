@@ -1,0 +1,7 @@
+{
+  "name": "Colorful clouds",
+  "components": [
+    "com.nowcasting.activity/com.nowcasting.activity.SplashActivity",
+    "com.nowcasting.activity/com.qihoo.util.StartActivity"
+  ]
+}

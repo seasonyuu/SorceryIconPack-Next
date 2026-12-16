@@ -1,0 +1,6 @@
+{
+  "name": "Baidu wenku",
+  "components": [
+    "com.baidu.wenku/com.baidu.wenku.splash.view.activity.WelcomeActivity"
+  ]
+}

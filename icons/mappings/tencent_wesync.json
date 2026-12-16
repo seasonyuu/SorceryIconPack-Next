@@ -1,0 +1,7 @@
+{
+  "name": "Tencent wesync",
+  "components": [
+    "com.tencent.qqpim/com.tencent.qqpim.UI.QQPimAndroid",
+    "com.tencent.qqpim/com.tencent.qqpim.ui.QQPimAndroid"
+  ]
+}

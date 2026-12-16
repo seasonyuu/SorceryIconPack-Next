@@ -1,0 +1,6 @@
+{
+  "name": "Substratum",
+  "components": [
+    "projekt.substratum/projekt.substratum.LauncherActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Xiaomi weather",
+  "components": [
+    "com.miui.weather2/com.miui.weather2.ActivityWeatherCycle",
+    "com.miui.weather2/com.miui.weather2.ActivityWeatherMain"
+  ]
+}

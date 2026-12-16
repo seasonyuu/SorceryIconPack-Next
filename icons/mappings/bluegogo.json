@@ -1,0 +1,8 @@
+{
+  "name": "Bluegogo",
+  "components": [
+    "com.beastbike.bluegogo/com.beastbike.bluegogo.BGSplashActivity",
+    "com.beastbike.bluegogo/com.beastbike.bluegogo.activity.BGSplashActivity",
+    "com.beastbike.bluegogo/com.beastbike.bluegogo.module.other.activity.BGSplashActivity"
+  ]
+}

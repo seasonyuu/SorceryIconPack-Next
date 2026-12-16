@@ -1,0 +1,7 @@
+{
+  "name": "Magisk manager",
+  "components": [
+    "com.topjohnwu.magisk/com.topjohnwu.magisk.MainActivity",
+    "com.topjohnwu.magisk/com.topjohnwu.magisk.SplashActivity"
+  ]
+}

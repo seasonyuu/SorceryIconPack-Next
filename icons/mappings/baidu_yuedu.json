@@ -1,0 +1,6 @@
+{
+  "name": "Baidu yuedu",
+  "components": [
+    "com.baidu.yuedu/com.baidu.yuedu.splash.SplashActivity"
+  ]
+}

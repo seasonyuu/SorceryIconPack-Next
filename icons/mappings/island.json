@@ -1,0 +1,6 @@
+{
+  "name": "Island",
+  "components": [
+    "com.oasisfeng.island/com.oasisfeng.island.MainActivity"
+  ]
+}

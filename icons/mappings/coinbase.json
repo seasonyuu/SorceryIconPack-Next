@@ -1,0 +1,6 @@
+{
+  "name": "Coinbase",
+  "components": [
+    "com.coinbase.android/com.coinbase.android.signin.IntroActivity"
+  ]
+}

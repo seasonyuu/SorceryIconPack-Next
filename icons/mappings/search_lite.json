@@ -1,0 +1,8 @@
+{
+  "name": "Search lite",
+  "components": [
+    "com.orekie.search/com.orekie.search.components.EntryActivity",
+    "com.orekie.search/com.orekie.search.view.EntryActivity",
+    "com.orekie.search/com.orekie.search.view.SearchActivity"
+  ]
+}

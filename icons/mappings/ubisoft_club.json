@@ -1,0 +1,6 @@
+{
+  "name": "Ubisoft club",
+  "components": [
+    "com.ubisoft.uplay/com.ubisoft.uplay.MainProxyActivity"
+  ]
+}

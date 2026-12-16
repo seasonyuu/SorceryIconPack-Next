@@ -1,0 +1,6 @@
+{
+  "name": "Box",
+  "components": [
+    "com.box.android/com.box.android.activities.login.SplashScreenActivity"
+  ]
+}

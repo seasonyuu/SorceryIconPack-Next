@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi wallet",
+  "components": [
+    "com.mipay.wallet/com.mipay.wallet.ui.MipayEntryActivity"
+  ]
+}

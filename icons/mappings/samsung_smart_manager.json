@@ -1,0 +1,9 @@
+{
+  "name": "Samsung smart manager",
+  "components": [
+    "com.samsung.android.sm/com.samsung.android.sm.app.dashboard.SmartManagerDashBoardActivity",
+    "com.samsung.android.sm/com.samsung.android.sm.ui.scoreboard.ScoreBoardActivity",
+    "com.samsung.android.sm_cn/com.samsung.android.sm.app.dashboard.SmartManagerDashBoardActivity",
+    "com.samsung.android.sm_cn/com.samsung.android.sm.ui.cstyleboard.SmartManagerDashBoardActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Google authenticator",
+  "components": [
+    "com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity"
+  ]
+}

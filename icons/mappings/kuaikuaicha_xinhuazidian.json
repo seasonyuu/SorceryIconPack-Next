@@ -1,0 +1,6 @@
+{
+  "name": "Kuaikuaicha xinhuazidian",
+  "components": [
+    "com.kk.dict/com.kk.dict.activity.SplashActivity"
+  ]
+}

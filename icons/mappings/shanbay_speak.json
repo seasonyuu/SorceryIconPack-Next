@@ -1,0 +1,6 @@
+{
+  "name": "Shanbay speak",
+  "components": [
+    "com.shanbay.speak/com.shanbay.speak.startup.activity.SplashActivity"
+  ]
+}

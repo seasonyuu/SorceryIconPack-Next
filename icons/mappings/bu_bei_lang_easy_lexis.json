@@ -1,0 +1,6 @@
+{
+  "name": "Bu bei lang easy lexis",
+  "components": [
+    "cn.com.langeasy.LangEasyLexis/cn.com.langeasy.LangEasyLexis.activity.SplashActivity"
+  ]
+}

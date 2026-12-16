@@ -1,0 +1,6 @@
+{
+  "name": "Huawei hireader",
+  "components": [
+    "com.huawei.hwireader/com.chaozh.iReader.ui.activity.WelcomeActivity"
+  ]
+}

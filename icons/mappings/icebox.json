@@ -1,0 +1,12 @@
+{
+  "name": "Icebox",
+  "components": [
+    "com.catchingnow.icebox/com.catchingnow.icebox.activity.MainActivity",
+    "com.catchingnow.icebox/com.catchingnow.icebox.activity.MainActivityWithAnotherIcon",
+    "com.catchingnow.icebox/com.catchingnow.icebox.activity.mainActivity.MainActivity",
+    "com.catchingnow.icebox/com.catchingnow.icebox.activity.mainActivity.MainActivityFakeDrawer",
+    "com.catchingnow.icebox/com.catchingnow.icebox.activity.mainActivity.MainActivityWithAnotherIcon",
+    "com.catchingnow.icebox/com.catchingnow.icebox.activity.mainActivity.MainActivityWithRoundIcon",
+    "com.catchingnow.icebox/com.catchingnow.icebox.activity.mainActivity.MainAppActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Snaptube",
+  "components": [
+    "com.snaptube.premium/com.snaptube.premium.activity.ExploreActivity"
+  ]
+}

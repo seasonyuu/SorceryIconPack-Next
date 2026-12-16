@@ -1,0 +1,6 @@
+{
+  "name": "Deviantart",
+  "components": [
+    "com.deviantart.android.damobile/com.deviantart.android.damobile.activity.HomeActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Moon phase",
+  "components": [
+    "de.kiwittsoft.mp/de.kiwittsoft.mp.SettingsActivity"
+  ]
+}

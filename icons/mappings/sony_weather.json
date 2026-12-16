@@ -1,0 +1,6 @@
+{
+  "name": "Sony weather",
+  "components": [
+    "com.sonymobile.xperiaweather/com.sonymobile.xperiaweather.MainActivity"
+  ]
+}

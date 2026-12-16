@@ -1,0 +1,6 @@
+{
+  "name": "Teamviewer host for samsung",
+  "components": [
+    "com.teamviewer.host.samsung/com.teamviewer.host.ui.HostActivity"
+  ]
+}

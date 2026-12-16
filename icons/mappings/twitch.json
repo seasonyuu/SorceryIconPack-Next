@@ -1,0 +1,7 @@
+{
+  "name": "Twitch",
+  "components": [
+    "tv.twitch.android.app/tv.twitch.android.app.core.LandingActivity",
+    "tv.twitch.android.app/tv.twitch.android.apps.TVLandingActivity"
+  ]
+}

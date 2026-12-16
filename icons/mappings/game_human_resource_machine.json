@@ -1,0 +1,6 @@
+{
+  "name": "Game human resource machine",
+  "components": [
+    "com.tomorrowcorporation.humanresourcemachine/com.tomorrowcorporation.humanresourcemachine.HRMActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Tencent lightalk",
+  "components": [
+    "com.tencent.lightalk/com.tencent.lightalk.SplashActivity"
+  ]
+}

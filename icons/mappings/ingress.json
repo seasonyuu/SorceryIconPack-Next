@@ -1,0 +1,6 @@
+{
+  "name": "Ingress",
+  "components": [
+    "com.nianticproject.ingress/com.nianticproject.ingress.NemesisActivity"
+  ]
+}

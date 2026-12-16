@@ -1,0 +1,6 @@
+{
+  "name": "Little sleep",
+  "components": [
+    "com.psyone.brainmusic/com.psyone.brainmusic.SplashActivity"
+  ]
+}

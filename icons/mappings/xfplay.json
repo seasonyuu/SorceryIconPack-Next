@@ -1,0 +1,9 @@
+{
+  "name": "Xfplay",
+  "components": [
+    "com.xfplay.play/com.xabber.android.ui.activity.LoadActivity",
+    "com.xfplay.play/com.xfplay.play.gui.MainActivity",
+    "com.xfplay.play/com.xfplay.play.gui.StartWindowsActivity",
+    "com.xfplay.play/com.xfplay.play.gui.WelcomeActivity"
+  ]
+}

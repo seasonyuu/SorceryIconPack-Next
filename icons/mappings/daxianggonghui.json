@@ -1,0 +1,7 @@
+{
+  "name": "Daxianggonghui",
+  "components": [
+    "org.idaxiang.android/org.idaxiang.android.ui.MainActivity_",
+    "org.idaxiang.app/org.idaxiang.app.AppStart"
+  ]
+}

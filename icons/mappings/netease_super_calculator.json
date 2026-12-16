@@ -1,0 +1,7 @@
+{
+  "name": "Netease super calculator",
+  "components": [
+    "com.youdao.calculator/com.youdao.calculator.activities.MainActivity",
+    "com.youdao.calculator/com.youdao.calculator.activities.SplashActivity"
+  ]
+}

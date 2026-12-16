@@ -1,0 +1,6 @@
+{
+  "name": "Ikea",
+  "components": [
+    "com.ikea.kompis/com.ikea.kompis.ksa.KSAStartupActivity"
+  ]
+}

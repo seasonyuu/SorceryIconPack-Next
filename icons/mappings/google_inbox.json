@@ -1,0 +1,6 @@
+{
+  "name": "Google inbox",
+  "components": [
+    "com.google.android.apps.inbox/com.google.android.apps.bigtop.activities.InitActivity"
+  ]
+}

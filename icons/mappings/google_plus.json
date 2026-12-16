@@ -1,0 +1,8 @@
+{
+  "name": "Google plus",
+  "components": [
+    "com.google.android.apps.plus/com.google.android.apps.plus.phone.HomeActivity",
+    "com.google.android.apps.plus/com.google.android.apps.plus.phone.PhotosLegacyLauncherActivity",
+    "com.google.android.apps.plus/com.google.android.apps.plusone.app.HomeScreenActivity"
+  ]
+}

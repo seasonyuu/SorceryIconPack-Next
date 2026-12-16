@@ -1,0 +1,7 @@
+{
+  "name": "Mangguo tv",
+  "components": [
+    "com.hunantv.imgo.activity/com.hunantv.imgo.activity.MainActivity",
+    "com.hunantv.imgo.activity/com.mgtv.ui.main.MgtvActivity"
+  ]
+}

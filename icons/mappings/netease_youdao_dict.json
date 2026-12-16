@@ -1,0 +1,9 @@
+{
+  "name": "Netease youdao dict",
+  "components": [
+    "com.youdao.dict.yz/com.youdao.dict.activity.LaunchActivity",
+    "com.youdao.dict/com.youdao.dict.activity.DictSplashActivity",
+    "com.youdao.dict/com.youdao.dict.activity.LaunchActivity",
+    "com.youdao.dict/com.youdao.dict.activity.LaunchWarningActivity"
+  ]
+}

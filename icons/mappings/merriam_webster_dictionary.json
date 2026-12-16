@@ -1,0 +1,7 @@
+{
+  "name": "Merriam webster dictionary",
+  "components": [
+    "com.merriamwebster.premium/com.merriamwebster.dictionary.activity.dictionary.DictionaryActivity",
+    "com.merriamwebster/com.merriamwebster.dictionary.activity.dictionary.DictionaryActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Baidu wallet",
+  "components": [
+    "com.baidu.wallet/com.baidu.wallet.home.SplashActivity"
+  ]
+}

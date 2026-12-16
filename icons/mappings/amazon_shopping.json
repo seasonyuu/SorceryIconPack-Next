@@ -1,0 +1,7 @@
+{
+  "name": "Amazon shopping",
+  "components": [
+    "cn.amazon.mShop.android/com.amazon.mShop.home.HomeActivity",
+    "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"
+  ]
+}

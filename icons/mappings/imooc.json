@@ -1,0 +1,9 @@
+{
+  "name": "Imooc",
+  "components": [
+    "cn.com.open.mooc/cn.com.open.mooc.index.splash.MCSplashActivity",
+    "cn.com.open.mooc/cn.com.open.mooc.ui.loading.MCLoadingActivity",
+    "cn.com.open.mooc/com.imooc.component.imoocmain.splash.MCSplashActivity",
+    "cn.com.open.mooc/com.mooc.imooc.ui.loading.MCLoadingActivity"
+  ]
+}

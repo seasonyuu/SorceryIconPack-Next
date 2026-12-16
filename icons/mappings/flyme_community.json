@@ -1,0 +1,6 @@
+{
+  "name": "Flyme community",
+  "components": [
+    "com.meizu.flyme.flymebbs/com.meizu.flyme.flymebbs.activity.WelcomeActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Google arts culture",
+  "components": [
+    "com.google.android.apps.cultural/com.google.android.apps.cultural.activity.WebViewActivity",
+    "com.google.android.apps.cultural/com.google.android.apps.cultural.stella.activity.MainActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Apex launcher",
+  "components": [
+    "com.anddoes.launcher/com.anddoes.launcher.Launcher"
+  ]
+}

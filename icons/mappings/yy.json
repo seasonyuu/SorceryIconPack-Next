@@ -1,0 +1,7 @@
+{
+  "name": "Yy",
+  "components": [
+    "com.duowan.mobile/com.yy.mobile.ui.home.MainActivity",
+    "com.duowan.mobile/com.yy.mobile.ui.splash.SplashActivity"
+  ]
+}

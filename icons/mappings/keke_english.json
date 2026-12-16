@@ -1,0 +1,7 @@
+{
+  "name": "Keke english",
+  "components": [
+    "com.kekeclient_/com.kekeclient.activity.InitActivity",
+    "com.kekeclient_/com.kekeclient_.InitActivity"
+  ]
+}

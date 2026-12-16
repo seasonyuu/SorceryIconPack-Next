@@ -1,0 +1,6 @@
+{
+  "name": "Huawei phone service",
+  "components": [
+    "com.huawei.phoneservice/com.huawei.phoneservice.ui.HelpCenterActivity"
+  ]
+}

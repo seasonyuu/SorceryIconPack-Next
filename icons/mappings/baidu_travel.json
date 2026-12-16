@@ -1,0 +1,7 @@
+{
+  "name": "Baidu travel",
+  "components": [
+    "com.baidu.travel/com.baidu.travel.activity.MainActivity",
+    "com.baidu.travel/com.baidu.travel.activity.MainAdvertiseActivity"
+  ]
+}

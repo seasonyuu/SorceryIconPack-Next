@@ -1,0 +1,7 @@
+{
+  "name": "Yaokongjingling",
+  "components": [
+    "com.tiqiaa.icontrol/com.tiqiaa.icontrol.WelcomeActivity",
+    "com.tiqiaa.remote/com.tiqiaa.icontrol.WelcomeActivity"
+  ]
+}

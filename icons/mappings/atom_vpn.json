@@ -1,0 +1,6 @@
+{
+  "name": "Atom vpn",
+  "components": [
+    "com.atom.socks5/com.atom.socks5.Shadowsocks"
+  ]
+}

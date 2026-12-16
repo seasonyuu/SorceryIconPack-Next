@@ -1,0 +1,6 @@
+{
+  "name": "Force doze",
+  "components": [
+    "com.suyashsrijan.forcedoze/com.suyashsrijan.forcedoze.MainActivity"
+  ]
+}

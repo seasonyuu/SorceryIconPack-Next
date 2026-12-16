@@ -1,0 +1,9 @@
+{
+  "name": "Vsco",
+  "components": [
+    "com.vsco.cam/com.vsco.cam.SplashActivity",
+    "com.vsco.cam/com.vsco.cam.gallery.ImageGridActivity",
+    "com.vsco.cam/com.vsco.cam.navigation.LithiumActivity",
+    "com.vsco.cam/com.vsco.cam.navigation.NavigationBaseActivity"
+  ]
+}

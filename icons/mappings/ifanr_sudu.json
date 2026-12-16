@@ -1,0 +1,6 @@
+{
+  "name": "Ifanr sudu",
+  "components": [
+    "com.ifanr.android/com.ifanr.android.view.activity.SplashActivity"
+  ]
+}

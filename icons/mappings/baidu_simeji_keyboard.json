@@ -1,0 +1,6 @@
+{
+  "name": "Baidu simeji keyboard",
+  "components": [
+    "com.adamrocker.android.input.simeji/jp.baidu.simeji.guiding.GuidingActivity"
+  ]
+}

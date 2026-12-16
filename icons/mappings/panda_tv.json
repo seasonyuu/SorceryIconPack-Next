@@ -1,0 +1,6 @@
+{
+  "name": "Panda tv",
+  "components": [
+    "com.panda.videoliveplatform/com.panda.videoliveplatform.activity.WelcomeActivity"
+  ]
+}

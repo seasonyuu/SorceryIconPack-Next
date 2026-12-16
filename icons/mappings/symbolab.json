@@ -1,0 +1,6 @@
+{
+  "name": "Symbolab",
+  "components": [
+    "com.devsense.symbolab/com.devsense.activities.SplashActivity"
+  ]
+}

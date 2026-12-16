@@ -1,0 +1,6 @@
+{
+  "name": "Nice",
+  "components": [
+    "com.nice.main/com.nice.main.activities.MainActivity_"
+  ]
+}

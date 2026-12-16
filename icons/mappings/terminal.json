@@ -1,0 +1,6 @@
+{
+  "name": "Terminal",
+  "components": [
+    "com.android.terminal/com.android.terminal.TerminalActivity"
+  ]
+}

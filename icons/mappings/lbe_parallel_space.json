@@ -1,0 +1,7 @@
+{
+  "name": "Lbe parallel space",
+  "components": [
+    "com.lbe.parallel.intl/com.lbe.parallel.ui.tour.SplashActivity",
+    "com.lbe.parallel/com.lbe.parallel.ui.tour.SplashActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Bamboo paper",
+  "components": [
+    "com.wacom.bamboopapertab/com.wacom.bamboopapertab.LauncherActivity"
+  ]
+}

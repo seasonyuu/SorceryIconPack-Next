@@ -1,0 +1,9 @@
+{
+  "name": "Xunlei",
+  "components": [
+    "com.xunlei.downloadprovider/com.xunlei.downloadprovider.app.LoadingActivity",
+    "com.xunlei.downloadprovider/com.xunlei.downloadprovider.launch.LaunchActivity",
+    "com.xunlei.downloadprovider/com.xunlei.downloadprovider.loading.LaunchActivity",
+    "com.xunlei.downloadprovider/com.xunlei.downloadprovider.loading.LoadingActivity"
+  ]
+}

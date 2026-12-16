@@ -1,0 +1,6 @@
+{
+  "name": "Send anywhere",
+  "components": [
+    "com.estmob.android.sendanywhere/com.estmob.paprika4.activity.SplashActivity"
+  ]
+}

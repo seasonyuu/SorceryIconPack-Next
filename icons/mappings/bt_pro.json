@@ -1,0 +1,7 @@
+{
+  "name": "Bt pro",
+  "components": [
+    "io.github.skyhacker2.magnetsearch/io.github.skyhacker2.magnetsearch.MainActivity",
+    "io.github.skyhacker2.magnetsearchpro/io.github.skyhacker2.magnetsearch.MainActivity"
+  ]
+}

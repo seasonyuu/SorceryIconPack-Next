@@ -1,0 +1,6 @@
+{
+  "name": "Coolapk daily picture",
+  "components": [
+    "com.by_syk.cooldp/com.by_syk.cooldp.HelloActivity"
+  ]
+}

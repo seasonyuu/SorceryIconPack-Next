@@ -1,0 +1,6 @@
+{
+  "name": "Baidu chuanke",
+  "components": [
+    "com.chuanke.ikk/com.chuanke.ikk.activity.SplashActivity"
+  ]
+}

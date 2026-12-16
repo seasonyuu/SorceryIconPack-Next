@@ -1,0 +1,6 @@
+{
+  "name": "Wandoujia wechat helper",
+  "components": [
+    "com.wandoujia.ymir/com.wandoujia.ymir.activity.HomeActivity"
+  ]
+}

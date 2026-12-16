@@ -1,0 +1,6 @@
+{
+  "name": "Sony camera",
+  "components": [
+    "com.sonyericsson.android.camera/com.sonyericsson.android.camera.CameraActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Huaxia bank",
+  "components": [
+    "com.rytong.app.bankhx/com.rytong.app.bankhx.EMPView"
+  ]
+}

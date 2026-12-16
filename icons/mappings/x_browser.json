@@ -1,0 +1,8 @@
+{
+  "name": "X browser",
+  "components": [
+    "com.mmbox.xbrowser.gp/com.mmbox.xbrowser.BrowserActivity",
+    "com.mmbox.xbrowser.pro/com.mmbox.xbrowser.BrowserActivity",
+    "com.mmbox.xbrowser/com.mmbox.xbrowser.BrowserActivity"
+  ]
+}

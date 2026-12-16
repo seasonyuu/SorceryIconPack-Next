@@ -1,0 +1,6 @@
+{
+  "name": "Microsoft cortana",
+  "components": [
+    "com.microsoft.cortana/com.microsoft.bing.dss.SplashActivity"
+  ]
+}

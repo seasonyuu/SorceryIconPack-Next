@@ -1,0 +1,14 @@
+{
+  ":BROWSER": "browser",
+  ":CALCULATOR": "calculator",
+  ":CALENDAR": "google_calendar",
+  ":CAMERA": "camera",
+  ":CLOCK": "clock",
+  ":CONTACTS": "contacts",
+  ":EMAIL": "email",
+  ":GALLERY": "gallery",
+  ":LAUNCHER_ACTION_APP_DRAWER": "app_drawer",
+  ":LAUNCHER_ACTION_APP_DRAWER_NIGHT": "app_drawer_dark",
+  ":PHONE": "dialer",
+  ":SMS": "messaging"
+}

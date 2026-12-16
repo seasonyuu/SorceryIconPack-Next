@@ -1,0 +1,6 @@
+{
+  "name": "Sound cloud",
+  "components": [
+    "com.soundcloud.android/com.soundcloud.android.main.LauncherActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Behance display",
+  "components": [
+    "com.behance.portfolio/com.behance.portfolio.activities.BehancePortfolioAppActivity"
+  ]
+}

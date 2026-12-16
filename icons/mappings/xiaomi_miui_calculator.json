@@ -1,0 +1,7 @@
+{
+  "name": "Xiaomi miui calculator",
+  "components": [
+    "com.miui.calculator/com.miui.calculator.cal.CalculatorActivity",
+    "com.miui.calculator/com.miui.calculator.cal.NormalCalculatorActivity"
+  ]
+}

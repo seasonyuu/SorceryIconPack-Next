@@ -1,0 +1,7 @@
+{
+  "name": "Xda labs",
+  "components": [
+    "com.xda.labs/com.xda.labs.LabsLauncher",
+    "com.xda.labs/com.xda.labs.MainActivity"
+  ]
+}

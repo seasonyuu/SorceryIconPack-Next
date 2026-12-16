@@ -1,0 +1,10 @@
+{
+  "name": "Suishouji",
+  "components": [
+    "com.mymoney.international/com.mymoney.ui.splash.SplashScreenActivity",
+    "com.mymoney.pro.huawei/com.mymoney.biz.splash.SplashScreenActivity",
+    "com.mymoney.pro.huawei/com.mymoney.ui.splash.SplashScreenActivity",
+    "com.mymoney/com.mymoney.biz.splash.SplashScreenActivity",
+    "com.mymoney/com.mymoney.ui.splash.SplashScreenActivity"
+  ]
+}

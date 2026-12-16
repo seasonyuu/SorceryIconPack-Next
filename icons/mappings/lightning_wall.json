@@ -1,0 +1,7 @@
+{
+  "name": "Lightning wall",
+  "components": [
+    "de.defim.apk.lightningwall/de.defim.apk.lightningwall.Launch0",
+    "de.defim.apk.lightningwall/de.defim.apk.lightningwall.Launch1"
+  ]
+}

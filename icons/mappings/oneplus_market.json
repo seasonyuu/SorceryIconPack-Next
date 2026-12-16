@@ -1,0 +1,6 @@
+{
+  "name": "Oneplus market",
+  "components": [
+    "com.oneplus.market/com.oneplus.market.activity.MainActivity"
+  ]
+}

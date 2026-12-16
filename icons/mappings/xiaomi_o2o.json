@@ -1,0 +1,7 @@
+{
+  "name": "Xiaomi o2o",
+  "components": [
+    "com.xiaomi.o2o/com.xiaomi.o2o.activity.GuideActivity",
+    "com.xiaomi.o2o/com.xiaomi.o2o.activity.O2OTabActivity"
+  ]
+}

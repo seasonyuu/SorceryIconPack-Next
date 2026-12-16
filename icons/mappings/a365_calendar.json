@@ -1,0 +1,7 @@
+{
+  "name": "A365 calendar",
+  "components": [
+    "com.when.coco/com.when.coco.Login",
+    "com.when.coco/com.when.coco.MainTab"
+  ]
+}

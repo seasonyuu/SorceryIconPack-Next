@@ -1,0 +1,6 @@
+{
+  "name": "Flyme music",
+  "components": [
+    "com.meizu.media.music/com.meizu.media.music.MusicActivity"
+  ]
+}

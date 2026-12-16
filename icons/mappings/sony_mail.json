@@ -1,0 +1,6 @@
+{
+  "name": "Sony mail",
+  "components": [
+    "com.sonymobile.email/com.sonymobile.email.activity.Welcome"
+  ]
+}
