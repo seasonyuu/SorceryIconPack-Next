@@ -1,6 +1,9 @@
 {
-  "name": "Telegram x",
+  "name": "Telegram X",
   "components": [
     "org.thunderdog.challegram/org.thunderdog.challegram.MainActivity"
+  ],
+  "aliases": [
+    "电报 X"
   ]
 }

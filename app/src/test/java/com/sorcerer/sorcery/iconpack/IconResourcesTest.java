@@ -12,7 +12,7 @@ import javax.xml.parsers.DocumentBuilderFactory;
 import static org.junit.Assert.*;
 
 public class IconResourcesTest {
-    private static final File MAIN = new File("src/main");
+    private static final File MAIN = new File("../packtools/build/generated/icons");
 
     @Test
     public void launcherMappingsStayInSync() throws Exception {

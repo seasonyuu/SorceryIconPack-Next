@@ -104,3 +104,8 @@ tasks.withType(JavaCompile).configureEach {
         "--add-exports=jdk.compiler/com.sun.tools.javac.${it}=ALL-UNNAMED".toString()
     }
 }
+
+def generatedIcons = project(':packtools').layout.buildDirectory.dir('generated/icons')
+android.sourceSets.main.res.srcDir(generatedIcons.map { it.dir('res') })
+android.sourceSets.main.assets.srcDir(generatedIcons.map { it.dir('assets') })
+tasks.named('preBuild').configure { dependsOn ':packtools:generateIcons' }

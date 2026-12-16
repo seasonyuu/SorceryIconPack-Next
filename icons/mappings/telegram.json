@@ -2,5 +2,8 @@
   "name": "Telegram",
   "components": [
     "org.telegram.messenger/org.telegram.ui.LaunchActivity"
+  ],
+  "aliases": [
+    "电报"
   ]
 }

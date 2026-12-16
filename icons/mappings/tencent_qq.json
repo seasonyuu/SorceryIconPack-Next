@@ -1,7 +1,10 @@
 {
-  "name": "Tencent qq",
+  "name": "QQ",
   "components": [
     "com.tencent.mobileqq/com.qihoo.util.StartActivity",
     "com.tencent.mobileqq/com.tencent.mobileqq.activity.SplashActivity"
+  ],
+  "aliases": [
+    "腾讯QQ"
   ]
 }
