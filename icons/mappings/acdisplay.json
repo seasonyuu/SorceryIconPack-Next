@@ -1,0 +1,7 @@
+{
+  "name": "Acdisplay",
+  "components": [
+    "com.achep.acdisplay/com.achep.acdisplay.ui.activities.MainActivity",
+    "com.achep.activedisplay/com.achep.activedisplay.activities.MainActivity"
+  ]
+}

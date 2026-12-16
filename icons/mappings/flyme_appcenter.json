@@ -1,0 +1,7 @@
+{
+  "name": "Flyme appcenter",
+  "components": [
+    "com.meizu.mstore/com.meizu.flyme.appcenter.activitys.AppMainActivity",
+    "com.meizu.mstore/com.meizu.flyme.appcenter.activitys.AppMainTabActivity"
+  ]
+}

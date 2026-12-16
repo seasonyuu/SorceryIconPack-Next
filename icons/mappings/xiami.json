@@ -1,0 +1,7 @@
+{
+  "name": "Xiami",
+  "components": [
+    "fm.xiami.main/fm.xiami.bmamba.activity.StartActivity",
+    "fm.xiami.main/fm.xiami.main.SplashActivity"
+  ]
+}

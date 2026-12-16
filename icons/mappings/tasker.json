@@ -1,0 +1,6 @@
+{
+  "name": "Tasker",
+  "components": [
+    "net.dinglisch.android.taskerm/net.dinglisch.android.taskerm.Tasker"
+  ]
+}

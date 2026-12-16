@@ -1,0 +1,7 @@
+{
+  "name": "Xiaomi gallery",
+  "components": [
+    "com.miui.gallery/com.miui.gallery.activity.HomePageActivity",
+    "com.miui.gallery/com.miui.gallery.app.Gallery"
+  ]
+}

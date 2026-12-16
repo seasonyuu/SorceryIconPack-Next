@@ -1,0 +1,6 @@
+{
+  "name": "Google play movies",
+  "components": [
+    "com.google.android.videos/com.google.android.youtube.videos.EntryPoint"
+  ]
+}

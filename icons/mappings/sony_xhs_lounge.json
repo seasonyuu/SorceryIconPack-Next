@@ -1,0 +1,6 @@
+{
+  "name": "Sony xhs lounge",
+  "components": [
+    "com.sonyericsson.xhs/com.sonymobile.xhs.activities.StartMenu"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Pinterest",
+  "components": [
+    "com.pinterest/com.pinterest.activity.ExperimentPinterestActivity",
+    "com.pinterest/com.pinterest.activity.PinterestActivity"
+  ]
+}

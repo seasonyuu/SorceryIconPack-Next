@@ -1,0 +1,6 @@
+{
+  "name": "Huawei crowdtest",
+  "components": [
+    "com.huawei.deveco.crowdtest/com.huawei.activity.WelcomeBetaActivity"
+  ]
+}

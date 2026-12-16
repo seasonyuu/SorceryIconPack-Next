@@ -1,0 +1,6 @@
+{
+  "name": "Line deco",
+  "components": [
+    "com.campmobile.android.linedeco/com.campmobile.android.linedeco.ui.main.LineDecoActivity"
+  ]
+}

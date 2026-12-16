@@ -1,0 +1,6 @@
+{
+  "name": "Douyin",
+  "components": [
+    "com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.splash.SplashActivity"
+  ]
+}

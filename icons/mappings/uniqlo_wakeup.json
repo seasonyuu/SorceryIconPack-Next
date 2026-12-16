@@ -1,0 +1,6 @@
+{
+  "name": "Uniqlo wakeup",
+  "components": [
+    "com.uniqlo.wakeup/com.uniqlo.wakeup.MainActivity"
+  ]
+}

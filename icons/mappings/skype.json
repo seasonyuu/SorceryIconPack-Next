@@ -1,0 +1,8 @@
+{
+  "name": "Skype",
+  "components": [
+    "com.skype.raider/com.skype.raider.Main",
+    "com.skype.raider/com.skype.raider.ui.SplashScreenActivity",
+    "com.skype.raider/com.skype4life.MainActivity"
+  ]
+}

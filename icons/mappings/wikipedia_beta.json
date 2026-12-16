@@ -1,0 +1,7 @@
+{
+  "name": "Wikipedia beta",
+  "components": [
+    "org.wikipedia.beta/org.wikipedia.MainActivity",
+    "org.wikipedia.beta/org.wikipedia.main.MainActivity"
+  ]
+}

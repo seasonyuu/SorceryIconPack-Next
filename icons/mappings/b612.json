@@ -1,0 +1,6 @@
+{
+  "name": "B612",
+  "components": [
+    "com.linecorp.b612.android/com.linecorp.b612.android.activity.ActivityCamera"
+  ]
+}

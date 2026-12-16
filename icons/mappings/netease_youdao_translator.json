@@ -1,0 +1,8 @@
+{
+  "name": "Netease youdao translator",
+  "components": [
+    "com.youdao.translator/com.youdao.translator.LaunchActivity",
+    "com.youdao.translator/com.youdao.translator.activity.LaunchActivity",
+    "com.youdao.translator/com.youdao.translator.activity.MainActivity"
+  ]
+}

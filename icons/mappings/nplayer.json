@@ -1,0 +1,6 @@
+{
+  "name": "Nplayer",
+  "components": [
+    "com.newin.nplayer.pro/com.newin.nplayer.activities.SplashActivity"
+  ]
+}

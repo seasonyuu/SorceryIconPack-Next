@@ -1,0 +1,6 @@
+{
+  "name": "Green",
+  "components": [
+    "com.evergreen.greendroid/com.evergreen.greendroid.activities.SplashActivity"
+  ]
+}

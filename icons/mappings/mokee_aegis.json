@@ -1,0 +1,6 @@
+{
+  "name": "Mokee aegis",
+  "components": [
+    "com.mokee.aegis/com.mokee.aegis.activities.ManagePermissionsActivity"
+  ]
+}

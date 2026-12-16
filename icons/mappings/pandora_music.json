@@ -1,0 +1,6 @@
+{
+  "name": "Pandora music",
+  "components": [
+    "com.pandora.android/com.pandora.android.Main"
+  ]
+}

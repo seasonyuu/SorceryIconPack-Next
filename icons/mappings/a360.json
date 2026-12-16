@@ -1,0 +1,6 @@
+{
+  "name": "A360",
+  "components": [
+    "com.qihoo360.mobilesafe/com.qihoo360.mobilesafe.ui.index.AppEnterActivity"
+  ]
+}

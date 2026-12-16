@@ -1,0 +1,8 @@
+{
+  "name": "Sina tianqitong",
+  "components": [
+    "sina.mobile.tianqitong/com.sina.tianqitong.ui.main.Splash",
+    "sina.mobile.tianqitongletv/com.sina.tianqitong.ui.main.MainTabActivity",
+    "sina.mobile.tianqitongyunos/sina.mobile.tianqitong.yunos.ui.MainActivity"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Emore",
+  "components": [
+    "com.caij.emore/com.caij.emore.icon_tag_1",
+    "com.caij.emore/com.caij.emore.icon_tag_2",
+    "com.caij.emore/com.caij.emore.ui.activity.SplashActivity"
+  ]
+}

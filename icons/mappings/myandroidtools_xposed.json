@@ -1,0 +1,6 @@
+{
+  "name": "Myandroidtools xposed",
+  "components": [
+    "cn.wq.myandroidtoolsxposed/cn.wq.myandroidtoolsxposed.MainActivity"
+  ]
+}

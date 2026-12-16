@@ -1,0 +1,6 @@
+{
+  "name": "Yuantiku kaoyan",
+  "components": [
+    "com.fenbi.android.kyzz/com.fenbi.android.uni.activity.portal.WelcomeActivity"
+  ]
+}

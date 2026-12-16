@@ -1,0 +1,6 @@
+{
+  "name": "Sony smart band talk",
+  "components": [
+    "com.sonymobile.hostapp.swr30/com.sonymobile.hostapp.swr30.LauncherActivity"
+  ]
+}

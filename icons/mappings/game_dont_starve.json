@@ -1,0 +1,13 @@
+{
+  "name": "Game dont starve",
+  "components": [
+    "com.kleientertainment.doNotStarvePocket/com.aiwu.Splash",
+    "com.kleientertainment.doNotStarvePocket/com.android888.copyleft.CLActivity",
+    "com.kleientertainment.doNotStarvePocket/com.dbgj.stasdk.activity.StaWelcomeActivity",
+    "com.kleientertainment.doNotStarvePocket/com.game.god.FaActivity",
+    "com.kleientertainment.doNotStarvePocket/com.kleientertainment.doNotStarvePocket.DoNotStarveActivity",
+    "com.kleientertainment.doNotStarvePocket/com.muzhiwan.sdk.MzwShellActivity",
+    "com.kleientertainment.doNotStarvePocket/com.mycompany.myapp8.huluxia",
+    "com.kleientertainment.doNotStarvePocket/com.qihoo.util.StartActivity"
+  ]
+}

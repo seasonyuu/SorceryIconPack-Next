@@ -1,0 +1,6 @@
+{
+  "name": "Ia writer",
+  "components": [
+    "net.ia.iawriter/net.ia.iawriter.utilities.SplashActivity"
+  ]
+}

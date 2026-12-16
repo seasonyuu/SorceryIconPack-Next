@@ -1,0 +1,6 @@
+{
+  "name": "Turbo vpn",
+  "components": [
+    "free.vpn.unblock.proxy.turbovpn/free.vpn.unblock.proxy.turbovpn.activity.VpnMainActivity"
+  ]
+}

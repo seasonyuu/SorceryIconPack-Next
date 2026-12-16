@@ -1,0 +1,7 @@
+{
+  "name": "Sony video",
+  "components": [
+    "com.sonyericsson.video/com.sonyericsson.video.browser.BrowserActivity",
+    "com.sonyericsson.video/com.sonyericsson.video.placeholderwrapper.MainActivity"
+  ]
+}

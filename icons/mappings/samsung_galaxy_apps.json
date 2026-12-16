@@ -1,0 +1,6 @@
+{
+  "name": "Samsung galaxy apps",
+  "components": [
+    "com.sec.android.app.samsungapps/com.sec.android.app.samsungapps.SamsungAppsMainActivity"
+  ]
+}

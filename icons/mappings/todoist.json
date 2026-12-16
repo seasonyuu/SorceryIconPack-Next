@@ -1,0 +1,6 @@
+{
+  "name": "Todoist",
+  "components": [
+    "com.todoist/com.todoist.activity.HomeActivity"
+  ]
+}

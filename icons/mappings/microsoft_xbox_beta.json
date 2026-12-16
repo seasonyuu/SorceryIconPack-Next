@@ -1,0 +1,6 @@
+{
+  "name": "Microsoft xbox beta",
+  "components": [
+    "com.microsoft.xboxone.smartglass.beta/com.microsoft.xbox.xle.app.XLEActivity"
+  ]
+}

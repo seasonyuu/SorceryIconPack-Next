@@ -1,0 +1,7 @@
+{
+  "name": "Samsung milk music",
+  "components": [
+    "com.samsung.android.app.music.chn/com.samsung.android.app.music.common.activity.MusicMainActivity",
+    "com.samsung.android.app.music.chn/com.sec.android.app.music.common.activity.MusicMainActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Sony motionshot",
+  "components": [
+    "com.sony.motionshot/com.sony.motionshot.record.RecordActivity"
+  ]
+}

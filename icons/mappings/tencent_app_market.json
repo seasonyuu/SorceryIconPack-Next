@@ -1,0 +1,8 @@
+{
+  "name": "Tencent app market",
+  "components": [
+    "com.tencent.android.qqdownloader/com.tencent.assistant.activity.SplashActivity",
+    "com.tencent.android.qqdownloader/com.tencent.pangu.link.SplashActivity",
+    "com.tencent.android.qqdownloader/com.tencent.pangu.link.SplashActivityAlias0"
+  ]
+}

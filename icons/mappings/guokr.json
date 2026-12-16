@@ -1,0 +1,7 @@
+{
+  "name": "Guokr",
+  "components": [
+    "com.guokr.android/com.guokr.android.guokrcollection.ui.activity.WelcomeActivity",
+    "com.guokr.android/com.guokr.android.ui.activity.SplashActivity"
+  ]
+}

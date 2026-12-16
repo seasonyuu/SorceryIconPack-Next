@@ -1,0 +1,6 @@
+{
+  "name": "Adobe brush",
+  "components": [
+    "com.adobe.creativeapps.brush/com.adobe.creativeapps.brush.SwitchToCapture.GatherSubAppsEOLActivity"
+  ]
+}

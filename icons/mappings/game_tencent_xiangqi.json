@@ -1,0 +1,6 @@
+{
+  "name": "Game tencent xiangqi",
+  "components": [
+    "com.tencent.qqgame.xq/com.tencent.qqgame.xq.ActivityMain"
+  ]
+}

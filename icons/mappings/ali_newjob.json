@@ -1,0 +1,6 @@
+{
+  "name": "Ali newjob",
+  "components": [
+    "com.taobao.newjob/com.taobao.newjob.module.launch.LaunchActivity"
+  ]
+}

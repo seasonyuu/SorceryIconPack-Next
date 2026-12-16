@@ -1,0 +1,7 @@
+{
+  "name": "Netease youdao hanyu yuwen",
+  "components": [
+    "com.youdao.hanyu/com.youdao.hanyu.activity.SplashActv",
+    "com.youdao.hanyu/com.youdao.hanyu.com.youdao.hanyu.activity.SplashActivity"
+  ]
+}

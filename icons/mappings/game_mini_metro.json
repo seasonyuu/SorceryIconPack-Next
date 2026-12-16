@@ -1,0 +1,11 @@
+{
+  "name": "Game mini metro",
+  "components": [
+    "nz.co.codepoint.minimetro/com.ads.ad.SplashAdActivity",
+    "nz.co.codepoint.minimetro/com.aiwu.Splash",
+    "nz.co.codepoint.minimetro/com.dbgj.stasdk.activity.StaWelcomeActivity",
+    "nz.co.codepoint.minimetro/com.game.nc.PreActivity",
+    "nz.co.codepoint.minimetro/com.qihoo.util.StartActivity",
+    "nz.co.codepoint.minimetro/com.unity3d.player.UnityPlayerActivity"
+  ]
+}

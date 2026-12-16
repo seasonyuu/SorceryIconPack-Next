@@ -1,0 +1,6 @@
+{
+  "name": "Flyme pedometer",
+  "components": [
+    "com.meizu.net.pedometer/com.meizu.net.pedometer.ui.PedometerMainActivitys"
+  ]
+}

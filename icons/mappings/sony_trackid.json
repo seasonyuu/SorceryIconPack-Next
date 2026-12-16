@@ -1,0 +1,6 @@
+{
+  "name": "Sony trackid",
+  "components": [
+    "com.sonyericsson.trackid/com.sonyericsson.trackid.activity.WidgetHandlerActivity"
+  ]
+}

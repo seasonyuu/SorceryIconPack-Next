@@ -1,0 +1,6 @@
+{
+  "name": "Digit",
+  "components": [
+    "digit.android/digit.android.app.ui.AppActivity"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Jd jinrong",
+  "components": [
+    "com.jd.jrapp/com.jd.jrapp.WelcomeActivity",
+    "com.jd.jrapp/com.jd.jrapp.ver2.main.WelcomeActivity",
+    "com.jd.jrapp/com.jd.jrapp.ver2.main.welcome.WelcomeActivity"
+  ]
+}

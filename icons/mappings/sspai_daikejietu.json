@@ -1,0 +1,6 @@
+{
+  "name": "Sspai daikejietu",
+  "components": [
+    "com.sspai.dkjt/com.sspai.dkjt.ui.activity.LaunchActivity"
+  ]
+}

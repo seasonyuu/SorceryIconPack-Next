@@ -1,0 +1,7 @@
+{
+  "name": "Custom share",
+  "components": [
+    "de.defim.apk.customshare/de.defim.apk.customshare.Launch0",
+    "de.defim.apk.customshare/de.defim.apk.customshare.Launch1"
+  ]
+}

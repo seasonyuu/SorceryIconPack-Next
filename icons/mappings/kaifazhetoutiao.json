@@ -1,0 +1,6 @@
+{
+  "name": "Kaifazhetoutiao",
+  "components": [
+    "io.manong.developerdaily/io.toutiao.android.ui.activity.LaunchActivity"
+  ]
+}

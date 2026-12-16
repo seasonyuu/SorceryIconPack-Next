@@ -1,0 +1,6 @@
+{
+  "name": "Zzenglish",
+  "components": [
+    "com.zzenglish.client/com.zzenglish.client.MainActivity"
+  ]
+}

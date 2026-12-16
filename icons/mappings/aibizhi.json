@@ -1,0 +1,6 @@
+{
+  "name": "Aibizhi",
+  "components": [
+    "com.lovebizhi.wallpaper/com.lovebizhi.wallpaper.WelcomeActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Current activity",
+  "components": [
+    "com.willme.topactivity/com.willme.topactivity.MainActivity"
+  ]
+}

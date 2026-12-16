@@ -1,0 +1,16 @@
+{
+  "name": "Game snake",
+  "components": [
+    "com.wepie.snake.aligames/com.wepie.snake.activity.StartActivity",
+    "com.wepie.snake.huawei/com.wepie.snake.activity.StartActivity",
+    "com.wepie.snake.mi/com.wepie.snake.activity.StartActivity",
+    "com.wepie.snake.mz/com.wepie.snake.activity.StartActivity",
+    "com.wepie.snake.nearme.gamecenter/com.wepie.snake.activity.StartActivity",
+    "com.wepie.snake.new.mi/com.wepie.snake.activity.StartActivity",
+    "com.wepie.snake.qihoo/com.wepie.snake.activity.StartActivity",
+    "com.wepie.snake.tencent/com.wepie.snake.activity.StartActivity",
+    "com.wepie.snake/com.wepie.snake.activity.StartActivity",
+    "com.wepie.snake/com.wepie.snake.app.activity.StartActivity",
+    "com.wepie.snake/com.wepie.snake.base.StartActivity"
+  ]
+}

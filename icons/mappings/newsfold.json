@@ -1,0 +1,6 @@
+{
+  "name": "Newsfold",
+  "components": [
+    "it.mvilla.android.quote/it.mvilla.android.quote.ui.activity.WelcomeActivity"
+  ]
+}

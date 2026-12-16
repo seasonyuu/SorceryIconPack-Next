@@ -1,0 +1,6 @@
+{
+  "name": "Google play music",
+  "components": [
+    "com.google.android.music/com.android.music.activitymanagement.TopLevelActivity"
+  ]
+}

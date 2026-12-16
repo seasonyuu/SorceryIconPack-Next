@@ -1,0 +1,6 @@
+{
+  "name": "Mokee amaze filemanager",
+  "components": [
+    "org.mokee.filemanager/com.amaze.filemanager.activities.MainActivity"
+  ]
+}

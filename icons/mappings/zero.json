@@ -1,0 +1,6 @@
+{
+  "name": "Zero",
+  "components": [
+    "com.fenzotech.zeroandroid/com.fenzotech.zeroandroid.activitys.SplishActivity"
+  ]
+}

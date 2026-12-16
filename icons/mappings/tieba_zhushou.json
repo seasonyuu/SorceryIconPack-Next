@@ -1,0 +1,7 @@
+{
+  "name": "Tieba zhushou",
+  "components": [
+    "com.baidu.tiebaz/com.baidu.tieba.LogoActivity",
+    "com.mofamulu.tieba/com.baidu.tieba.LogoActivity"
+  ]
+}

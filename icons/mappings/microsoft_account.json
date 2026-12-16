@@ -1,0 +1,6 @@
+{
+  "name": "Microsoft account",
+  "components": [
+    "com.microsoft.msa.authenticator/com.microsoft.onlineid.authenticator.LauncherActivity"
+  ]
+}

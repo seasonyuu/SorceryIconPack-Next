@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi live",
+  "components": [
+    "com.wali.live/com.wali.live.main.LiveMainActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Xiaomi smarthome",
+  "components": [
+    "com.xiaomi.smarthome/com.xiaomi.smarthome.SmartHomeMainActivity",
+    "com.xiaomi.smarthome/com.xiaomi.smarthome.StartupActivity"
+  ]
+}

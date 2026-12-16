@@ -1,0 +1,6 @@
+{
+  "name": "Xyz hanks note",
+  "components": [
+    "xyz.hanks.note/xyz.hanks.note.ui.activity.MainActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Sony ar effect",
+  "components": [
+    "com.sonymobile.androidapp.cameraaddon.areffect/com.sonymobile.androidapp.cameraaddon.areffect.AREffectApp"
+  ]
+}

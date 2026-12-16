@@ -1,0 +1,6 @@
+{
+  "name": "Xiaohongshu",
+  "components": [
+    "com.xingin.xhs/com.xingin.xhs.activity.SplashActivity"
+  ]
+}

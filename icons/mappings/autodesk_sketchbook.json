@@ -1,0 +1,8 @@
+{
+  "name": "Autodesk sketchbook",
+  "components": [
+    "com.adsk.sketchbook/com.adsk.sketchbook.SketchBook",
+    "com.adsk.sketchbookhd/com.adsk.sketchbook.SketchBook",
+    "com.sketchbook/com.adsk.sketchbook.SketchBook"
+  ]
+}

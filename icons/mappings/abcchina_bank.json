@@ -1,0 +1,7 @@
+{
+  "name": "Abcchina bank",
+  "components": [
+    "com.android.bankabc/com.android.bankabc.MainActivity",
+    "com.android.bankabc/com.android.bankabc.SplashActivity"
+  ]
+}

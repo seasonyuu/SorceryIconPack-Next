@@ -1,0 +1,7 @@
+{
+  "name": "Seed",
+  "components": [
+    "com.seed.app/com.qihoo.util.StartActivity",
+    "com.seed.app/com.seed.app.MainActivity"
+  ]
+}

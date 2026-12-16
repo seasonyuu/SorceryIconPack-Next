@@ -1,0 +1,6 @@
+{
+  "name": "Smartisan calendar",
+  "components": [
+    "com.smartisan.calendar/com.android.calendar.AllInOneActivity"
+  ]
+}

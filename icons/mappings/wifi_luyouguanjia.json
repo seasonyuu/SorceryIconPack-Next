@@ -1,0 +1,6 @@
+{
+  "name": "Wifi luyouguanjia",
+  "components": [
+    "com.bhu.wifioverlook/com.bhu.wifioverlook.ui.InitAct"
+  ]
+}

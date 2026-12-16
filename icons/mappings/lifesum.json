@@ -1,0 +1,6 @@
+{
+  "name": "Lifesum",
+  "components": [
+    "com.sillens.shapeupclub/com.sillens.shapeupclub.MainActivity"
+  ]
+}

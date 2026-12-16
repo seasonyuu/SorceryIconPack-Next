@@ -1,0 +1,8 @@
+{
+  "name": "Tp link",
+  "components": [
+    "com.tplink.cloudrouter/com.tplink.cloudrouter.activity.InitAppActivity",
+    "com.tplink.cloudrouter/com.tplink.cloudrouter.activity.WelcomeTPLINKActivity",
+    "com.tplink.cloudrouter/com.tplink.cloudrouter.activity.basesection.InitAppActivity"
+  ]
+}

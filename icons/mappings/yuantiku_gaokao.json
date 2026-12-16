@@ -1,0 +1,6 @@
+{
+  "name": "Yuantiku gaokao",
+  "components": [
+    "com.fenbi.android.gaozhong/com.fenbi.android.s.activity.portal.WelcomeActivity"
+  ]
+}

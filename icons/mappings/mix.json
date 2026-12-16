@@ -1,0 +1,7 @@
+{
+  "name": "Mix",
+  "components": [
+    "com.pinguo.edit.sdk/com.pinguo.mix.adv.WelcomeActivity",
+    "com.pinguo.edit.sdk/us.pinguo.mix.modules.splash.SplashActivity"
+  ]
+}

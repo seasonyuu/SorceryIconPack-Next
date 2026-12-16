@@ -1,0 +1,6 @@
+{
+  "name": "Lizhi fm",
+  "components": [
+    "com.yibasan.lizhifm/com.yibasan.lizhifm.activities.EntryPointActivity"
+  ]
+}

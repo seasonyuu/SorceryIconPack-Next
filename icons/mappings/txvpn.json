@@ -1,0 +1,7 @@
+{
+  "name": "Txvpn",
+  "components": [
+    "xsky.txvpn/com.insthub.txvpn.activity.SplashActivity",
+    "xsky.txvpn/xsky.txvpn.activity.SplashActivity"
+  ]
+}

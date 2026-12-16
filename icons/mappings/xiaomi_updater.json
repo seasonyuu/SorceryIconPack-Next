@@ -1,0 +1,7 @@
+{
+  "name": "Xiaomi updater",
+  "components": [
+    "com.android.updater/com.android.updater.MainActivity",
+    "com.android.updater/xiaomi"
+  ]
+}

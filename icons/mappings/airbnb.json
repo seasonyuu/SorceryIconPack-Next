@@ -1,0 +1,6 @@
+{
+  "name": "Airbnb",
+  "components": [
+    "com.airbnb.android/com.airbnb.android.activities.MainActivity"
+  ]
+}

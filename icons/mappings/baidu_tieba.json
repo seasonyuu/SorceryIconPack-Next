@@ -1,0 +1,10 @@
+{
+  "name": "Baidu tieba",
+  "components": [
+    "com.baidu.tieba.noAD/com.baidu.tieba.LogoActivity",
+    "com.baidu.tieba/com.baidu.tieba.LogoActivity",
+    "com.baidu.tieba/com.baidu.tieba.tblauncher.MainTabActivity",
+    "com.baidu.tieba_mini/com.baidu.tieba.LogoActivity",
+    "com.baidu.tiebar/com.baidu.tieba.LogoActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Udacity",
+  "components": [
+    "com.udacity.android.inter/com.udacity.android.ui.catalog.CatalogActivity",
+    "com.udacity.android/com.udacity.android.ui.catalog.CatalogActivity"
+  ]
+}

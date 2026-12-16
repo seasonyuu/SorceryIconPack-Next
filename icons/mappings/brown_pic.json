@@ -1,0 +1,7 @@
+{
+  "name": "Brown pic",
+  "components": [
+    "com.friends.line.android.contents/com.friends.line.android.contents.EntryActivity",
+    "com.friends.line.android.contents/com.friends.line.android.contents.FriendsBoxMainActivity"
+  ]
+}

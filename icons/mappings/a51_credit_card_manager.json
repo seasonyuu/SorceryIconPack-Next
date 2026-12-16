@@ -1,0 +1,6 @@
+{
+  "name": "A51 credit card manager",
+  "components": [
+    "com.zhangdan.app/com.zhangdan.app.activities.SplashActivity"
+  ]
+}

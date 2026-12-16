@@ -1,0 +1,6 @@
+{
+  "name": "Instagram",
+  "components": [
+    "com.instagram.android/com.instagram.android.activity.MainTabActivity"
+  ]
+}

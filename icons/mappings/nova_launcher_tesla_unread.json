@@ -1,0 +1,6 @@
+{
+  "name": "Nova launcher tesla unread",
+  "components": [
+    "com.teslacoilsw.notifier/com.teslacoilsw.notifier.NotifierSettings"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Huawei higame",
+  "components": [
+    "com.huawei.gamebox/com.huawei.gamebox.GameBoxActivity"
+  ]
+}

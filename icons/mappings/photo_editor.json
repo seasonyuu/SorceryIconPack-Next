@@ -1,0 +1,6 @@
+{
+  "name": "Photo editor",
+  "components": [
+    "com.iudesk.android.photo.editor/app.activity.MainActivity"
+  ]
+}

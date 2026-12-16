@@ -1,0 +1,10 @@
+{
+  "name": "Kindle",
+  "components": [
+    "com.amazon.kindle/com.amazon.kindle.TabletStartActivity",
+    "com.amazon.kindle/com.amazon.kindle.UpgradePage",
+    "com.amazon.kindlefc/com.amazon.kindle.KfcUpgradePage",
+    "com.amazon.kindlefc/com.amazon.kindle.UpgradePage",
+    "com.amazon.kindlefs/com.amazon.kindle.UpgradePage"
+  ]
+}

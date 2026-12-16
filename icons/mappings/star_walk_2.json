@@ -1,0 +1,6 @@
+{
+  "name": "Star walk 2",
+  "components": [
+    "com.vitotechnology.StarWalk2/com.vitotechnology.common.GooglePlayBillingActivity"
+  ]
+}

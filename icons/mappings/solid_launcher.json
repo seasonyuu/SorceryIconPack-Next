@@ -1,0 +1,6 @@
+{
+  "name": "Solid launcher",
+  "components": [
+    "com.majeur.launcher/com.majeur.launcher.LauncherActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Baton",
+  "components": [
+    "com.limi.baton/com.limi.baton.MainActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Seven",
+  "components": [
+    "se.perigee.android.seven/com.perigee.seven.ui.activity.MainActivity",
+    "se.perigee.android.seven/com.perigee.seven.ui.activity.SplashActivity"
+  ]
+}

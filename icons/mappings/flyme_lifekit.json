@@ -1,0 +1,6 @@
+{
+  "name": "Flyme lifekit",
+  "components": [
+    "com.meizu.lifekit/com.meizu.lifekit.LoadingActivity"
+  ]
+}

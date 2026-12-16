@@ -1,0 +1,29 @@
+{
+  "name": "A10086",
+  "components": [
+    "com.ailk.ech.woxin/com.ailk.ech.woxin.LoadingActivity",
+    "com.bmcc.ms.ui/com.bmcc.ms.ui.Entrance2Activity",
+    "com.bmcc.ms.ui/com.bmcc.ms.ui.EntranceActivity",
+    "com.cqmc.client/com.cqmc.client.SplashActivity",
+    "com.example.businesshall/com.businesshall.activity.NewLogoActivity",
+    "com.greenpoint.android.mc10086.activity/com.leadeon.cmcc.base.StartPageActivity",
+    "com.jsmcc/com.jsmcc.ui.WelcomeActivity",
+    "com.kingpoint.gmcchh/com.kingpoint.gmcchh.newui.main.skeleton.view.SkeletonActivity",
+    "com.kingpoint.gmcchh/com.kingpoint.gmcchh.ui.home.StartUpActivity",
+    "com.kingpoint.gmcchh_cm/com.kingpoint.gmcchh.ui.home.StartUpActivity",
+    "com.lncmcc.sjyyt/com.businesshall.activity.NewLogoActivity",
+    "com.sh.cm.busihall/com.richeninfo.cm.busihall.SplashActivity",
+    "com.sinovatech.gxmobile.ui/com.sinovatech.gxmobile.ui.WelcomeActivity",
+    "com.sitech.ac/com.cmcc.sjyyt.Activitys.WelcomeActivity",
+    "com.sitech.ac/com.cmcc.sjyyt.activitys.WelcomeActivity",
+    "com.sunrise.scmbhc/com.sunrise.scmbhc.ui.activity.loading.LoadingActivity",
+    "com.xinhang.mobileclient/com.xinhang.mobileclient.LoadingActivity",
+    "com.xinyue.gsmobilewxzt/com.xinyue.gsmobilewxzt.activitys.SplashActivity",
+    "com.xwtec.sd.mobileclient/com.qihoo.util.StartActivity",
+    "com.xwtec.sd.mobileclient/com.xwtec.sd.mobileclient.LoadingActivity",
+    "com.xwtec.sd.mobileclient/com.xwtec.sd.mobileclient.ui.activity.GuidePagerActivity",
+    "com.xwtec.xjmc/com.qihoo.util.StartActivity",
+    "com.xwtec.xjmc/com.xwtec.xjmc.ui.LoadingActivity",
+    "qzyd.speed.nethelper/qzyd.speed.nethelper.LaunchActivity"
+  ]
+}

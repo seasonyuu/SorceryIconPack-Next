@@ -1,0 +1,8 @@
+{
+  "name": "A360 cloud",
+  "components": [
+    "com.qihoo.yunpan/com.qihoo.util.StartActivity",
+    "com.qihoo.yunpan/com.qihoo.yunpan.phone.MainProxyActivity",
+    "com.qihoo.yunpannew/com.qihoo.yunpan.phone.MainProxyActivity"
+  ]
+}

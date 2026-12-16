@@ -1,0 +1,9 @@
+{
+  "name": "Tencent video",
+  "components": [
+    "com.tencent.qqlive/com.tencent.qqlive.activity.WelcomeActivity",
+    "com.tencent.qqlive/com.tencent.qqlive.ona.activity.StartActivity",
+    "com.tencent.qqlive/com.tencent.qqlive.ona.activity.WelcomeActivity",
+    "com.tencent.qqlivehd/com.tencent.qqlivehd.activity.WelcomeActivity"
+  ]
+}

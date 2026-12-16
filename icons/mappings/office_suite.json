@@ -1,0 +1,6 @@
+{
+  "name": "Office suite",
+  "components": [
+    "com.mobisystems.editor.office_registered/com.mobisystems.office.splashScreen.SplashScreenActivity"
+  ]
+}

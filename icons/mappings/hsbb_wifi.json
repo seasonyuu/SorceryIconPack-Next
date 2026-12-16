@@ -1,0 +1,7 @@
+{
+  "name": "Hsbb wifi",
+  "components": [
+    "com.nfyg.hsbb/com.nfyg.hsbb.views.activities.CoverActivity",
+    "com.nfyg.hsbb/com.nfyg.hsbb.views.main.FirstTimeActivity"
+  ]
+}

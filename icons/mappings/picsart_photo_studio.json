@@ -1,0 +1,7 @@
+{
+  "name": "Picsart photo studio",
+  "components": [
+    "com.picsart.studio.light/com.socialin.android.photo.picsinphoto.MainPagerActivity",
+    "com.picsart.studio/com.socialin.android.photo.picsinphoto.MainPagerActivity"
+  ]
+}

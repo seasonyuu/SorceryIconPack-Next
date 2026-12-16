@@ -1,0 +1,7 @@
+{
+  "name": "Vue",
+  "components": [
+    "video.vue.android/video.vue.android.ui.activity.SplashActivity",
+    "video.vue.android/video.vue.android.ui.launch.SplashActivity"
+  ]
+}

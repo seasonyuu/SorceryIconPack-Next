@@ -1,0 +1,7 @@
+{
+  "name": "Pingan ccms",
+  "components": [
+    "com.pingan.paces.ccms/com.pingan.paces.ccms.splash.SplashActivity",
+    "com.pingan.paces.ccms/com.pingan.pocketbank.splash.PALoadingActivity"
+  ]
+}

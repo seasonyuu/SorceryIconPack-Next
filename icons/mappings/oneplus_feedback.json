@@ -1,0 +1,6 @@
+{
+  "name": "Oneplus feedback",
+  "components": [
+    "com.oneplus.opbugreport/com.oneplus.opbugreport.OPUploadReport"
+  ]
+}

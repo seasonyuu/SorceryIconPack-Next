@@ -1,0 +1,6 @@
+{
+  "name": "Playstation messages",
+  "components": [
+    "com.playstation.mobilemessenger/com.playstation.mobilemessenger.activity.WelcomeActivity"
+  ]
+}

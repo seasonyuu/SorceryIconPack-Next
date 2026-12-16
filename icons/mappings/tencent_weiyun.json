@@ -1,0 +1,6 @@
+{
+  "name": "Tencent weiyun",
+  "components": [
+    "com.qq.qcloud/com.qq.qcloud.activity.WeiyunRootActivity"
+  ]
+}

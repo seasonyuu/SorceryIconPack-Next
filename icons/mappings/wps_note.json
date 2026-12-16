@@ -1,0 +1,6 @@
+{
+  "name": "Wps note",
+  "components": [
+    "cn.wps.note/cn.wps.note.StartActivity"
+  ]
+}

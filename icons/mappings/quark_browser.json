@@ -1,0 +1,6 @@
+{
+  "name": "Quark browser",
+  "components": [
+    "com.quark.browser/com.ucpro.MainActivity"
+  ]
+}

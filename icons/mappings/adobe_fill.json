@@ -1,0 +1,6 @@
+{
+  "name": "Adobe fill",
+  "components": [
+    "com.adobe.fas/com.adobe.fas.Home.FillAndSign"
+  ]
+}

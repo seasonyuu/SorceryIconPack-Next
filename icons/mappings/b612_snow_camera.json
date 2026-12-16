@@ -1,0 +1,7 @@
+{
+  "name": "B612 snow camera",
+  "components": [
+    "com.campmobile.snowcamera/com.campmobile.snow.feature.intro.SplashActivity",
+    "com.campmobile.snowcamera/com.linecorp.b612.android.activity.ActivityCamera"
+  ]
+}

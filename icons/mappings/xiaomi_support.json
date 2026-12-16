@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi support",
+  "components": [
+    "com.mi.misupport/com.mi.misupport.activity.MainActivity"
+  ]
+}

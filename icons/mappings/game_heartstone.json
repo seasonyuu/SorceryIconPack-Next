@@ -1,0 +1,7 @@
+{
+  "name": "Game heartstone",
+  "components": [
+    "com.blizzard.wtcg.hearthstone/com.blizzard.wtcg.hearthstone.HearthstoneActivity",
+    "com.blizzard.wtcg.hearthstone/com.blizzard.wtcg.hearthstone.HearthstoneNativeActivity"
+  ]
+}

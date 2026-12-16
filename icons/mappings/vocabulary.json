@@ -1,0 +1,6 @@
+{
+  "name": "Vocabulary",
+  "components": [
+    "com.vocabulary.app/com.vocabulary.app.Vocabcom"
+  ]
+}

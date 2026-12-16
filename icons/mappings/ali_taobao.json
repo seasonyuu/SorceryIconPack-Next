@@ -1,0 +1,10 @@
+{
+  "name": "Ali taobao",
+  "components": [
+    "com.taobao.htao.android/com.taobao.htao.android.common.activity.MainDockerActivity",
+    "com.taobao.htao.android/com.taobao.tao.welcome.Welcome",
+    "com.taobao.taobao/com.androlua.Welcome",
+    "com.taobao.taobao/com.taobao.tao.Welcome",
+    "com.taobao.taobao/com.taobao.tao.welcome.Welcome"
+  ]
+}

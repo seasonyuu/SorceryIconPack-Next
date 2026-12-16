@@ -1,0 +1,26 @@
+{
+  "name": "Settings",
+  "components": [
+    "com.android.settings/com.android.settings.GnSettingsTabActivity",
+    "com.android.settings/com.android.settings.GridSettings",
+    "com.android.settings/com.android.settings.HWSettings",
+    "com.android.settings/com.android.settings.HotspotSettings",
+    "com.android.settings/com.android.settings.LewaSettings",
+    "com.android.settings/com.android.settings.MainSettings",
+    "com.android.settings/com.android.settings.MainSettingsActivity",
+    "com.android.settings/com.android.settings.OntimSettingsActivity",
+    "com.android.settings/com.android.settings.OriginSettings",
+    "com.android.settings/com.android.settings.Settings",
+    "com.android.settings/com.android.settings.SettingsTab",
+    "com.android.settings/com.android.settings.SettingsTabActivity",
+    "com.android.settings/com.android.settings.SugarKeyStart",
+    "com.android.settings/com.android.settings.TabbedSettings",
+    "com.android.settings/com.android.settings.dual.DualManagerAppActivity",
+    "com.android.settings/com.android.settings.mokee.helper.activities.MoKeeForum",
+    "com.android.settings/com.android.settings.mokee.helper.activities.TipsHelp",
+    "com.android.settings/com.android.settings.sudamod.LocationLookup",
+    "com.android.settings/com.android.settings.wfd.WifiDisplaySettingsActivity",
+    "com.android.settings/com.meizu.settings.ContainerActivity",
+    "com.android.settings/com.oppo.settings.SettingsActivity"
+  ]
+}

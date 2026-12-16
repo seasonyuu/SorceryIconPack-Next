@@ -1,0 +1,6 @@
+{
+  "name": "Alipay qr code",
+  "components": [
+    "com.eg.android.AlipayGphone/com.alipay.mobile.quinox.LauncherActivity.alias"
+  ]
+}

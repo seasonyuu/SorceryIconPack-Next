@@ -1,0 +1,9 @@
+{
+  "name": "Ximalayating",
+  "components": [
+    "com.ximalaya.ting.android/com.ximalaya.ting.android.activity.account.WelComeActivity",
+    "com.ximalaya.ting.android/com.ximalaya.ting.android.activity.login.WelcomeActivity",
+    "com.ximalaya.ting.android/com.ximalaya.ting.android.host.activity.WelComeActivity",
+    "com.ximalaya.ting.android/com.ximalaya.ting.android.main.activity.account.WelComeActivity"
+  ]
+}

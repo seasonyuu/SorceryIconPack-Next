@@ -1,0 +1,6 @@
+{
+  "name": "Samsung gear galaxy wear",
+  "components": [
+    "com.samsung.android.app.watchmanager/com.samsung.android.app.watchmanager.setupwizard.SetupWizardWelcomeActivity"
+  ]
+}

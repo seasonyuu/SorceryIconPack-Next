@@ -1,0 +1,9 @@
+{
+  "name": "Forest",
+  "components": [
+    "cc.forestapp/cc.forestapp.activities.PlantView.PlantViewController",
+    "cc.forestapp/cc.forestapp.activities.launch.LaunchActivity",
+    "cc.forestapp/cc.forestapp.activities.plant.PlantViewController",
+    "cc.forestapp/com.jeremy.SplashSpotActivity"
+  ]
+}

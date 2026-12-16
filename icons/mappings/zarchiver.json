@@ -1,0 +1,7 @@
+{
+  "name": "Zarchiver",
+  "components": [
+    "ru.zdevs.zarchiver.pro/ru.zdevs.zarchiver.pro.ZArchiver",
+    "ru.zdevs.zarchiver/ru.zdevs.zarchiver.ZArchiver"
+  ]
+}

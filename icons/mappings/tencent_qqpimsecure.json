@@ -1,0 +1,6 @@
+{
+  "name": "Tencent qqpimsecure",
+  "components": [
+    "com.tencent.qqpimsecure/com.tencent.server.fore.QuickLoadActivity"
+  ]
+}

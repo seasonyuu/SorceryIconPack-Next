@@ -1,0 +1,6 @@
+{
+  "name": "Zuiworld",
+  "components": [
+    "com.zuiapps.zuiworld/com.zuiapps.zuiworld.features.main.view.SplashActivity"
+  ]
+}

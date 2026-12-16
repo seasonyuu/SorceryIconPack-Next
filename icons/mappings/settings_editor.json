@@ -1,0 +1,6 @@
+{
+  "name": "Settings editor",
+  "components": [
+    "com.wilco375.settingseditor/com.wilco375.settingseditor.activity.MainActivity"
+  ]
+}

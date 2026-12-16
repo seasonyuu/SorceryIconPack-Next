@@ -1,0 +1,6 @@
+{
+  "name": "Baidu navigate",
+  "components": [
+    "com.baidu.navi/com.baidu.navi.NaviActivity"
+  ]
+}

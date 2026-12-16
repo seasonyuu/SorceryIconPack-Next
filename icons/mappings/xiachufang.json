@@ -1,0 +1,7 @@
+{
+  "name": "Xiachufang",
+  "components": [
+    "com.xiachufang/com.xiachufang.activity.StartPage",
+    "com.xiachufang/com.xiachufang.activity.StartPageActivity"
+  ]
+}

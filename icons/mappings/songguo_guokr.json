@@ -1,0 +1,6 @@
+{
+  "name": "Songguo guokr",
+  "components": [
+    "com.github.drunlin.guokr/com.github.drunlin.guokr.activity.MainActivity"
+  ]
+}

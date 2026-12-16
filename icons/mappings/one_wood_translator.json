@@ -1,0 +1,6 @@
+{
+  "name": "One wood translator",
+  "components": [
+    "com.One.WoodTranslation/com.androlua.Welcome"
+  ]
+}

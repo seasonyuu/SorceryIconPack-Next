@@ -1,0 +1,8 @@
+{
+  "name": "Tv plus",
+  "components": [
+    "com.dianshijia.tvlive/com.dianshijia.tvlive.activities.SplashActivity",
+    "com.dianshijia.tvlive/com.qihoo.util.StartActivity",
+    "com.elinkway.tvlive2/com.elinkway.tvlive2.activity.SplashActivity"
+  ]
+}

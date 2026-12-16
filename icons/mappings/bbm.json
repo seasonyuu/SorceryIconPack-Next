@@ -1,0 +1,6 @@
+{
+  "name": "Bbm",
+  "components": [
+    "com.bbm/com.bbm.ui.activities.StartupActivity"
+  ]
+}

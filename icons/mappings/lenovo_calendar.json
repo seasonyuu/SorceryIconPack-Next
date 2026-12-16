@@ -1,0 +1,8 @@
+{
+  "name": "Lenovo calendar",
+  "components": [
+    "com.lenovo.android.calendar/com.lenovo.android.calendar.SplashActivity",
+    "com.lenovo.calendar/com.lenovo.calendar.SplashActivity",
+    "com.lenovo.calendar/com.lenovo.calendar.splashpic.SplashActivity"
+  ]
+}

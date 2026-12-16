@@ -1,0 +1,7 @@
+{
+  "name": "Google camera",
+  "components": [
+    "com.google.android.GoogleCamera/com.android.camera.CameraLauncher",
+    "com.sec.android.app.camera/com.sec.android.app.camera.Camera"
+  ]
+}

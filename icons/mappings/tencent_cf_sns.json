@@ -1,0 +1,7 @@
+{
+  "name": "Tencent cf sns",
+  "components": [
+    "com.tencent.qt.sns/com.tencent.qt.sns.login.LaunchActivity",
+    "com.tencent.qt.sns/com.tencent.qtcf.authorize.LoginBarrierActivity"
+  ]
+}

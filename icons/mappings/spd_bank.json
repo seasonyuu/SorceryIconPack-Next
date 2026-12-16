@@ -1,0 +1,6 @@
+{
+  "name": "Spd bank",
+  "components": [
+    "cn.com.spdb.mobilebank.per/cn.com.spdb.mobilebank.per.activity.SplashActivity"
+  ]
+}

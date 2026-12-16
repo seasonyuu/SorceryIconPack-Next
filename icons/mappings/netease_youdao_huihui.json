@@ -1,0 +1,6 @@
+{
+  "name": "Netease youdao huihui",
+  "components": [
+    "com.youdao.huihui.deals/com.youdao.huihui.deals.activity.StartUpActivity"
+  ]
+}

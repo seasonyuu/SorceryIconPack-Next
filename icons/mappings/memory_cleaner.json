@@ -1,0 +1,6 @@
+{
+  "name": "Memory cleaner",
+  "components": [
+    "com.drpe26.MemoryCleaner/com.n0n3m4.apkexport.ExportActivity"
+  ]
+}

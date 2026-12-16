@@ -1,0 +1,6 @@
+{
+  "name": "Google play newsstand",
+  "components": [
+    "com.google.android.apps.magazines/com.google.apps.dots.android.app.activity.CurrentsStartActivity"
+  ]
+}

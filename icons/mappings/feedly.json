@@ -1,0 +1,6 @@
+{
+  "name": "Feedly",
+  "components": [
+    "com.devhd.feedly/com.devhd.feedly.Main"
+  ]
+}

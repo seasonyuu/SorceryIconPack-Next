@@ -1,0 +1,7 @@
+{
+  "name": "Netease mail box",
+  "components": [
+    "com.netease.mobimail.oneplus/com.netease.mobimail.activity.LaunchActivity",
+    "com.netease.mobimail/com.netease.mobimail.activity.LaunchActivity"
+  ]
+}

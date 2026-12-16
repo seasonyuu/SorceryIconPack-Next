@@ -1,0 +1,6 @@
+{
+  "name": "Meituan waimai",
+  "components": [
+    "com.sankuai.meituan.takeoutnew/com.sankuai.meituan.takeoutnew.ui.page.boot.WelcomeActivity"
+  ]
+}

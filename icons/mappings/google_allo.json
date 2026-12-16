@@ -1,0 +1,6 @@
+{
+  "name": "Google allo",
+  "components": [
+    "com.google.android.apps.fireball/com.google.android.apps.fireball.ui.conversationlist.ConversationListActivity"
+  ]
+}

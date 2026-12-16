@@ -1,0 +1,8 @@
+{
+  "name": "Xcurrency",
+  "components": [
+    "com.tratao.xcurrency/com.qihoo.util.StartActivity",
+    "com.tratao.xcurrency/com.tratao.xcurrency.MainActivity",
+    "com.tratao.xcurrency/com.tratao.xcurrency.SplashAdActivity"
+  ]
+}

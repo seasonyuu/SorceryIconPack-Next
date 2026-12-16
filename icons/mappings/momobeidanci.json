@@ -1,0 +1,6 @@
+{
+  "name": "Momobeidanci",
+  "components": [
+    "com.maimemo.android.momo/com.maimemo.android.momo.ui.MainActivity"
+  ]
+}

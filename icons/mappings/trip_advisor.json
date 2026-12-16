@@ -1,0 +1,7 @@
+{
+  "name": "Trip advisor",
+  "components": [
+    "com.tripadvisor.tripadvisor.daodao/com.tripadvisor.tripadvisor.daodao.TripAdvisorDaoDaoActivity",
+    "com.tripadvisor.tripadvisor/com.tripadvisor.tripadvisor.TripAdvisorTripAdvisorActivity"
+  ]
+}

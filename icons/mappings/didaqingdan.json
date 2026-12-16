@@ -1,0 +1,6 @@
+{
+  "name": "Didaqingdan",
+  "components": [
+    "cn.ticktick.task/com.ticktick.task.activity.MeTaskActivity"
+  ]
+}

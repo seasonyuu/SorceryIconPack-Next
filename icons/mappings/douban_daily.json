@@ -1,0 +1,6 @@
+{
+  "name": "Douban daily",
+  "components": [
+    "com.douban.daily/com.douban.daily.app.WelcomeActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Amap",
+  "components": [
+    "com.autonavi.minimap/com.autonavi.map.activity.SplashActivity",
+    "com.autonavi.minimap/com.autonavi.minimap.Splashy"
+  ]
+}

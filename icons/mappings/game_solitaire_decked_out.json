@@ -1,0 +1,7 @@
+{
+  "name": "Game solitaire decked out",
+  "components": [
+    "com.devsisters.SolitaireDeckedOut/com.devsisters.solitaire.MainActivity",
+    "com.devsisters.SolitaireDeckedOut/com.unity3d.player.UnityPlayerActivity"
+  ]
+}

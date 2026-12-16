@@ -1,0 +1,8 @@
+{
+  "name": "Netease news",
+  "components": [
+    "com.netease.newsreader.activity/com.cyjh.elfin.activity.SplashActivity",
+    "com.netease.newsreader.activity/com.netease.nr.biz.ad.AdActivity",
+    "com.netease.newsreader.activity/com.netease.nr.phone.main.MainActivity"
+  ]
+}

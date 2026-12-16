@@ -1,0 +1,6 @@
+{
+  "name": "Huawei hiwallet",
+  "components": [
+    "com.huawei.wallet/com.huawei.wallet.view.MainActivity"
+  ]
+}

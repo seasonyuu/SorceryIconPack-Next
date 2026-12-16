@@ -1,0 +1,7 @@
+{
+  "name": "Brevent",
+  "components": [
+    "me.piebridge.brevent/me.piebridge.brevent.ui.BreventActivity",
+    "me.piebridge.brevent/me.piebridge.brevent.ui.PreventActivity"
+  ]
+}

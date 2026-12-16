@@ -1,0 +1,6 @@
+{
+  "name": "Huaban",
+  "components": [
+    "com.huaban.android/com.huaban.android.modules.main.MainActivity"
+  ]
+}

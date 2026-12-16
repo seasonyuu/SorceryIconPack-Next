@@ -1,0 +1,6 @@
+{
+  "name": "Tencent wechat",
+  "components": [
+    "com.tencent.mm/com.tencent.mm.ui.LauncherUI"
+  ]
+}

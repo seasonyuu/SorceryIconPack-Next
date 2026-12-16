@@ -1,0 +1,7 @@
+{
+  "name": "Flyme update",
+  "components": [
+    "com.meizu.flyme.update/com.meizu.flyme.update.SystemUpdateListActivity",
+    "com.meizu.flyme.update/com.meizu.flyme.update.SystemUpgradeListActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Ibook star pro",
+  "components": [
+    "com.person.reader/com.iBookStar.activityComm.Splash"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Taskman",
+  "components": [
+    "org.wen.taskman/org.wen.taskman.MainActivity"
+  ]
+}

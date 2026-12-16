@@ -1,0 +1,6 @@
+{
+  "name": "Boc container",
+  "components": [
+    "com.boc.bocop.container/com.boc.bocop.container.bocopshell.activity.ShellSplashActivity"
+  ]
+}

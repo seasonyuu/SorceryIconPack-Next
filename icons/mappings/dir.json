@@ -1,0 +1,13 @@
+{
+  "name": "Dir",
+  "components": [
+    "kh.android.dir/kh.android.dir.ui.CleanActivity",
+    "kh.android.dir/kh.android.dir.ui.Icons.EntryWithChildish",
+    "kh.android.dir/kh.android.dir.ui.Icons.EntryWithDBinK",
+    "kh.android.dir/kh.android.dir.ui.Icons.EntryWithDefIcon",
+    "kh.android.dir/kh.android.dir.ui.Icons.EntryWithGreenIcon",
+    "kh.android.dir/kh.android.dir.ui.Icons.EntryWithMaterialIcon",
+    "kh.android.dir/kh.android.dir.ui.activities.CleanActivity",
+    "kh.android.dir/kh.android.dir.ui.activities.MDMainActivity"
+  ]
+}

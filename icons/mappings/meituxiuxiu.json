@@ -1,0 +1,8 @@
+{
+  "name": "Meituxiuxiu",
+  "components": [
+    "com.mt.mtxx.mtxx/com.meitu.mtxx.MainActivity",
+    "com.mt.mtxx.mtxx/com.mt.mtxx.mtxx.TopViewActivity",
+    "com.mt.mtxx.mtxx/com.qihoo.util.StartActivity"
+  ]
+}

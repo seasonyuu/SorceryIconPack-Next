@@ -1,0 +1,6 @@
+{
+  "name": "Sina finance",
+  "components": [
+    "cn.com.sina.finance/cn.com.sina.finance.start.ui.LoadingActivity"
+  ]
+}

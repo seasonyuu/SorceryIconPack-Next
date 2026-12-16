@@ -1,0 +1,8 @@
+{
+  "name": "Xiaomi security center",
+  "components": [
+    "com.android.settings/com.miui.securitycenter.Main",
+    "com.miui.securitycenter/com.miui.securitycenter.MainActivity",
+    "com.miui.securitycenter/com.miui.securityscan.MainActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Google spotlight stories",
+  "components": [
+    "com.google.android.spotlightstories/com.google.android.spotlightstories.app.SplashActivity",
+    "com.google.android.spotlightstories/com.google.android.spotlightstories.app.ui.SplashActivity"
+  ]
+}

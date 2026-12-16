@@ -1,0 +1,6 @@
+{
+  "name": "Wandoujia youxiribao",
+  "components": [
+    "com.wandoujia.sonic/com.wandoujia.sonic.ui.activity.SonicActivity"
+  ]
+}

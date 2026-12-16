@@ -1,0 +1,9 @@
+{
+  "name": "Google android wear",
+  "components": [
+    "com.google.android.wearable.app.cn/com.google.android.clockwork.companion.StatusActivity",
+    "com.google.android.wearable.app.cn/com.google.android.clockwork.companion.launcher.LauncherActivity",
+    "com.google.android.wearable.app/com.google.android.clockwork.companion.StatusActivity",
+    "com.google.android.wearable.app/com.google.android.clockwork.companion.launcher.LauncherActivity"
+  ]
+}

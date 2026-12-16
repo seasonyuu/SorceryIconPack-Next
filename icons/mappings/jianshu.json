@@ -1,0 +1,8 @@
+{
+  "name": "Jianshu",
+  "components": [
+    "com.jianshu.haruki/com.baiji.jianshu.account.AccountHomeActivity",
+    "com.jianshu.haruki/com.baiji.jianshu.account.SplashScreenActivity",
+    "com.jianshu.haruki/com.baiji.jianshu.ui.splash.SplashScreenActivity"
+  ]
+}

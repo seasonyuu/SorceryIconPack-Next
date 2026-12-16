@@ -1,0 +1,6 @@
+{
+  "name": "Between",
+  "components": [
+    "kr.co.vcnc.android.couple/kr.co.vcnc.android.couple.feature.LaunchActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Microsoft translator",
+  "components": [
+    "com.microsoft.translator/com.microsoft.translator.activity.SplashActivity"
+  ]
+}

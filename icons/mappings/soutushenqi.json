@@ -1,0 +1,6 @@
+{
+  "name": "Soutushenqi",
+  "components": [
+    "com.example.administrator.searchpicturetool/com.example.administrator.searchpicturetool.launch.LaunchActivity"
+  ]
+}

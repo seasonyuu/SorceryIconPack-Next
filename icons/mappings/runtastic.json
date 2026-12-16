@@ -1,0 +1,7 @@
+{
+  "name": "Runtastic",
+  "components": [
+    "com.runtastic.android.pro2/com.runtastic.android.activities.StartActivity",
+    "com.runtastic.android/com.runtastic.android.activities.StartActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Flyme feedback",
+  "components": [
+    "com.meizu.feedback/com.meizu.feedback.activity.MainActivity",
+    "com.meizu.feedback/com.meizu.feedback.feedback.activity.MainActivity"
+  ]
+}

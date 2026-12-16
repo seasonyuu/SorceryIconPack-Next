@@ -1,0 +1,6 @@
+{
+  "name": "Perfmon",
+  "components": [
+    "eu.chainfire.perfmon/eu.chainfire.perfmon.LaunchActivity"
+  ]
+}

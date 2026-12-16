@@ -1,0 +1,6 @@
+{
+  "name": "Earn talktime",
+  "components": [
+    "info.earntalktime/info.earntalktime.SplashActivity"
+  ]
+}

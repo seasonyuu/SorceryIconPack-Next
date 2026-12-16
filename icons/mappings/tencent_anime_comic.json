@@ -1,0 +1,7 @@
+{
+  "name": "Tencent anime comic",
+  "components": [
+    "com.qq.ac.android/com.qq.ac.android.ui.SplashActivity",
+    "com.qq.ac.android/com.qq.ac.android.view.activity.SplashActivity"
+  ]
+}

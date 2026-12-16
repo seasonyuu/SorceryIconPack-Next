@@ -1,0 +1,7 @@
+{
+  "name": "In",
+  "components": [
+    "com.jiuyan.infashion/com.jiuyan.infashion.LaunchActivity",
+    "com.jiuyan.infashion/com.jiuyan.infashion.login.MainActivity"
+  ]
+}

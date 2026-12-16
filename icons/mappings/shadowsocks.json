@@ -1,0 +1,9 @@
+{
+  "name": "Shadowsocks",
+  "components": [
+    "com.github.shadowsocks/com.github.shadowsocks.Login",
+    "com.github.shadowsocks/com.github.shadowsocks.LoginActivity",
+    "com.github.shadowsocks/com.github.shadowsocks.MainActivity",
+    "com.github.shadowsocks/com.github.shadowsocks.Shadowsocks"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Download",
+  "components": [
+    "com.android.documentsui/com.android.documentsui.LauncherActivity",
+    "com.android.providers.downloads.ui/com.android.providers.downloads.ui.DownloadActivity",
+    "com.android.providers.downloads.ui/com.android.providers.downloads.ui.DownloadList",
+    "com.android.providers.downloads.ui/com.android.providers.downloads.ui.DownloadTabActivity",
+    "com.android.providers.downloads.ui/com.android.providers.downloads.ui.DownloadsListTab",
+    "com.android.providers.downloads.ui/com.android.providers.downloads.ui.FilesList",
+    "com.android.providers.downloads.ui/com.android.providers.downloads.ui.GnDownloadTabActivity",
+    "com.android.providers.downloads/com.android.providers.downloads.ui.DownloadList",
+    "com.android.providers.downloads/com.android.providers.downloads.ui.DownloadListUI",
+    "com.android.providers.downloads/com.color.downloads.ui.DownloadMainActivity"
+  ]
+}

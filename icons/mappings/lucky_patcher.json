@@ -1,0 +1,25 @@
+{
+  "name": "Lucky patcher",
+  "components": [
+    "com.android.vending.billing.InAppBillingService.CLON/com.android.vending.billing.InAppBillingService.CLON.MainActivity-4",
+    "com.android.vending.billing.InAppBillingService.CLON/com.android.vending.billing.InAppBillingService.CLON.MainActivity-Original",
+    "com.android.vending.billing.InAppBillingService.CLOO/com.android.vending.billing.InAppBillingService.CLOO.MainActivity-7",
+    "com.android.vending.billing.InAppBillingService.CLOO/com.android.vending.billing.InAppBillingService.CLOO.MainActivity-Original",
+    "com.android.vending.billing.InAppBillingService.LACK/com.android.vending.billing.InAppBillingService.LACK.MainActivity-2",
+    "com.android.vending.billing.InAppBillingService.LACK/com.android.vending.billing.InAppBillingService.LACK.MainActivity-Original",
+    "com.android.vending.billing.InAppBillingService.LOCK/com.android.vending.billing.InAppBillingService.LOCK.MainActivity-2",
+    "com.android.vending.billing.InAppBillingService.LOCK/com.android.vending.billing.InAppBillingService.LOCK.MainActivity-3",
+    "com.android.vending.billing.InAppBillingService.LOCK/com.android.vending.billing.InAppBillingService.LOCK.MainActivity-4",
+    "com.android.vending.billing.InAppBillingService.LOCK/com.android.vending.billing.InAppBillingService.LOCK.MainActivity-5",
+    "com.android.vending.billing.InAppBillingService.LOCK/com.android.vending.billing.InAppBillingService.LOCK.MainActivity-6",
+    "com.android.vending.billing.InAppBillingService.LOCK/com.android.vending.billing.InAppBillingService.LOCK.MainActivity-7",
+    "com.android.vending.billing.InAppBillingService.LOCK/com.android.vending.billing.InAppBillingService.LOCK.MainActivity-Flint",
+    "com.android.vending.billing.InAppBillingService.LOCK/com.android.vending.billing.InAppBillingService.LOCK.MainActivity-Original",
+    "com.android.vending.billing.InAppBillingService.LOCL/com.android.vending.billing.InAppBillingService.LOCL.MainActivity-Original",
+    "com.android.vending.billing.InAppBillingService.LUCK/com.android.vending.billing.InAppBillingService.LUCK.MainActivity-4",
+    "com.android.vending.billing.InAppBillingService.LUCK/com.android.vending.billing.InAppBillingService.LUCK.MainActivity-Original",
+    "com.android.vending.billing.InAppBillingService.lock/com.android.vending.billing.InAppBillingService.lock.MainActivity-Original",
+    "com.dimonvideo.luckypatcher/com.dimonvideo.luckypatcher.patchActivity",
+    "com.forpda.lp/com.forpda.lp.patchActivity"
+  ]
+}

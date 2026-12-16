@@ -1,0 +1,7 @@
+{
+  "name": "Changba",
+  "components": [
+    "com.changba/com.changba.activity.Welcome",
+    "com.changba/com.changba.splash.Welcome"
+  ]
+}

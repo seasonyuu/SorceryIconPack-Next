@@ -1,0 +1,6 @@
+{
+  "name": "Anyview",
+  "components": [
+    "com.anyview/com.anyview.Splash"
+  ]
+}

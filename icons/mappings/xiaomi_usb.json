@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi usb",
+  "components": [
+    "com.android.system.usb_notifications_button/xiaomi"
+  ]
+}

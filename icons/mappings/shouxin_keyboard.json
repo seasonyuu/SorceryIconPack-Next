@@ -1,0 +1,6 @@
+{
+  "name": "Shouxin keyboard",
+  "components": [
+    "com.xinshuru.inputmethod/com.xinshuru.inputmethod.FTInputSplashActivity"
+  ]
+}

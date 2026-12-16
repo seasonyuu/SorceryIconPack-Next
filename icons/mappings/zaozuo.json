@@ -1,0 +1,6 @@
+{
+  "name": "Zaozuo",
+  "components": [
+    "com.zaozuo.android/com.zaozuo.android.splash.SplashActivity"
+  ]
+}

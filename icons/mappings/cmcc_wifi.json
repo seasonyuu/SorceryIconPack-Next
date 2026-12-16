@@ -1,0 +1,6 @@
+{
+  "name": "Cmcc wifi",
+  "components": [
+    "com.aspire.g3wlan.client/com.aspire.g3wlan.client.ui.ReminderActivity"
+  ]
+}

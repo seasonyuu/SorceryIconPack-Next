@@ -1,0 +1,6 @@
+{
+  "name": "Lineageos recorder",
+  "components": [
+    "org.lineageos.recorder/org.lineageos.recorder.RecorderActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Gitskarios",
+  "components": [
+    "com.alorma.github/com.alorma.github.ui.activity.MainActivity"
+  ]
+}

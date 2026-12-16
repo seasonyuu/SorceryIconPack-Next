@@ -1,0 +1,6 @@
+{
+  "name": "Yuantiku gongkao",
+  "components": [
+    "com.fenbi.android.servant/com.fenbi.android.uni.activity.portal.WelcomeActivity"
+  ]
+}

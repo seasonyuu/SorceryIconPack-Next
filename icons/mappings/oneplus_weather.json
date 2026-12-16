@@ -1,0 +1,6 @@
+{
+  "name": "Oneplus weather",
+  "components": [
+    "net.oneplus.weather/net.oneplus.weather.app.MainActivity"
+  ]
+}

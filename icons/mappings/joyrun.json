@@ -1,0 +1,7 @@
+{
+  "name": "Joyrun",
+  "components": [
+    "co.runner.app/co.runner.app.activity.MenuFragmentActivity",
+    "co.runner.app/co.runner.app.activity.SplashActivity"
+  ]
+}

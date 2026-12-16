@@ -1,0 +1,7 @@
+{
+  "name": "Baixingwang",
+  "components": [
+    "com.quanleimu.activity/com.baixing.activity.BXSplashActivity",
+    "com.quanleimu.activity/com.baixing.activity.SplashActivity"
+  ]
+}

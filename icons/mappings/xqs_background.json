@@ -1,0 +1,6 @@
+{
+  "name": "Xqs background",
+  "components": [
+    "com.meloncookie.xqsbackground/com.meloncookie.xqsbackground.LaunchActivity"
+  ]
+}

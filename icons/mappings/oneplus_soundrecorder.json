@@ -1,0 +1,6 @@
+{
+  "name": "Oneplus soundrecorder",
+  "components": [
+    "com.oneplus.soundrecorder/com.oneplus.soundrecorder.SoundRecorder"
+  ]
+}

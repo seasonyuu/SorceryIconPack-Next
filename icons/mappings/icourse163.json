@@ -1,0 +1,6 @@
+{
+  "name": "Icourse163",
+  "components": [
+    "com.netease.edu.ucmooc/com.netease.edu.ucmooc.activity.ActivityWelcome"
+  ]
+}

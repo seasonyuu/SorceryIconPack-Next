@@ -1,0 +1,6 @@
+{
+  "name": "Duckduckgo",
+  "components": [
+    "com.duckduckgo.mobile.android/com.duckduckgo.mobile.android.activity.DuckDuckGo"
+  ]
+}

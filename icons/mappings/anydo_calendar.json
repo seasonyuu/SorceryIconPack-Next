@@ -1,0 +1,6 @@
+{
+  "name": "Anydo calendar",
+  "components": [
+    "com.anydo.cal/com.anydo.cal.activities.OnBoardActivity"
+  ]
+}

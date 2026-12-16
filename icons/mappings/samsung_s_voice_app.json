@@ -1,0 +1,6 @@
+{
+  "name": "Samsung s voice app",
+  "components": [
+    "com.samsung.voiceserviceplatform/com.samsung.voiceserviceplatform.ui.SVoiceMainActivity"
+  ]
+}

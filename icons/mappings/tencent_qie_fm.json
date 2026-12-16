@@ -1,0 +1,7 @@
+{
+  "name": "Tencent qie fm",
+  "components": [
+    "com.tencent.radio/com.tencent.radio.common.ui.LaunchActivity",
+    "com.tencent.radio/com.tencent.radio.common.ui.MainActivity"
+  ]
+}

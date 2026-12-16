@@ -1,0 +1,6 @@
+{
+  "name": "Clip stack",
+  "components": [
+    "com.catchingnow.tinyclipboardmanager/com.catchingnow.tinyclipboardmanager.activity.ActivityMain"
+  ]
+}

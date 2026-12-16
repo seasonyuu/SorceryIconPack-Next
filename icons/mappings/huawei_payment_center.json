@@ -1,0 +1,6 @@
+{
+  "name": "Huawei payment center",
+  "components": [
+    "com.huawei.trustspace/com.huawei.trustspace.mainscreen.LoadActivity"
+  ]
+}

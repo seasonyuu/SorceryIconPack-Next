@@ -1,0 +1,7 @@
+{
+  "name": "Kuwo music player",
+  "components": [
+    "cn.kuwo.player/cn.kuwo.player.activities.EntryActivity",
+    "cn.kuwo.player/com.qihoo.util.StartActivity"
+  ]
+}

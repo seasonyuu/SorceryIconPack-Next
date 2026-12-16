@@ -1,0 +1,6 @@
+{
+  "name": "Zine",
+  "components": [
+    "com.auramarker.zine/com.auramarker.zine.activity.SplashActivity"
+  ]
+}

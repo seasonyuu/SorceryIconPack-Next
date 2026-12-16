@@ -1,0 +1,6 @@
+{
+  "name": "Flyme find phone",
+  "components": [
+    "com.meizu.flyme.find/com.meizu.flyme.find.ui.LoginActivity"
+  ]
+}

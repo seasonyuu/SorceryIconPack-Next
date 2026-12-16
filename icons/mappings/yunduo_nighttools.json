@@ -1,0 +1,6 @@
+{
+  "name": "Yunduo nighttools",
+  "components": [
+    "com.yunduo.nighttools/com.yunduo.nighttools.activity.TransitActivity"
+  ]
+}

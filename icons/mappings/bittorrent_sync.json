@@ -1,0 +1,7 @@
+{
+  "name": "Bittorrent sync",
+  "components": [
+    "com.bittorrent.sync/com.bittorrent.sync.ui.activity.StartActivity",
+    "com.resilio.sync/com.resilio.sync.ui.activity.StartActivity"
+  ]
+}

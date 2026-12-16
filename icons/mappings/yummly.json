@@ -1,0 +1,6 @@
+{
+  "name": "Yummly",
+  "components": [
+    "com.yummly.android/com.yummly.android.activities.SplashActivity"
+  ]
+}

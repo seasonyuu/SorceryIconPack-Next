@@ -1,0 +1,6 @@
+{
+  "name": "Netease mkey",
+  "components": [
+    "com.netease.mkey/com.netease.mkey.activity.SplashActivity"
+  ]
+}

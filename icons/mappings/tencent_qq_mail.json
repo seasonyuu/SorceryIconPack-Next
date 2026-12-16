@@ -1,0 +1,8 @@
+{
+  "name": "Tencent qq mail",
+  "components": [
+    "com.tencent.androidqqmail/com.tencent.qqmail.LaucherActivity",
+    "com.tencent.androidqqmail/com.tencent.qqmail.launcher.desktop.LaucherActivity",
+    "com.tencent.androidqqmail/com.tencent.qqmail.launcher.desktop.LauncherActivity"
+  ]
+}

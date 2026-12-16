@@ -1,0 +1,6 @@
+{
+  "name": "Game dots out",
+  "components": [
+    "com.maxnick.dotsout/com.maxnick.pluginsystem.MainActivity"
+  ]
+}

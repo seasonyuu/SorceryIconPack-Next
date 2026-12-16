@@ -1,0 +1,6 @@
+{
+  "name": "Line at",
+  "components": [
+    "com.linecorp.lineat.android/com.linecorp.lineat.android.activity.LineAtLaunchActivity"
+  ]
+}

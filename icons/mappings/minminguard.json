@@ -1,0 +1,8 @@
+{
+  "name": "Minminguard",
+  "components": [
+    "tw.fatminmin.xposed.minminguard/tw.fatminmin.xposed.minminguard.ui.MainActivity",
+    "tw.fatminmin.xposed.minminguard/tw.fatminmin.xposed.minminguard.ui.MainActivity-Alias",
+    "tw.fatminmin.xposed.minminguard/tw.fatminmin.xposed.minminguard.ui.Settings"
+  ]
+}

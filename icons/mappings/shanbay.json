@@ -1,0 +1,7 @@
+{
+  "name": "Shanbay",
+  "components": [
+    "com.shanbay.words/com.shanbay.words.activity.SplashActivity",
+    "com.shanbay.words/com.shanbay.words.startup.SplashActivity"
+  ]
+}

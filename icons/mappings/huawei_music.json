@@ -1,0 +1,6 @@
+{
+  "name": "Huawei music",
+  "components": [
+    "com.android.mediacenter/com.android.mediacenter.PageActivity"
+  ]
+}

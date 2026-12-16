@@ -1,0 +1,7 @@
+{
+  "name": "Zuizuimanhua comic lover",
+  "components": [
+    "com.mandongkeji.comiclover/com.mandongkeji.comiclover.SplashActivity",
+    "com.mandongkeji.comiclover/com.mandongkeji.comiclover.splash.SplashV2Activity"
+  ]
+}

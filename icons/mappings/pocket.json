@@ -1,0 +1,6 @@
+{
+  "name": "Pocket",
+  "components": [
+    "com.ideashower.readitlater.pro/com.ideashower.readitlater.activity.AppCacheCheckActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Dgtle",
+  "components": [
+    "com.funinput.digit/com.funinput.digit.activity.WelcomeActivity",
+    "com.funinput.digit/com.qihoo.util.StartActivity"
+  ]
+}

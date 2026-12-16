@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi compass",
+  "components": [
+    "com.miui.compass/com.miui.compass.CompassActivity"
+  ]
+}

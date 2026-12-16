@@ -1,0 +1,7 @@
+{
+  "name": "Polaris office",
+  "components": [
+    "com.infraware.docmaster/com.infraware.polarisoffice5.OfficeHomeActivity",
+    "com.infraware.polarisoffice5/com.infraware.polarisoffice5.OfficeHomeActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Google wallpapers",
+  "components": [
+    "com.google.android.apps.wallpaper/com.google.android.apps.wallpaper.picker.CategoryPickerActivity"
+  ]
+}

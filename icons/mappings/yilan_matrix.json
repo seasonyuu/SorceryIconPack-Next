@@ -1,0 +1,6 @@
+{
+  "name": "Yilan matrix",
+  "components": [
+    "com.hl.matrix/com.hl.matrix.ui.activities.WelcomeActivity"
+  ]
+}

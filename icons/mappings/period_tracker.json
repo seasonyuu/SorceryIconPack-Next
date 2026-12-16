@@ -1,0 +1,6 @@
+{
+  "name": "Period tracker",
+  "components": [
+    "com.northpark.periodtracker/com.northpark.periodtracker.AdActivity"
+  ]
+}

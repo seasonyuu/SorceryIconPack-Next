@@ -1,0 +1,6 @@
+{
+  "name": "Nike running",
+  "components": [
+    "com.nike.plusgpschina/com.nike.plusgps.SplashActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Xiaomi download",
+  "components": [
+    "com.android.providers.downloads.ui/xiaomi",
+    "com.android.providers.downloads/xiaomi"
+  ]
+}

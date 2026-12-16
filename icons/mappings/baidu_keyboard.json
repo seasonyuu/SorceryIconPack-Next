@@ -1,0 +1,10 @@
+{
+  "name": "Baidu keyboard",
+  "components": [
+    "com.baidu.input/com.baidu.input.ConfigActivity",
+    "com.baidu.input/com.baidu.input.ImeAppMainActivity",
+    "com.baidu.input/com.baidu.input.ImeMainConfigActivity",
+    "com.baidu.input_yijia/com.baidu.input_yijia.ImeMainConfigActivity",
+    "com.baidu.padinput/com.baidu.padinput.ConfigActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Ringtone maker",
+  "components": [
+    "com.herman.ringtone/com.herman.ringtone.MusicPicker"
+  ]
+}

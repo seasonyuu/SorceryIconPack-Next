@@ -1,0 +1,6 @@
+{
+  "name": "Flyme painter",
+  "components": [
+    "com.meizu.media.painter/com.meizu.media.painter.PainterMainActivity"
+  ]
+}

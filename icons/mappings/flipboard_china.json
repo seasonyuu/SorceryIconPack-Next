@@ -1,0 +1,6 @@
+{
+  "name": "Flipboard china",
+  "components": [
+    "flipboard.cn/flipboard.activities.LaunchActivityAlias"
+  ]
+}

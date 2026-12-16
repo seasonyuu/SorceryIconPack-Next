@@ -1,0 +1,6 @@
+{
+  "name": "Picture mix",
+  "components": [
+    "cn.poco.pMix/cn.poco.pMix.MainActivity"
+  ]
+}

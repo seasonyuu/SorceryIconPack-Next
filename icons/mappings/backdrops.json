@@ -1,0 +1,6 @@
+{
+  "name": "Backdrops",
+  "components": [
+    "com.backdrops.wallpapers/com.backdrops.wallpapers.WelcomeActivity"
+  ]
+}

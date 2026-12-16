@@ -1,0 +1,6 @@
+{
+  "name": "Press",
+  "components": [
+    "com.twentyfivesquares.press/com.twentyfivesquares.press.base.HomeActivity"
+  ]
+}

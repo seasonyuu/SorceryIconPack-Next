@@ -1,0 +1,6 @@
+{
+  "name": "Shuqi",
+  "components": [
+    "com.shuqi.controller/com.shuqi.activity.SplashActivity"
+  ]
+}

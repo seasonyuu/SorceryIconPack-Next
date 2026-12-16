@@ -1,0 +1,6 @@
+{
+  "name": "Uusafe",
+  "components": [
+    "com.uusafe.appmaster/com.uusafe.appmaster.ui.activity.SplashActivity"
+  ]
+}

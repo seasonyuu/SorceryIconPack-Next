@@ -1,0 +1,6 @@
+{
+  "name": "Hideable vav bar",
+  "components": [
+    "ztc1997.hideablenavbar/ztc1997.hideablenavbar.SettingsActivity-LAUNCHER"
+  ]
+}

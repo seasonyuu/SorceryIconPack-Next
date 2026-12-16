@@ -1,0 +1,8 @@
+{
+  "name": "Kingroot",
+  "components": [
+    "com.kingroot.kinguser/com.kingroot.kinguser.activitys.SlideMainActivity",
+    "com.kingroot.kinguser/com.kingroot.kinguser.activitys.SliderMainActivity",
+    "com.kingroot.kinguser/com.kingroot.kinguser.activitys.SliderMainActivity-Entry"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Baidu wear",
+  "components": [
+    "com.baidu.wearsearchapp/com.baidu.wearsearchapp.activity.SplashActivity"
+  ]
+}

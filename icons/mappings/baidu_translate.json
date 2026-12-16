@@ -1,0 +1,7 @@
+{
+  "name": "Baidu translate",
+  "components": [
+    "com.baidu.baidutranslate/com.baidu.baidutranslate.activity.MainActivity",
+    "com.baidu.baidutranslate/com.baidu.baidutranslate.activity.SplashActivity"
+  ]
+}

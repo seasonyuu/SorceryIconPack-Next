@@ -1,0 +1,7 @@
+{
+  "name": "Tudou",
+  "components": [
+    "com.tudou.android/com.tudou.android.ui.activity.welcome.WelcomeActivity",
+    "com.tudou.android/com.tudou.ui.activity.WelcomeActivity"
+  ]
+}

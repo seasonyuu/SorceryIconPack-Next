@@ -1,0 +1,6 @@
+{
+  "name": "Netease cloudclass",
+  "components": [
+    "com.netease.edu.study/com.netease.edu.study.activity.ActivityWelcome"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Picooc",
+  "components": [
+    "com.picooc/com.picooc.activity.start.WelcomeActivity",
+    "com.picooc/com.picooc.v2.activity.WelcomeActivity"
+  ]
+}

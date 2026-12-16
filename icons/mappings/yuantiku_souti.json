@@ -1,0 +1,6 @@
+{
+  "name": "Yuantiku souti",
+  "components": [
+    "com.fenbi.android.solar/com.fenbi.android.solar.activity.SplashActivity"
+  ]
+}

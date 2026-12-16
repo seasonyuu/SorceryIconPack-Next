@@ -1,0 +1,6 @@
+{
+  "name": "Copas",
+  "components": [
+    "mark.compass/mark.compass.CompassActivity"
+  ]
+}

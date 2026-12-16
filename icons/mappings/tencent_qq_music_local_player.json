@@ -1,0 +1,7 @@
+{
+  "name": "Tencent qq music local player",
+  "components": [
+    "com.tencent.qqmusiclocalplayer/com.tencent.qqmusiclocalplayer.app.activity.AppStarterActivity",
+    "com.tencent.qqmusiclocalplayer/com.tencent.qqmusiclocalplayer.app.activity.MainActivity"
+  ]
+}

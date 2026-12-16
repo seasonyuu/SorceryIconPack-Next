@@ -1,0 +1,6 @@
+{
+  "name": "Esbook read",
+  "components": [
+    "com.esbook.reader/com.esbook.reader.activity.ActLoading"
+  ]
+}

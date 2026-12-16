@@ -1,0 +1,6 @@
+{
+  "name": "Amazon alexa",
+  "components": [
+    "com.amazon.dee.app/com.amazon.dee.webapp.activity.AlexaWebAppActivity"
+  ]
+}

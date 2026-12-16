@@ -1,0 +1,7 @@
+{
+  "name": "Microsoft office lens",
+  "components": [
+    "com.microsoft.office.officelens/com.microsoft.office.apphost.LaunchActivity",
+    "com.microsoft.office.officelens/com.microsoft.office.officelens.MainActivity"
+  ]
+}

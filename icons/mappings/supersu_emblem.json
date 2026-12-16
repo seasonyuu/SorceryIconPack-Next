@@ -1,0 +1,6 @@
+{
+  "name": "Supersu emblem",
+  "components": [
+    "eu.chainfire.supersu/eu.chainfire.supersu.MainActivity-Emblem"
+  ]
+}

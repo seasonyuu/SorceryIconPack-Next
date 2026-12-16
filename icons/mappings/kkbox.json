@@ -1,0 +1,6 @@
+{
+  "name": "Kkbox",
+  "components": [
+    "com.skysoft.kkbox.android/com.skysoft.kkbox.android.HomeActivity"
+  ]
+}

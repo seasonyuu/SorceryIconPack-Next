@@ -1,0 +1,7 @@
+{
+  "name": "Sfly",
+  "components": [
+    "com.cdnren.sfly/com.cdnren.sfly.ui.SplashActivity",
+    "com.cdnren.sfly/com.qihoo.util.StartActivity"
+  ]
+}

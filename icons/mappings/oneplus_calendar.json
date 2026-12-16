@@ -1,0 +1,6 @@
+{
+  "name": "Oneplus calendar",
+  "components": [
+    "com.oneplus.calendar/com.android.calendar.AllInOneActivity"
+  ]
+}

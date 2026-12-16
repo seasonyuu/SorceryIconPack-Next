@@ -1,0 +1,9 @@
+{
+  "name": "Originalwish icon",
+  "components": [
+    "com.atony.iconpack.originalwish/com.atony.iconpack.originalwish.HomeActivity",
+    "com.atony.iconpack.originalwish/com.by_syk.lib.nanoiconpack.MainActivity",
+    "com.atony.iconpack.originalwish/com.by_syk.nanoiconpack.sample.MainActivity",
+    "com.atony.iconpack.originalwish/jahirfiquitiva.apps.iconshowcase.sampleip.HomeActivity"
+  ]
+}

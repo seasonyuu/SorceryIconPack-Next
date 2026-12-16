@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi fm",
+  "components": [
+    "com.miui.fm/com.miui.fmradio.FmActivity"
+  ]
+}

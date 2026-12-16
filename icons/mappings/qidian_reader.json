@@ -1,0 +1,9 @@
+{
+  "name": "Qidian reader",
+  "components": [
+    "com.qidian.QDReader.g/com.qidian.QDReader.SplashActivity",
+    "com.qidian.QDReader.gp/com.qidian.QDReader.SplashActivity",
+    "com.qidian.QDReader/com.qidian.QDReader.SplashActivity",
+    "com.qidian.QDReader/com.qidian.QDReader.ui.activity.SplashActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Dedao",
+  "components": [
+    "com.luojilab.player/com.luojilab.activity.WelcomeActivity",
+    "com.luojilab.player/com.luojilab.business.WelcomeActivity"
+  ]
+}

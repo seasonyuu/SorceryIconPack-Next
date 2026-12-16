@@ -1,0 +1,7 @@
+{
+  "name": "Microsoft solitaire",
+  "components": [
+    "com.microsoft.microsoftsolitairecollection/com.smokingguninc.engine.framework.SgiActivity",
+    "com.microsoft.microsoftsolitairecollection/com.smokingguninc.engine.framework.SgiLauncherActivity"
+  ]
+}

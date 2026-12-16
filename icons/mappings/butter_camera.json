@@ -1,0 +1,6 @@
+{
+  "name": "Butter camera",
+  "components": [
+    "com.by.butter.camera/com.by.butter.camera.activity.SplashScreenActivity"
+  ]
+}

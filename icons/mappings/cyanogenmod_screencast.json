@@ -1,0 +1,6 @@
+{
+  "name": "Cyanogenmod screencast",
+  "components": [
+    "org.cyanogenmod.screencast/org.cyanogenmod.screencast.MainActivity"
+  ]
+}

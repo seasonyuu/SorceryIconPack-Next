@@ -1,0 +1,9 @@
+{
+  "name": "Uc browser",
+  "components": [
+    "com.UCMobile.internet.org/com.UCMobile.main.UCMobile",
+    "com.UCMobile.intl/com.UCMobile.main.UCMobile",
+    "com.UCMobile/com.UCMobile.main.UCMobile",
+    "com.android.browser/com.UCMobile.main.UCMobile"
+  ]
+}

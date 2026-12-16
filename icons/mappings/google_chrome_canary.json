@@ -1,0 +1,7 @@
+{
+  "name": "Google chrome canary",
+  "components": [
+    "com.chrome.canary/com.google.android.apps.chrome.LauncherMain",
+    "com.chrome.canary/com.google.android.apps.chrome.Main"
+  ]
+}

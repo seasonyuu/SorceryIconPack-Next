@@ -1,0 +1,8 @@
+{
+  "name": "Tencent qq music",
+  "components": [
+    "com.tencent.qqmusic/com.qihoo.util.StartActivity",
+    "com.tencent.qqmusic/com.tencent.qqmusic.activity.AppStarterActivity",
+    "com.tencent.qqmusicpad/com.tencent.qqmusicpad.activity.AppStarterActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Baidu baike",
+  "components": [
+    "com.baidu.baike/com.baidu.baike.IndexActivity",
+    "com.baidu.baike/com.baidu.baike.activity.SplashActivity"
+  ]
+}

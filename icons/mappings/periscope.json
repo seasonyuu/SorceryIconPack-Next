@@ -1,0 +1,6 @@
+{
+  "name": "Periscope",
+  "components": [
+    "tv.periscope.android/tv.periscope.android.LaunchActivity"
+  ]
+}

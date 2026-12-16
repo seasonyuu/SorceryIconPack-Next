@@ -1,0 +1,10 @@
+{
+  "name": "Pixiv",
+  "components": [
+    "com.reiya.pixive/com.reiya.pixive.MainActivity",
+    "com.reiya.pixive/com.reiya.pixive.other.SplashActivity",
+    "com.reiya.pixive/com.reiya.pixive.ranking.MainActivity",
+    "jp.pxv.android/jp.pxv.android.RootActivity",
+    "jp.pxv.android/jp.pxv.android.activity.RoutingActivity"
+  ]
+}

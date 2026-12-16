@@ -1,0 +1,7 @@
+{
+  "name": "Battlefield companion",
+  "components": [
+    "com.ea.bf3bl.bv/com.ea.bf3bl.LauncherActivity",
+    "com.ea.bf3bl.bv/com.ea.bf3bl.bv.MainActivity"
+  ]
+}

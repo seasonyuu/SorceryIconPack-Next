@@ -1,0 +1,6 @@
+{
+  "name": "Make image qin",
+  "components": [
+    "com.xyznh.makeimageqin/com.xyznh.makeimageqin.MainActivity"
+  ]
+}

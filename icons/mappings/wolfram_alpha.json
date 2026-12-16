@@ -1,0 +1,6 @@
+{
+  "name": "Wolfram alpha",
+  "components": [
+    "com.wolfram.android.alpha/com.wolfram.android.alpha.activity.WolframAlpha"
+  ]
+}

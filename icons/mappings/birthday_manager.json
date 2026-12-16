@@ -1,0 +1,7 @@
+{
+  "name": "Birthday manager",
+  "components": [
+    "com.octinn.birthdayplus/com.octinn.birthdayplus.SplashActivity",
+    "com.octinn.birthdayplus/com.qihoo.util.StartActivity"
+  ]
+}

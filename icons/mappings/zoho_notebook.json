@@ -1,0 +1,6 @@
+{
+  "name": "Zoho notebook",
+  "components": [
+    "com.zoho.notebook/com.zoho.notebook.activities.NoteBookActivity"
+  ]
+}

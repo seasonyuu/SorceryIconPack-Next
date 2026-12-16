@@ -1,0 +1,7 @@
+{
+  "name": "Adaway",
+  "components": [
+    "org.adaway/org.adaway.ui.BaseActivity",
+    "org.adawaycn/org.adawaycn.ui.BaseActivity"
+  ]
+}

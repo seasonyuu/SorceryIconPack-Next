@@ -1,0 +1,6 @@
+{
+  "name": "Yi live",
+  "components": [
+    "tv.xiaoka.live/com.yixia.live.activity.SplashActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Phonograph",
+  "components": [
+    "com.kabouzeid.gramophone/com.kabouzeid.gramophone.ui.activities.MainActivity"
+  ]
+}

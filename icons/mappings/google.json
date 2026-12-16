@@ -1,0 +1,6 @@
+{
+  "name": "Google",
+  "components": [
+    "com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity"
+  ]
+}

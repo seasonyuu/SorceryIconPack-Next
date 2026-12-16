@@ -1,0 +1,6 @@
+{
+  "name": "Longshot",
+  "components": [
+    "com.leavjenn.longshot/com.leavjenn.longshot.MainActivity"
+  ]
+}

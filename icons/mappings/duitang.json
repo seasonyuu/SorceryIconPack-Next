@@ -1,0 +1,6 @@
+{
+  "name": "Duitang",
+  "components": [
+    "com.duitang.main/com.duitang.main.activity.SplashActivity"
+  ]
+}

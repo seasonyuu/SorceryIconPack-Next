@@ -1,0 +1,9 @@
+{
+  "name": "Go host",
+  "components": [
+    "com.lerist.ghosts/com.lerist.gohosts.MainActivity",
+    "com.lerist.go_hosts/com.lerist.gohosts.ui.activity.MainActivity",
+    "com.lerist.gohosts/com.lerist.gohosts.MainActivity",
+    "com.lerist.gohosts/com.qihoo.util.StartActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Google play console",
+  "components": [
+    "com.google.android.apps.playconsole/com.google.android.apps.playconsole.activity.MainAndroidActivity"
+  ]
+}

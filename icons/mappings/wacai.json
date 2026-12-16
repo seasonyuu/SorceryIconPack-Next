@@ -1,0 +1,6 @@
+{
+  "name": "Wacai",
+  "components": [
+    "com.wacai365/com.wacai365.LauncherActivity"
+  ]
+}

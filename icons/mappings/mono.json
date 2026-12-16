@@ -1,0 +1,6 @@
+{
+  "name": "Mono",
+  "components": [
+    "com.mmmono.mono/com.mmmono.mono.ui.spalsh.SplashScreenActivity"
+  ]
+}

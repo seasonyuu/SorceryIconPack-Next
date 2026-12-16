@@ -1,0 +1,6 @@
+{
+  "name": "Breadtrip",
+  "components": [
+    "com.breadtrip.trip/com.breadtrip.view.MainActivity"
+  ]
+}

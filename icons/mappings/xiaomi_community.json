@@ -1,0 +1,8 @@
+{
+  "name": "Xiaomi community",
+  "components": [
+    "com.miui.enbbs/com.miui.miuibbs.activity.WelcomeActivity",
+    "com.miui.miuibbs/com.miui.miuibbs.activity.WelcomeActivity",
+    "com.xiaomi.bbs/com.xiaomi.bbs.activity.SplashActivity"
+  ]
+}

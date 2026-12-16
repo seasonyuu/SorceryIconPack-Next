@@ -1,0 +1,6 @@
+{
+  "name": "Timi",
+  "components": [
+    "com.talicai.timiclient/com.talicai.timiclient.ui.SplashActivity"
+  ]
+}

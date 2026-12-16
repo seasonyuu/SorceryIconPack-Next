@@ -1,0 +1,7 @@
+{
+  "name": "Snap vpn",
+  "components": [
+    "free.vpn.unblock.proxy.vpnpro/com.quickdy.vpn.app.SplashActivity",
+    "free.vpn.unblock.proxy.vpnpro/com.quickdy.vpn.app.VpnMainActivity"
+  ]
+}

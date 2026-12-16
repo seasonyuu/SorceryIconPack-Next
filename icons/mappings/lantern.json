@@ -1,0 +1,15 @@
+{
+  "name": "Lantern",
+  "components": [
+    "org.getlantern.lantern.Xbaidu/org.lantern.activity.LanternMainActivity_",
+    "org.getlantern.lantern.lax/com.qihoo.util.StartActivity",
+    "org.getlantern.lantern/com.github.shadowsocks.Shadowsocks",
+    "org.getlantern.lantern/com.qihoo.util.StartActivity",
+    "org.getlantern.lantern/com.stub.plugin.Stub01",
+    "org.getlantern.lantern/com.stub.stub01.Stub01",
+    "org.getlantern.lantern/org.getlantern.lantern.activity.LanternMainActivity",
+    "org.getlantern.lantern/org.getlantern.lantern.activity.LanternMainActivity_",
+    "org.getlantern.lantern/org.lantern.activity.LanternMainActivity_",
+    "org.getlantern.lantern/org.lantern.app.activity.LanternMainActivity_"
+  ]
+}

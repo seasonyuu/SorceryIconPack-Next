@@ -1,0 +1,6 @@
+{
+  "name": "Prevent",
+  "components": [
+    "me.piebridge.prevent/me.piebridge.prevent.ui.PreventActivity"
+  ]
+}

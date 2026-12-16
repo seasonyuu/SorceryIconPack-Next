@@ -1,0 +1,7 @@
+{
+  "name": "Booking",
+  "components": [
+    "com.booking/com.booking.activity.StartActivity",
+    "com.booking/com.booking.activity.StartActivity-default-name"
+  ]
+}

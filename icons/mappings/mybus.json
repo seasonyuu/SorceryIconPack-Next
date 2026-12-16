@@ -1,0 +1,6 @@
+{
+  "name": "Mybus",
+  "components": [
+    "com.mygolbs.mybus/com.mygolbs.mybus.LoginActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Netease finance",
+  "components": [
+    "com.netease.finance/com.netease.finance.activities.SplashActivity"
+  ]
+}

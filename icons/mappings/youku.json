@@ -1,0 +1,7 @@
+{
+  "name": "Youku",
+  "components": [
+    "com.youku.phone/com.youku.phone.ActivityWelcome",
+    "com.youku.phone/com.youku.phone.ActivityWelcomeCopy"
+  ]
+}

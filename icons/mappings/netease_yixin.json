@@ -1,0 +1,6 @@
+{
+  "name": "Netease yixin",
+  "components": [
+    "im.yixin/im.yixin.activity.WelcomeActivity"
+  ]
+}

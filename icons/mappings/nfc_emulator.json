@@ -1,0 +1,7 @@
+{
+  "name": "Nfc emulator",
+  "components": [
+    "com.geektoy.nfcemulator/com.geektoy.nfcemulator.MainActivity",
+    "com.geektoy.nfcemulator/com.qihoo.util.StartActivity"
+  ]
+}

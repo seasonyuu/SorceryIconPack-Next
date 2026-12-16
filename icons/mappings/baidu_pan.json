@@ -1,0 +1,10 @@
+{
+  "name": "Baidu pan",
+  "components": [
+    "com.baidu.netdisk/com.baidu.netdisk.ui.Navigate",
+    "com.baidu.netdisk/com.startad.StartActivity",
+    "com.baidu.netdisk_sony/com.baidu.netdisk.ui.Navigate",
+    "com.baidu.netdisk_ss/com.baidu.netdisk.ui.Navigate",
+    "com.baidu.xcloud.netdisk/com.baidu.netdisk.ui.Navigate"
+  ]
+}

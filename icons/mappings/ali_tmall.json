@@ -1,0 +1,8 @@
+{
+  "name": "Ali tmall",
+  "components": [
+    "com.tmall.wireless/com.tmall.wireless.maintab.module.TMMainTabActivity",
+    "com.tmall.wireless/com.tmall.wireless.module.launchalert.TMLaunchAlertActivity",
+    "com.tmall.wireless/com.tmall.wireless.splash.TMSplashActivity"
+  ]
+}

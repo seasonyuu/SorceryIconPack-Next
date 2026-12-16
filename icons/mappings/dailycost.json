@@ -1,0 +1,7 @@
+{
+  "name": "Dailycost",
+  "components": [
+    "com.sevendosoft.tools.everydayaccount/com.qihoo.util.StartActivity",
+    "com.sevendosoft.tools.everydayaccount/com.sevendosoft.everydayaccount.ui.activity.WelcomeActivity"
+  ]
+}

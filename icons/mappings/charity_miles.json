@@ -1,0 +1,6 @@
+{
+  "name": "Charity miles",
+  "components": [
+    "com.charitymilescm.android/com.charitymilescm.android.mvp.splash.SplashActivity"
+  ]
+}

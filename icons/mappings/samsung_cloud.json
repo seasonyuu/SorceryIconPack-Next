@@ -1,0 +1,6 @@
+{
+  "name": "Samsung cloud",
+  "components": [
+    "com.samsung.multidevicecloud/com.kanbox.wp.Main"
+  ]
+}

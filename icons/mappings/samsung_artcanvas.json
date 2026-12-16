@@ -1,0 +1,6 @@
+{
+  "name": "Samsung artcanvas",
+  "components": [
+    "com.samsung.smartcalli/com.samsung.smartcalli.activity.WelcomeActivity"
+  ]
+}

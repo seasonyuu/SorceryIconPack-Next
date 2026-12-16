@@ -1,0 +1,7 @@
+{
+  "name": "Zcamera",
+  "components": [
+    "com.jb.zcamera/com.jb.zcamera.camera.MainActivity",
+    "com.jb.zcamera/com.jb.zcamera.gallery.common.GalleryActivity"
+  ]
+}

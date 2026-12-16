@@ -1,0 +1,6 @@
+{
+  "name": "Path",
+  "components": [
+    "com.path/com.path.activities.EntryPointActivity"
+  ]
+}

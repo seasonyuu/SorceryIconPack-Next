@@ -1,0 +1,7 @@
+{
+  "name": "Wunderlist",
+  "components": [
+    "com.wunderkinder.wunderlistandroid/com.wunderkinder.wunderlistandroid.activity.WLMainFragmentActivity",
+    "com.wunderkinder.wunderlistandroidedu/com.wunderkinder.wunderlistandroid.activity.WLMainFragmentActivity"
+  ]
+}

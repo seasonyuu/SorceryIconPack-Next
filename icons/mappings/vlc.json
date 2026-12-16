@@ -1,0 +1,6 @@
+{
+  "name": "Vlc",
+  "components": [
+    "org.videolan.vlc/org.videolan.vlc.StartActivity"
+  ]
+}

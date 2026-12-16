@@ -1,0 +1,6 @@
+{
+  "name": "Samsung email",
+  "components": [
+    "com.samsung.android.email.provider/com.samsung.android.email.ui.activity.MessageListXL"
+  ]
+}

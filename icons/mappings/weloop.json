@@ -1,0 +1,7 @@
+{
+  "name": "Weloop",
+  "components": [
+    "com.yf.smart.weloopx.dist/com.yf.smart.weloopx.android.ui.activities.SplashScreenActivity",
+    "com.yf.smart.weloopx.dist/com.yf.smart.weloopx.app.entry.SplashScreenActivity"
+  ]
+}

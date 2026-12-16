@@ -1,0 +1,19 @@
+{
+  "name": "Sim toolkit",
+  "components": [
+    "com.android.stk/com.android.stk.OppoStkLauncherActivity1",
+    "com.android.stk/com.android.stk.SimListActivity",
+    "com.android.stk/com.android.stk.StkLauncherActivity",
+    "com.android.stk/com.android.stk.StkLauncherActivity1",
+    "com.android.stk/com.android.stk.StkLauncherActivity2",
+    "com.android.stk/com.android.stk.StkLauncherActivityI",
+    "com.android.stk/com.android.stk.StkLauncherActivityII",
+    "com.android.stk/com.android.stk.StkLauncherListActivity",
+    "com.android.stk/com.android.stk.StkMain",
+    "com.android.stk/com.android.stk.StkMain1",
+    "com.android.stk/com.android.stk.StkMain2",
+    "com.android.stk/com.android.stk.SubStkLauncherActivity",
+    "com.android.stk2/com.android.stk2.StkLauncherActivity",
+    "com.android.utk/com.android.utk.UtkLauncherActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Xiaomi music",
+  "components": [
+    "com.miui.player/com.miui.player.pad.ui.MusicMainActivity",
+    "com.miui.player/com.miui.player.ui.MusicBrowserActivity"
+  ]
+}

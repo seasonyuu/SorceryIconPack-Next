@@ -1,0 +1,7 @@
+{
+  "name": "Clean master lite",
+  "components": [
+    "com.cmcm.lite/com.cleanmaster.function.main.MiniMainActivity",
+    "com.cmcm.lite/com.cleanmaster.function.main.MiniSplashActivity"
+  ]
+}

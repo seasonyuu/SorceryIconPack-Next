@@ -1,0 +1,6 @@
+{
+  "name": "Line",
+  "components": [
+    "jp.naver.line.android/jp.naver.line.android.activity.SplashActivity"
+  ]
+}

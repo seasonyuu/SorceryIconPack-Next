@@ -1,0 +1,7 @@
+{
+  "name": "Huawei hicloud",
+  "components": [
+    "com.huawei.android.ds/com.huawei.android.hicloud.hisync.activity.NewHiSyncSettingActivity",
+    "com.huawei.android.ds/com.huawei.android.hicloud.ui.activity.NewHiSyncSettingActivity"
+  ]
+}

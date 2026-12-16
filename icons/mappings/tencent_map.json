@@ -1,0 +1,7 @@
+{
+  "name": "Tencent map",
+  "components": [
+    "com.tencent.map/com.tencent.map.WelcomeActivity",
+    "com.tencent.qrom.map/com.tencent.map.WelcomeActivity"
+  ]
+}

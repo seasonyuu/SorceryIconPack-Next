@@ -1,0 +1,6 @@
+{
+  "name": "Cib bank",
+  "components": [
+    "com.cib.cibmb/com.cib.cibmb.LPSplashScreen"
+  ]
+}

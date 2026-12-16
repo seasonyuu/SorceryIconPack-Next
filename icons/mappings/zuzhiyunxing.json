@@ -1,0 +1,7 @@
+{
+  "name": "Zuzhiyunxing",
+  "components": [
+    "me.piebridge.forcestopgb/me.piebridge.prevent.ui.PreventActivity",
+    "me.piebridge.forcestopgb/me.piebridge.prevent.ui1.MainActivity"
+  ]
+}

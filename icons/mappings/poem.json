@@ -1,0 +1,6 @@
+{
+  "name": "Poem",
+  "components": [
+    "com.kk.poem/com.kk.poem.activity.SplashActivity"
+  ]
+}

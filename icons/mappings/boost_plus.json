@@ -1,0 +1,6 @@
+{
+  "name": "Boost plus",
+  "components": [
+    "com.htc.pitroad/com.htc.pitroad.landingpage.activity.LandingPageActivity"
+  ]
+}

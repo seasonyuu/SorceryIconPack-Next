@@ -1,0 +1,6 @@
+{
+  "name": "Fit",
+  "components": [
+    "com.sportq.fit/com.sportq.fit.business.account.activity.SptStartAppActivity"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Lenovo gt browser",
+  "components": [
+    "com.lenovo.browser/com.lenovo.browser.BrowserActivity",
+    "com.lenovo.browser/com.lenovo.browser.LeMainActivity",
+    "com.zui.browser/com.lenovo.browser.BrowserActivity"
+  ]
+}

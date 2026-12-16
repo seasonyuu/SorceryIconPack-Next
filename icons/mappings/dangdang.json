@@ -1,0 +1,6 @@
+{
+  "name": "Dangdang",
+  "components": [
+    "com.dangdang.buy2/com.dangdang.buy2.StartupActivity"
+  ]
+}

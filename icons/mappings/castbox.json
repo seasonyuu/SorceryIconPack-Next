@@ -1,0 +1,6 @@
+{
+  "name": "Castbox",
+  "components": [
+    "com.podcast.podcasts/fm.castbox.ui.main.MainActivity"
+  ]
+}

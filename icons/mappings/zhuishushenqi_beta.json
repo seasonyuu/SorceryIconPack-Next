@@ -1,0 +1,7 @@
+{
+  "name": "Zhuishushenqi beta",
+  "components": [
+    "com.ushaqi.zhuishushenqitest/com.ushaqi.zhuishushenqi.ui.SplashActivity",
+    "com.ushaqi.zhuishushenqitest/com.ushaqi.zhuishushenqi.ui.home.HomeActivity"
+  ]
+}

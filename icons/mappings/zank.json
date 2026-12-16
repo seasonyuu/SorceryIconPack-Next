@@ -1,0 +1,6 @@
+{
+  "name": "Zank",
+  "components": [
+    "com.feizan.android.snowball/com.feizan.android.snowball.activity.SplashActivity"
+  ]
+}

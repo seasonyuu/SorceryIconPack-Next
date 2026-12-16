@@ -1,0 +1,6 @@
+{
+  "name": "Mark",
+  "components": [
+    "com.intlime.mark/com.intlime.mark.activitys.SplashActivity"
+  ]
+}

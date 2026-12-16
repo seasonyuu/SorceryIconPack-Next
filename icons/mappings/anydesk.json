@@ -1,0 +1,6 @@
+{
+  "name": "Anydesk",
+  "components": [
+    "com.anydesk.anydeskandroid/com.anydesk.anydeskandroid.MainActivity"
+  ]
+}

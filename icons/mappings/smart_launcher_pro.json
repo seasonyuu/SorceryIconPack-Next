@@ -1,0 +1,6 @@
+{
+  "name": "Smart launcher pro",
+  "components": [
+    "ginlemon.flowerpro/ginlemon.flower.HomeScreen"
+  ]
+}

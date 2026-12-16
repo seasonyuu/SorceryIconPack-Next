@@ -1,0 +1,6 @@
+{
+  "name": "Noisyfox",
+  "components": [
+    "org.foxteam.noisyfox.noexclamation/org.foxteam.noisyfox.noexclamation.MyActivity"
+  ]
+}

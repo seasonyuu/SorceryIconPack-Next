@@ -1,0 +1,6 @@
+{
+  "name": "Ccb atm mobilepay",
+  "components": [
+    "com.ccb.atms.mobilepay_forsd/com.ccb.ui.LoadingActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Spotify",
+  "components": [
+    "com.spotify.music/com.spotify.music.MainActivity"
+  ]
+}

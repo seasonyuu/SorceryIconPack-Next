@@ -1,0 +1,6 @@
+{
+  "name": "Guokr fenda",
+  "components": [
+    "com.guokr.fanta/com.guokr.fanta.ui.activity.SplashActivity"
+  ]
+}

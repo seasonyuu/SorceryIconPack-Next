@@ -1,0 +1,6 @@
+{
+  "name": "Mobike",
+  "components": [
+    "com.mobike.mobikeapp/com.mobike.mobikeapp.SplashActivity"
+  ]
+}

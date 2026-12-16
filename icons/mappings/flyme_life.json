@@ -1,0 +1,8 @@
+{
+  "name": "Flyme life",
+  "components": [
+    "com.meizu.media.life/com.meizu.media.life.home.HomeActivity",
+    "com.meizu.media.life/com.meizu.media.life.home.view.activity.HomeActivity",
+    "com.meizu.media.life/com.meizu.media.life.ui.activity.HomeActivity"
+  ]
+}

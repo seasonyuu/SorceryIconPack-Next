@@ -1,0 +1,6 @@
+{
+  "name": "Blacklight",
+  "components": [
+    "us.shandian.blacklight/info.papdt.blacklight.ui.entry.EntryActivity"
+  ]
+}

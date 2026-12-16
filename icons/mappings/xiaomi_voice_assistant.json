@@ -1,0 +1,7 @@
+{
+  "name": "Xiaomi voice assistant",
+  "components": [
+    "com.miui.voiceassist/com.miui.voiceassist.CTAAlertActivity",
+    "com.miui.voiceassist/com.xiaomi.voiceassistant.CTAAlertActivity"
+  ]
+}

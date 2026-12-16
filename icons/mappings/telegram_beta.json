@@ -1,0 +1,6 @@
+{
+  "name": "Telegram beta",
+  "components": [
+    "org.telegram.messenger.beta/org.telegram.ui.LaunchActivity"
+  ]
+}

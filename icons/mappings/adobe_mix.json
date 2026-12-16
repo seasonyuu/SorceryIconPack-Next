@@ -1,0 +1,7 @@
+{
+  "name": "Adobe mix",
+  "components": [
+    "com.adobe.photoshopmix/com.adobe.photoshopmix.SplashScreenActivity",
+    "com.adobe.photoshopmix/com.adobe.photoshopmix.activity.SplashScreenActivity"
+  ]
+}

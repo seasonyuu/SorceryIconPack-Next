@@ -1,0 +1,12 @@
+{
+  "name": "Gg assistant",
+  "components": [
+    "com.iplay.assistant/com.iplay.assistant.MainTabActivity",
+    "com.iplay.assistant/com.iplay.assistant.SplashActivity",
+    "com.iplay.assistant/com.iplay.assistant.sandbox.shortcuts.AssemblyShortcutActivity",
+    "com.iplay.assistant/com.iplay.assistant.ui.GMSplashActivity",
+    "com.iplay.assistant/com.iplay.assistant.ui.SplashActivity",
+    "com.iplay.assistant/com.iplay.assistant.ui.market_new.GGMarketActivity",
+    "com.iplay.assistant/com.qihoo.util.StartActivity"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Baidu nuomi",
+  "components": [
+    "com.nuomi/com.baidu.bainuo.dex.InstallDexActivity",
+    "com.nuomi/com.baidu.bainuo.home.FirstStartActivity",
+    "com.nuomi/com.baidu.bainuo.splash.SplashActivity"
+  ]
+}

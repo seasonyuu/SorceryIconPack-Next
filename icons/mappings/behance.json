@@ -1,0 +1,6 @@
+{
+  "name": "Behance",
+  "components": [
+    "com.behance.behance/com.behance.network.ui.activities.MainActivity"
+  ]
+}

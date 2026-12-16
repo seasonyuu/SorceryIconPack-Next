@@ -1,0 +1,6 @@
+{
+  "name": "Yingtu",
+  "components": [
+    "com.ingtube.yingtu/com.ingtube.yingtu.login.LaunchActivity"
+  ]
+}

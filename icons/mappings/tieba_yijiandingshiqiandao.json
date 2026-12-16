@@ -1,0 +1,7 @@
+{
+  "name": "Tieba yijiandingshiqiandao",
+  "components": [
+    "com.aiyouzhe.tieba/com.chris.activity.LaunchActivity",
+    "com.aiyouzhe.tieba/com.qihoo.util.StartActivity"
+  ]
+}

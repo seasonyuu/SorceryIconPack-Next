@@ -1,0 +1,6 @@
+{
+  "name": "Huputiyu",
+  "components": [
+    "com.hupu.games/com.hupu.games.activity.LaunchActivity"
+  ]
+}

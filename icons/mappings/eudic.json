@@ -1,0 +1,7 @@
+{
+  "name": "Eudic",
+  "components": [
+    "com.eusoft.eudic/com.eusoft.dict.activity.SplashActivity",
+    "com.qianyan.eudic/com.eusoft.dict.activity.SplashActivity"
+  ]
+}

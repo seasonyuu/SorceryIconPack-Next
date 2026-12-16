@@ -1,0 +1,6 @@
+{
+  "name": "Layout",
+  "components": [
+    "com.instagram.layout/com.instagram.layout.LayoutActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Aisen",
+  "components": [
+    "org.aisen.weibo.sina/org.aisen.weibo.sina.ui.activity.base.SplashActivity",
+    "org.aisen.weibo.sina/org.aisen.weibo.sina.ui.activity.basic.SplashActivity"
+  ]
+}

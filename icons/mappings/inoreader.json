@@ -1,0 +1,6 @@
+{
+  "name": "Inoreader",
+  "components": [
+    "com.innologica.inoreader/com.innologica.inoreader.activities.BootstrapActivity"
+  ]
+}

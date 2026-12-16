@@ -1,0 +1,6 @@
+{
+  "name": "Powertoggle",
+  "components": [
+    "com.painless.pc/com.painless.pc.settings.LaunchActivity"
+  ]
+}

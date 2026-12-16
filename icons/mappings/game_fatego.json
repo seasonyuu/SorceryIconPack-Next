@@ -1,0 +1,8 @@
+{
+  "name": "Game fatego",
+  "components": [
+    "com.bilibili.fatego.sharejoy/jp.delightworks.Fgo.player.AndroidPlugin",
+    "com.bilibili.fatego/jp.delightworks.Fgo.player.AndroidPlugin",
+    "com.bilibili.fgo.uc/com.bilibili.fatego.SplashActivity"
+  ]
+}

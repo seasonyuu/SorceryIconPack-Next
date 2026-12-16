@@ -1,0 +1,7 @@
+{
+  "name": "Journey",
+  "components": [
+    "com.journey.app/com.journey.app.MainActivity",
+    "com.journey.app/com.journey.app.SplashActivity"
+  ]
+}

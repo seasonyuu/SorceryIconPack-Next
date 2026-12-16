@@ -1,0 +1,10 @@
+{
+  "name": "It home",
+  "components": [
+    "com.ruanmei.ithome/com.ruanmei.ithome.MainActivity2",
+    "com.ruanmei.ithome/com.ruanmei.ithome.MainActivity3",
+    "com.ruanmei.ithome/com.ruanmei.ithome.MainFrameActivity",
+    "com.ruanmei.ithome/com.ruanmei.ithome.WelcomeActivity",
+    "com.ruanmei.ithome/com.ruanmei.ithome.ui.MainActivity"
+  ]
+}

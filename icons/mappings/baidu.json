@@ -1,0 +1,7 @@
+{
+  "name": "Baidu",
+  "components": [
+    "com.baidu.searchbox/com.baidu.searchbox.MainActivity",
+    "com.baidu.searchbox/com.baidu.searchbox.SplashActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Zhonghuawannianli",
+  "components": [
+    "cn.etouch.ecalendar/cn.etouch.ecalendar.ECalendar",
+    "cn.etouch.ecalendar2/cn.etouch.ecalendar.ECalendar"
+  ]
+}

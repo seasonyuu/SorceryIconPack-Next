@@ -1,0 +1,24 @@
+{
+  "name": "Gallery",
+  "components": [
+    "com.android.camera/com.android.camera.GalleryPicker",
+    "com.android.gallery/com.android.camera.GalleryPicker",
+    "com.android.gallery3d/com.android.gallery3d.app.Gallery",
+    "com.android.gallery3d/com.android.gallery3d.app.GalleryActivity",
+    "com.android.gallery3d/com.android.gallery3d.app.MainActivity",
+    "com.android.gallery3d/com.android.gallery3d.app.TNGalleryActivity",
+    "com.android.gallery3d/com.android.gallery3d.camera_activity1",
+    "com.android.gallery3d/com.android.gallery3d.vivo.GalleryTabActivity",
+    "com.android.gallery3d/com.android.hwcamera",
+    "com.android.gallery3d/com.android.medialist.PlayListActivity",
+    "com.android.gallery3d/com.android.newgallery.NewGallery",
+    "com.android.gallery3d/com.freeme.gallery.app.GalleryNewActivity",
+    "com.android.gallery3d/com.huawei.gallery.app.GalleryActivity",
+    "com.android.gallery3d/com.huawei.gallery.app.GalleryMain",
+    "com.google.android.gallery3d/com.android.gallery3d.app.Gallery",
+    "com.google.android.gallery3d/com.android.gallery3d.app.GalleryActivity",
+    "com.sec.android.gallery3d/com.sec.android.gallery3d.app.Gallery",
+    "com.sec.android.gallery3d/com.sec.android.gallery3d.app.GalleryActivity",
+    "com.sec.android.gallery3d/com.sec.android.gallery3d.app.GalleryOpaqueActivity"
+  ]
+}

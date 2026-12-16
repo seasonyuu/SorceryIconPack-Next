@@ -1,0 +1,6 @@
+{
+  "name": "Google slides",
+  "components": [
+    "com.google.android.apps.docs.editors.slides/com.google.android.apps.docs.app.NewMainProxyActivity"
+  ]
+}

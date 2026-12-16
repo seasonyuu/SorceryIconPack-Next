@@ -1,0 +1,6 @@
+{
+  "name": "Tencent now",
+  "components": [
+    "com.tencent.now/com.tencent.now.app.startup.LauncherActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Pornhub",
+  "components": [
+    "com.app.pornhub/com.app.pornhub.alias.discreet",
+    "com.app.pornhub/com.app.pornhub.alias.normal"
+  ]
+}

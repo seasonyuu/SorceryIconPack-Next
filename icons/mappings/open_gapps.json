@@ -1,0 +1,7 @@
+{
+  "name": "Open gapps",
+  "components": [
+    "org.opengapps.app/org.opengapps.app.NavigationActivity",
+    "org.opengapps.app/org.opengapps.app.SplashActivity"
+  ]
+}

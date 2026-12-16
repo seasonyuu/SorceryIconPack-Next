@@ -1,0 +1,6 @@
+{
+  "name": "Huawei weather",
+  "components": [
+    "com.huawei.android.totemweather/com.huawei.android.totemweather.WeatherHome"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Game altos adventure",
+  "components": [
+    "com.noodlecake.altosadventure/com.prime31.UnityPlayerNativeActivity",
+    "com.noodlecake.altosadventure/com.qihoo.util.StartActivity"
+  ]
+}

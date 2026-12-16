@@ -1,0 +1,6 @@
+{
+  "name": "Secoo",
+  "components": [
+    "com.secoo/com.secoo.activity.LauncherActivity"
+  ]
+}

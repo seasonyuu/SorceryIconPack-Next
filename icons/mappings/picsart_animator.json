@@ -1,0 +1,6 @@
+{
+  "name": "Picsart animator",
+  "components": [
+    "com.picsart.animate/com.picsart.animator.ui.activity.SplashScreenActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Suibiji",
+  "components": [
+    "org.dayup.gnotes/org.dayup.gnotes.GNotesListActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Issuu",
+  "components": [
+    "com.issuu.android.app/com.issuu.app.launch.LaunchActivity"
+  ]
+}

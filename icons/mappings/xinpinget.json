@@ -1,0 +1,6 @@
+{
+  "name": "Xinpinget",
+  "components": [
+    "com.xinpinget.xbox/com.xinpinget.xbox.activity.SplashActivity"
+  ]
+}

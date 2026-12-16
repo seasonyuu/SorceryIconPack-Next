@@ -1,0 +1,6 @@
+{
+  "name": "Block launcher pro",
+  "components": [
+    "net.zhuoweizhang.mcpelauncher.pro/net.zhuoweizhang.mcpelauncher.pro.LauncherProActivity"
+  ]
+}

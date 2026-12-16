@@ -1,0 +1,7 @@
+{
+  "name": "Zhihu ribao",
+  "components": [
+    "com.zhihu.daily.android/com.zhihu.daily.android.activity.MainActivity_",
+    "com.zhihu.daily.android/com.zhihu.daily.android.activity.SplashActivity_"
+  ]
+}

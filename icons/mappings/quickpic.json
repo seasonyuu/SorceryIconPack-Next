@@ -1,0 +1,7 @@
+{
+  "name": "Quickpic",
+  "components": [
+    "com.alensw.PicFolder/com.alensw.PicFolder.GalleryActivity",
+    "com.alensw.quickpic/com.alensw.PicFolder.GalleryActivity"
+  ]
+}

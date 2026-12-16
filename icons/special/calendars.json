@@ -1,0 +1,14 @@
+{
+  "am.sunrise.android.calendar/am.sunrise.android.calendar.ui.HomeActivity": "sunrise_",
+  "com.android.calendar/com.android.calendar.AllInOneActivity": "google_calendar_",
+  "com.android.calendar/com.android.calendar.homepage.AllInOneActivity": "xiaomi_calendar_",
+  "com.android.calendar/com.meizu.flyme.calendar.AllInOneActivity": "flyme_calendar_",
+  "com.google.android.calendar/com.android.calendar.AllInOneActivity": "google_calendar_",
+  "com.lenovo.calendar/com.lenovo.calendar.SplashActivity": "lenovo_calendar_",
+  "com.lenovo.calendar/com.lenovo.calendar.splashpic.SplashActivity": "lenovo_calendar_",
+  "com.oneplus.calendar/com.android.calendar.AllInOneActivity": "oneplus_calendar_",
+  "com.samsung.android.calendar/com.android.calendar.AllInOneActivity": "samsung_calendar_",
+  "com.smartisan.calendar/com.android.calendar.AllInOneActivity": "smartisan_calendar_",
+  "com.when.coco/com.when.coco.Login": "a365_calendar_",
+  "com.when.coco/com.when.coco.MainTab": "a365_calendar_"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Huawei phone manager",
+  "components": [
+    "com.huawei.systemmanager/com.huawei.systemmanager.SystemManagerMainActivity",
+    "com.huawei.systemmanager/com.huawei.systemmanager.mainscreen.MainScreenActivity"
+  ]
+}

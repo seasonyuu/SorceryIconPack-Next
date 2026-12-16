@@ -1,0 +1,6 @@
+{
+  "name": "Packet capture",
+  "components": [
+    "app.greyshirts.sslcapture/ui.HomeActivity"
+  ]
+}

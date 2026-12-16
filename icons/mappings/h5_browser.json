@@ -1,0 +1,6 @@
+{
+  "name": "H5 browser",
+  "components": [
+    "org.noear.h5/org.noear.h5.controller.WebActivity"
+  ]
+}

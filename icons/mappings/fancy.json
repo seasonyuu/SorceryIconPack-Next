@@ -1,0 +1,6 @@
+{
+  "name": "Fancy",
+  "components": [
+    "com.thefancy.app/com.thefancy.app.common.Main"
+  ]
+}

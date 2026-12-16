@@ -1,0 +1,6 @@
+{
+  "name": "A500px",
+  "components": [
+    "com.fivehundredpx.viewer/com.fivehundredpx.viewer.main.RootActivity"
+  ]
+}

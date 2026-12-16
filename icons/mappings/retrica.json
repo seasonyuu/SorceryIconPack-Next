@@ -1,0 +1,6 @@
+{
+  "name": "Retrica",
+  "components": [
+    "com.venticake.retrica/com.venticake.retrica.camera.CameraActivity"
+  ]
+}

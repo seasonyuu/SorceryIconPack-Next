@@ -1,0 +1,7 @@
+{
+  "name": "Sony smart key",
+  "components": [
+    "com.sonymobile.extras.liveware.extension.smartkey/com.sonymobile.extras.liveware.extension.smartkey.view.activity.PermissionActivityMain",
+    "com.sonymobile.extras.liveware.extension.smartkey/com.sonymobile.extras.liveware.extension.smartkey.view.activity.SmartKeyMain"
+  ]
+}

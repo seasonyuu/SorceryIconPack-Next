@@ -1,0 +1,6 @@
+{
+  "name": "Go google installer",
+  "components": [
+    "com.goplaycn.googleinstall/com.goplaycn.googleinstall.activity.SplashActivity"
+  ]
+}

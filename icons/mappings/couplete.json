@@ -1,0 +1,6 @@
+{
+  "name": "Couplete",
+  "components": [
+    "com.wonderabbit.couplete/com.wonderabbit.couplete.SplashActivity"
+  ]
+}

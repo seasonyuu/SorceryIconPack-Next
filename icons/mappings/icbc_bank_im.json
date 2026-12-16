@@ -1,0 +1,7 @@
+{
+  "name": "Icbc bank im",
+  "components": [
+    "com.icbc.im/com.icbc.im.SplashActivity",
+    "com.icbc.im/com.icbc.im.ui.activity.LauncherActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Burgerking",
+  "components": [
+    "com.emn8.mobilem8.nativeapp.bk/com.emn8.mobilem8.nativeapp.bk.MainActivity"
+  ]
+}

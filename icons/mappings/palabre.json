@@ -1,0 +1,6 @@
+{
+  "name": "Palabre",
+  "components": [
+    "com.levelup.palabre/com.levelup.palabre.ui.activity.MainActivity"
+  ]
+}

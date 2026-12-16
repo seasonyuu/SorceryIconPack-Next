@@ -1,0 +1,8 @@
+{
+  "name": "Hanglvzongheng",
+  "components": [
+    "com.umetrip.android.msky.app/com.umetrip.android.msky.activity.SplashActivity",
+    "com.umetrip.android.msky.app/com.umetrip.android.msky.app.module.SplashActivity",
+    "com.umetrip.android.msky.app/com.umetrip.android.msky.app.module.startup.SplashActivity"
+  ]
+}

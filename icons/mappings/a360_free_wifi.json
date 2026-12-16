@@ -1,0 +1,8 @@
+{
+  "name": "A360 free wifi",
+  "components": [
+    "com.qihoo.freewifi/com.qihoo.freewifi.activity.WelcomeActivity",
+    "com.qihoo.freewifi/com.qihoo.freewifi.main.splash.WelcomeActivity",
+    "com.qihoo.freewifi/com.qihoo.util.StartActivity"
+  ]
+}

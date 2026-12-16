@@ -1,0 +1,7 @@
+{
+  "name": "Automatag",
+  "components": [
+    "com.fillobotto.mp3tagger/activities.MainActivity",
+    "com.fillobotto.mp3tagger/com.fillobotto.mp3tagger.MainActivity"
+  ]
+}

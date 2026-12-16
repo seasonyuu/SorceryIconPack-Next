@@ -1,0 +1,7 @@
+{
+  "name": "Ali cainiao guoguo",
+  "components": [
+    "com.cainiao.wireless/com.cainiao.commonsharelibrary.navigation.navtest.NewMainActivity",
+    "com.cainiao.wireless/com.cainiao.wireless.homepage.presentation.view.activity.HomepageActivity"
+  ]
+}

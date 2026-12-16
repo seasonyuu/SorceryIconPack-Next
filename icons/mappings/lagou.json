@@ -1,0 +1,6 @@
+{
+  "name": "Lagou",
+  "components": [
+    "com.alpha.lagouapk/com.alpha.lagouapk.HelloActivity"
+  ]
+}

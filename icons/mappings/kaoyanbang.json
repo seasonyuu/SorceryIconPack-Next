@@ -1,0 +1,6 @@
+{
+  "name": "Kaoyanbang",
+  "components": [
+    "com.tal.kaoyan/com.tal.kaoyan.ui.activity.SplashActivity"
+  ]
+}

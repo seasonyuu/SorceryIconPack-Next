@@ -1,0 +1,6 @@
+{
+  "name": "Tide",
+  "components": [
+    "io.moreless.tide/io.moreless.tide.play.PlayActivity"
+  ]
+}

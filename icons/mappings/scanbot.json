@@ -1,0 +1,6 @@
+{
+  "name": "Scanbot",
+  "components": [
+    "net.doo.snap/net.doo.snap.ui.InitActivity"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Kernel adiutor",
+  "components": [
+    "com.grarak.kerneladiutor/com.grarak.kerneladiutor.MainActivity",
+    "com.grarak.kerneladiutor/com.grarak.kerneladiutor.activities.StartActivity",
+    "com.grarak.kerneladiutor/com.grarak.kerneladiutor.activities.StartActivity-Material",
+    "com.grarak.kerneladiutor/com.grarak.kerneladiutor.activities.StartActivityMaterial"
+  ]
+}

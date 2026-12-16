@@ -1,0 +1,6 @@
+{
+  "name": "Vpn master",
+  "components": [
+    "free.vpn.unblock.proxy.vpnmaster/com.quickdy.vpn.app.MainActivity"
+  ]
+}

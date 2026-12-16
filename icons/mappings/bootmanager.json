@@ -1,0 +1,6 @@
+{
+  "name": "Bootmanager",
+  "components": [
+    "de.defim.apk.bootmanager/de.defim.apk.bootmanager.Launch0"
+  ]
+}

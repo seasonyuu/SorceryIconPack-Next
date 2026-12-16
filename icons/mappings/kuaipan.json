@@ -1,0 +1,6 @@
+{
+  "name": "Kuaipan",
+  "components": [
+    "cn.kuaipan.google/cn.kuaipan.android.app.LoadingActivity"
+  ]
+}

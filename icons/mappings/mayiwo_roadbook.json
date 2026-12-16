@@ -1,0 +1,6 @@
+{
+  "name": "Mayiwo roadbook",
+  "components": [
+    "com.mfw.roadbook/com.mfw.roadbook.main.StartActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Advance download manager",
+  "components": [
+    "com.dv.adm.pay/com.dv.adm.pay.Main",
+    "com.dv.adm/com.dv.adm.Main"
+  ]
+}

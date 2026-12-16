@@ -1,0 +1,6 @@
+{
+  "name": "Microsoft office remote",
+  "components": [
+    "com.microsoft.office.officeremote/microsoft.office.glass.android.app.SplashScreen"
+  ]
+}

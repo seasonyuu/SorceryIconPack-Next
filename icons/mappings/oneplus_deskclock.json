@@ -1,0 +1,7 @@
+{
+  "name": "Oneplus deskclock",
+  "components": [
+    "com.oneplus.deskclock/com.oneplus.deskclock.DeskClock",
+    "net.oneplus.deskclock/net.oneplus.deskclock.DeskClock"
+  ]
+}

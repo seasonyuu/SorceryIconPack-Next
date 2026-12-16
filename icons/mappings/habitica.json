@@ -1,0 +1,6 @@
+{
+  "name": "Habitica",
+  "components": [
+    "com.habitrpg.android.habitica/com.habitrpg.android.habitica.ui.activities.MainActivity"
+  ]
+}

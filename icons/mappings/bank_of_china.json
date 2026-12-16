@@ -1,0 +1,7 @@
+{
+  "name": "Bank of china",
+  "components": [
+    "com.chinamworld.bocmbci/com.chinamworld.bocmbci.biz.DexActivity",
+    "com.forms/com.forms.start.ActStart"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Ruler",
+  "components": [
+    "net.kosev.rulering/net.kosev.rulering.MainActivity"
+  ]
+}

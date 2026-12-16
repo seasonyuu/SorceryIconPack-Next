@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi roaming",
+  "components": [
+    "com.miui.virtualsim/com.miui.virtualsim.ui.MainActivity"
+  ]
+}

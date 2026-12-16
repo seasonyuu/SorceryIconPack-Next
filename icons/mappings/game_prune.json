@@ -1,0 +1,6 @@
+{
+  "name": "Game prune",
+  "components": [
+    "com.Polyculture.Prune/com.unity3d.player.UnityPlayerNativeActivity"
+  ]
+}

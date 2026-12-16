@@ -1,0 +1,6 @@
+{
+  "name": "Yidong gps",
+  "components": [
+    "com.edooon.gps/com.edooon.gps.view.WelcomeActivity"
+  ]
+}

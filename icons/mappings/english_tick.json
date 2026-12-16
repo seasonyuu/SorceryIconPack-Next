@@ -1,0 +1,7 @@
+{
+  "name": "English tick",
+  "components": [
+    "com.zjp.translateit/com.zjp.translateIt.activity.MainActivity",
+    "com.zjp.translateit/com.zjp.translateit.activity.MainActivity"
+  ]
+}

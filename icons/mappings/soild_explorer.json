@@ -1,0 +1,7 @@
+{
+  "name": "Soild explorer",
+  "components": [
+    "pl.solidexplorer/pl.solidexplorer.SolidExplorer",
+    "pl.solidexplorer2/pl.solidexplorer.SolidExplorer"
+  ]
+}

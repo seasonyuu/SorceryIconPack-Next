@@ -1,0 +1,16 @@
+{
+  "name": "Wps",
+  "components": [
+    "cn.wps.moffice/cn.wps.moffice.documentmanager.DocumentManager",
+    "cn.wps.moffice/cn.wps.moffice.documentmanager.PreStartActivity",
+    "cn.wps.moffice_eng/cn.wps.moffice.Smart",
+    "cn.wps.moffice_eng/cn.wps.moffice.documentmanager.PreStartActivity",
+    "cn.wps.moffice_eng/cn.wps.moffice_eng.documentmanager.DocumentManager",
+    "cn.wps.moffice_eng/cn.wps.moffice_eng.documentmanager.PreStartActivity",
+    "cn.wps.moffice_eng/com.qihoo.util.StartActivity",
+    "cn.wps.moffice_i18n/cn.wps.moffice.documentmanager.PreStartActivity",
+    "cn.wps.moffice_yota/cn.wps.moffice.documentmanager.PreStartActivity",
+    "jp.kingsoft.officekdrive/jp.kingsoft.officekdrive.StartActivity",
+    "jp.kingsoft.officekdrive/jp.kingsoft.officekdrive.documentmanager.PreStartActivity"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Meituan",
+  "components": [
+    "com.sankuai.meituan/com.sankuai.meituan.activity.FlashWelcome",
+    "com.sankuai.meituan/com.sankuai.meituan.activity.PreloadedWelcome",
+    "com.sankuai.meituan/com.sankuai.meituan.activity.Welcome"
+  ]
+}

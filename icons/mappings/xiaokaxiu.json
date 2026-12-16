@@ -1,0 +1,6 @@
+{
+  "name": "Xiaokaxiu",
+  "components": [
+    "com.yixia.xiaokaxiu/com.yixia.xiaokaxiu.controllers.activity.common.SplashActivity"
+  ]
+}

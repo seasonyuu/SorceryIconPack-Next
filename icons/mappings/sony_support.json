@@ -1,0 +1,8 @@
+{
+  "name": "Sony support",
+  "components": [
+    "com.sonymobile.support/com.sonymobile.support.DiagnosticsLauncher",
+    "com.sonymobile.support/com.sonymobile.support.InAppSupport",
+    "com.sonymobile.support/com.sonymobile.support.InAppSupportLauncher"
+  ]
+}

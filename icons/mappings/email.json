@@ -1,0 +1,16 @@
+{
+  "name": "Email",
+  "components": [
+    "com.android.email/com.android.email.activity.ContainerActivity",
+    "com.android.email/com.android.email.activity.EmailActivity",
+    "com.android.email/com.android.email.activity.Welcome",
+    "com.android.email/com.kingsoft.email.activity.Welcome",
+    "com.android.email/com.vivo.email.activity.Welcome",
+    "com.google.android.email/com.android.email.activity.Welcome",
+    "com.htc.android.mail/com.htc.android.mail.MailListTab",
+    "com.htc.android.mail/com.htc.android.mail.MultipleActivitiesMain",
+    "com.motorola.blur.email/com.motorola.blur.email.mailbox.MailListActivity",
+    "com.motorola.blur.email/com.motorola.blur.email.mailbox.ViewFolderActivity",
+    "com.motorola.motoemail/com.android.email.activity.Welcome"
+  ]
+}

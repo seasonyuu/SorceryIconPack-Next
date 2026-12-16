@@ -1,0 +1,6 @@
+{
+  "name": "Samsung messages",
+  "components": [
+    "com.samsung.android.messaging/com.android.mms.ui.ConversationComposer"
+  ]
+}

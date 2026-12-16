@@ -1,0 +1,7 @@
+{
+  "name": "Yangqi",
+  "components": [
+    "com.yongtai.o2bra/com.yongtai.o2bra.main.WecomeActivity",
+    "com.yongtai.o2bra/com.yongtai.o2bra.ui.activity.SplashActivity"
+  ]
+}

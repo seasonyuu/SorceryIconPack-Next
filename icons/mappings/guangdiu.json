@@ -1,0 +1,6 @@
+{
+  "name": "Guangdiu",
+  "components": [
+    "com.guangdiu.guangdiu/com.guangdiu.guangdiu.ui.MainActivity"
+  ]
+}

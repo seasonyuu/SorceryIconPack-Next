@@ -1,0 +1,6 @@
+{
+  "name": "Huochaihe",
+  "components": [
+    "cc.huochaihe.app/cc.huochaihe.app.ui.launch.SplashActivity"
+  ]
+}

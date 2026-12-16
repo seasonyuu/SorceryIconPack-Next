@@ -1,0 +1,9 @@
+{
+  "name": "Viper for android fx",
+  "components": [
+    "com.vipercn.mokee.viper4android_v2/com.vipercn.viper4android_v2.activity.WelcomeActivity",
+    "com.vipercn.viper4android_v2/com.vipercn.viper4android_v2.activity.ViPER4Android",
+    "com.vipercn.viper4android_v2/com.vipercn.viper4android_v2.activity.WelcomeActivity",
+    "com.vipercn.viper4android_v2_fx/com.vipercn.viper4android_v2_fx.activity.ViPER4Android"
+  ]
+}

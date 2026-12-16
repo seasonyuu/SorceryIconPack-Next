@@ -1,0 +1,7 @@
+{
+  "name": "Microsoft office powerpoint",
+  "components": [
+    "com.microsoft.office.powerpoint/com.microsoft.office.apphost.LaunchActivity",
+    "com.microsoft.office.powerpoint/com.microsoft.office.powerpoint.PPTActivity"
+  ]
+}

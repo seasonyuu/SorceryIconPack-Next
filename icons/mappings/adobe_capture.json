@@ -1,0 +1,6 @@
+{
+  "name": "Adobe capture",
+  "components": [
+    "com.adobe.creativeapps.gather/com.adobe.creativeapps.gather.activity.GatherSplashScreenActivity"
+  ]
+}

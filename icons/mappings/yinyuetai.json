@@ -1,0 +1,6 @@
+{
+  "name": "Yinyuetai",
+  "components": [
+    "com.yinyuetai.ui/com.yinyuetai.ui.activity.SplashActivity"
+  ]
+}

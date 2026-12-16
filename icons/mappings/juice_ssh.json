@@ -1,0 +1,6 @@
+{
+  "name": "Juice ssh",
+  "components": [
+    "com.sonelli.juicessh/com.sonelli.juicessh.activities.MainActivity"
+  ]
+}

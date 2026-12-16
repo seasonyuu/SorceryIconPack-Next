@@ -1,0 +1,8 @@
+{
+  "name": "Fitbit",
+  "components": [
+    "com.fitbit.FitbitMobile/com.fitbit.FirstActivity",
+    "com.fitbit.FitbitMobile/com.fitbit.onboarding.landing.LandingActivity",
+    "com.fitbit.FitbitMobile/com.qihoo.util.StartActivity"
+  ]
+}

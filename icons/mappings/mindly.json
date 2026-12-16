@@ -1,0 +1,6 @@
+{
+  "name": "Mindly",
+  "components": [
+    "com.dripgrind.mindly/com.dripgrind.mindly.highlights.MainActivity"
+  ]
+}

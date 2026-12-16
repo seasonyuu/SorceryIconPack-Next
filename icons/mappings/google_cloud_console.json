@@ -1,0 +1,6 @@
+{
+  "name": "Google cloud console",
+  "components": [
+    "com.google.android.apps.cloudconsole/com.google.android.apps.cloudconsole.MainContainerActivity"
+  ]
+}

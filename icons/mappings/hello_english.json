@@ -1,0 +1,6 @@
+{
+  "name": "Hello english",
+  "components": [
+    "com.CultureAlley.japanese.english/com.CultureAlley.japanese.english.LauncherActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Netease lofter",
+  "components": [
+    "com.lofter.android/com.lofter.android.activity.SplashActivity"
+  ]
+}

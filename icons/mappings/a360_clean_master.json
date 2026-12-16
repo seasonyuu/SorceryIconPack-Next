@@ -1,0 +1,6 @@
+{
+  "name": "A360 clean master",
+  "components": [
+    "com.qihoo.cleandroid_cn/com.qihoo360.mobilesafe.opti.ui.main.AppEnterActivity"
+  ]
+}

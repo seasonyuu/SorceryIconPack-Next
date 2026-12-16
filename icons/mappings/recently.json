@@ -1,0 +1,6 @@
+{
+  "name": "Recently",
+  "components": [
+    "eu.chainfire.recently/eu.chainfire.recently.SettingsActivity"
+  ]
+}

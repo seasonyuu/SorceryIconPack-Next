@@ -1,0 +1,6 @@
+{
+  "name": "Airfrozen",
+  "components": [
+    "me.yourbay.airfrozen/me.yourbay.airfrozen.main.uimodule.Launcher"
+  ]
+}

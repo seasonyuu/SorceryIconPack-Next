@@ -1,0 +1,7 @@
+{
+  "name": "Google play books",
+  "components": [
+    "com.google.android.apps.books/com.google.android.apps.books.app.BooksActivity",
+    "com.google.android.apps.books/com.google.android.apps.books.app.HomeActivity"
+  ]
+}

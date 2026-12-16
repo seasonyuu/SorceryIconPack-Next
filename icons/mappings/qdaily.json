@@ -1,0 +1,8 @@
+{
+  "name": "Qdaily",
+  "components": [
+    "com.qdaily.huawei/com.qdaily.ui.LauncherActivity",
+    "com.qdaily.ui/com.qdaily.ui.LauncherActivity",
+    "com.qdaily.ui/com.qdaily.ui.ui.LauncherActivity"
+  ]
+}

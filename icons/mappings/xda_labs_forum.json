@@ -1,0 +1,6 @@
+{
+  "name": "Xda labs forum",
+  "components": [
+    "com.xda.labs/com.xda.labs.ForumLauncher"
+  ]
+}

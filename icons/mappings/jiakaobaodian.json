@@ -1,0 +1,7 @@
+{
+  "name": "Jiakaobaodian",
+  "components": [
+    "com.handsgo.jiakao.android/com.handsgo.jiakao.android.Login",
+    "com.handsgo.jiakao.android/com.handsgo.jiakao.android.splash.Login"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Google calendar",
+  "components": [
+    "com.android.calendar/com.android.calendar.AgendaActivity",
+    "com.android.calendar/com.android.calendar.AllInOneActivity",
+    "com.android.calendar/com.android.calendar.CalendarTabActivity",
+    "com.android.calendar/com.android.calendar.ChooserActivity",
+    "com.android.calendar/com.android.calendar.EditEventActivity",
+    "com.android.calendar/com.android.calendar.EventInfoActivity",
+    "com.android.calendar/com.android.calendar.LaunchActivity",
+    "com.android.calendar/com.android.calendar.LaunchTasksActivity",
+    "com.android.calendar/com.android.calendar.MonthActivity",
+    "com.android.calendar/com.android.calendar.timeline.EventListWithStartTime",
+    "com.google.android.calendar/com.android.calendar.AllInOneActivity",
+    "com.google.android.calendar/com.android.calendar.HtcCalendarProvider",
+    "com.google.android.calendar/com.android.calendar.LaunchActivity"
+  ]
+}

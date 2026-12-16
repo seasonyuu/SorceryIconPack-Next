@@ -1,0 +1,6 @@
+{
+  "name": "Tmri jiaoguan 12123",
+  "components": [
+    "com.tmri.app.main/com.tmri.app.ui.activity.TmriActivity"
+  ]
+}

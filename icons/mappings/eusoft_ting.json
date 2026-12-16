@@ -1,0 +1,7 @@
+{
+  "name": "Eusoft ting",
+  "components": [
+    "com.eusoft.ting.en/com.eusoft.ting.ui.TabActivity",
+    "com.eusoft.ting.en/com.eusoft.ting.ui.view.WelcomeActivity"
+  ]
+}

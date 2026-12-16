@@ -1,0 +1,6 @@
+{
+  "name": "Huawei flashlight",
+  "components": [
+    "com.huawei.flashlight/com.huawei.flashlight.FlashlightActivity"
+  ]
+}

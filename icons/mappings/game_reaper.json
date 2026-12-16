@@ -1,0 +1,6 @@
+{
+  "name": "Game reaper",
+  "components": [
+    "net.hexage.reaper/net.hexage.reaper.MainActivity"
+  ]
+}

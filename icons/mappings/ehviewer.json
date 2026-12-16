@@ -1,0 +1,7 @@
+{
+  "name": "Ehviewer",
+  "components": [
+    "com.hippo.ehviewer/com.hippo.ehviewer.StartActivity",
+    "com.hippo.ehviewer/com.hippo.ehviewer.ui.MainActivity"
+  ]
+}

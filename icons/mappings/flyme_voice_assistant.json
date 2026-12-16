@@ -1,0 +1,6 @@
+{
+  "name": "Flyme voice assistant",
+  "components": [
+    "com.meizu.voiceassistant/com.meizu.voiceassistant.MainActivity"
+  ]
+}

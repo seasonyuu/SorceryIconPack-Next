@@ -1,0 +1,6 @@
+{
+  "name": "File commander",
+  "components": [
+    "com.mobisystems.fileman/com.mobisystems.files.FileBrowser"
+  ]
+}

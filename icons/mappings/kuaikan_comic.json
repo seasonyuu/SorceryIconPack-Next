@@ -1,0 +1,6 @@
+{
+  "name": "Kuaikan comic",
+  "components": [
+    "com.kuaikan.comic/com.kuaikan.comic.ui.LaunchActivity"
+  ]
+}

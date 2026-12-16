@@ -1,0 +1,7 @@
+{
+  "name": "Globalcash",
+  "components": [
+    "epaylinks.global.payment/com.qihoo.util.StartActivity",
+    "epaylinks.global.payment/epaylinks.global.payment.ui.SplashActivity"
+  ]
+}

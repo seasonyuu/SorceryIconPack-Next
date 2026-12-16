@@ -1,0 +1,6 @@
+{
+  "name": "Wuba",
+  "components": [
+    "com.wuba/com.wuba.activity.launch.LaunchActivity"
+  ]
+}

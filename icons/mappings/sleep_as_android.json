@@ -1,0 +1,6 @@
+{
+  "name": "Sleep as android",
+  "components": [
+    "com.urbandroid.sleep/com.urbandroid.sleep.alarmclock.AlarmClock"
+  ]
+}

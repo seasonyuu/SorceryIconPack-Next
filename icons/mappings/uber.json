@@ -1,0 +1,9 @@
+{
+  "name": "Uber",
+  "components": [
+    "com.didi.echo/com.didi.echo.bussiness.splash.SplashActivity",
+    "com.didi.echo/com.didi.echo.host.MainActivity",
+    "com.ubercab/com.ubercab.UBUberActivity",
+    "com.ubercab/com.ubercab.presidio.app.core.root.RootActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Perfect color bar",
+  "components": [
+    "com.flarejune.perfectcolorbar.kk/com.flarejune.perfectcolorbar.kk.ui.actMain",
+    "com.flarejune.perfectcolorbar/com.flarejune.perfectcolorbar.ui.actMain"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Aimp",
+  "components": [
+    "com.aimp.player/com.aimp.player.views.MainActivity.MainActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Nhk easy news japan",
+  "components": [
+    "io.github.nekotachi.easynews/io.github.nekotachi.easynews.ui.activity.MainActivity",
+    "io.github.nekotachi.easynews/io.github.nekotachi.easynews.ui.activity.SplashActivity"
+  ]
+}

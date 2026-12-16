@@ -1,0 +1,7 @@
+{
+  "name": "Hangzhou smk",
+  "components": [
+    "com.smk/com.qihoo.util.StartActivity",
+    "com.smk/com.smk.activity.LaunchActivity"
+  ]
+}

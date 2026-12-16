@@ -1,0 +1,7 @@
+{
+  "name": "Rar",
+  "components": [
+    "com.rarlab.rar/com.anzhi.adssdk.ui.AdsSplshActivity",
+    "com.rarlab.rar/com.rarlab.rar.MainActivity"
+  ]
+}

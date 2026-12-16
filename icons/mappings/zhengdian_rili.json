@@ -1,0 +1,6 @@
+{
+  "name": "Zhengdian rili",
+  "components": [
+    "com.zdworks.android.zdcalendar/com.zdworks.android.zdcalendar.ZDCalendarActivity"
+  ]
+}

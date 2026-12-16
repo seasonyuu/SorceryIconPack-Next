@@ -1,0 +1,6 @@
+{
+  "name": "Yuantiku sikao",
+  "components": [
+    "com.fenbi.android.sikao/com.fenbi.android.uni.activity.portal.WelcomeActivity"
+  ]
+}

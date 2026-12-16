@@ -1,0 +1,6 @@
+{
+  "name": "Maimai",
+  "components": [
+    "com.taou.maimai/com.taou.maimai.SplashActivity"
+  ]
+}

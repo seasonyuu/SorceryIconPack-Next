@@ -1,0 +1,6 @@
+{
+  "name": "Flyme toolbox",
+  "components": [
+    "com.meizu.flyme.toolbox/com.meizu.flyme.toolbox.activity.ToolBoxActivity"
+  ]
+}

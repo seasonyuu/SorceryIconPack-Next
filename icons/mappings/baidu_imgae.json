@@ -1,0 +1,6 @@
+{
+  "name": "Baidu imgae",
+  "components": [
+    "com.baidu.image/com.baidu.image.activity.StartMainActivity"
+  ]
+}

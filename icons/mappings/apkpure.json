@@ -1,0 +1,7 @@
+{
+  "name": "Apkpure",
+  "components": [
+    "com.apkpure.aegon/com.apkpure.aegon.activities.MainFrameActivity",
+    "com.apkpure.aegon/com.apkpure.aegon.activities.SplashActivity"
+  ]
+}

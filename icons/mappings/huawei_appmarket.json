@@ -1,0 +1,6 @@
+{
+  "name": "Huawei appmarket",
+  "components": [
+    "com.huawei.appmarket/com.huawei.appmarket.MainActivity"
+  ]
+}

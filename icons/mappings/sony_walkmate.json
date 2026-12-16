@@ -1,0 +1,6 @@
+{
+  "name": "Sony walkmate",
+  "components": [
+    "com.sonymobile.androidapp.walkmate/com.sonymobile.androidapp.walkmate.view.main.MainActivity"
+  ]
+}

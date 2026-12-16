@@ -1,0 +1,6 @@
+{
+  "name": "Picacomic",
+  "components": [
+    "com.picacomic.fregata/com.picacomic.fregata.activities.LoginActivity"
+  ]
+}

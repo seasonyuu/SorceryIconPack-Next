@@ -1,0 +1,6 @@
+{
+  "name": "Domino pizza",
+  "components": [
+    "com.dominospizza/com.dominos.activities.InitialLaunchActivity"
+  ]
+}

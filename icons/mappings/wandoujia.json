@@ -1,0 +1,9 @@
+{
+  "name": "Wandoujia",
+  "components": [
+    "com.wandoujia.phoenix2/com.pp.assistant.activity.PPMainActivity",
+    "com.wandoujia.phoenix2/com.wandoujia.jupiter.activity.HomeActivity",
+    "com.wandoujia.phoenix2/com.wandoujia.p4.activity.ExploreActivity",
+    "com.wandoujia.phoenix2/com.wandoujia.phoenix2.NewWelcomeActivity"
+  ]
+}

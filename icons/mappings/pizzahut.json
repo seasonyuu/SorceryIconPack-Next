@@ -1,0 +1,7 @@
+{
+  "name": "Pizzahut",
+  "components": [
+    "com.ph/com.ph.ui.LauncherActivity",
+    "com.yum.pizzahut/com.yum.pizzahut.Home"
+  ]
+}

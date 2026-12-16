@@ -1,0 +1,6 @@
+{
+  "name": "Huawei theme",
+  "components": [
+    "com.huawei.android.thememanager/com.huawei.android.thememanager.HwThemeManagerActivity"
+  ]
+}

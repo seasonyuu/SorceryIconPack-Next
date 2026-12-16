@@ -1,0 +1,6 @@
+{
+  "name": "Sougou keyboard",
+  "components": [
+    "com.sohu.inputmethod.sogou/com.sohu.inputmethod.sogou.SogouIMELauncher"
+  ]
+}

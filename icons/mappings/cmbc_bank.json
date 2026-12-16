@@ -1,0 +1,6 @@
+{
+  "name": "Cmbc bank",
+  "components": [
+    "cn.com.cmbc.newmbank/cn.com.cmbc.newmbank.activity.WelComeActivity"
+  ]
+}

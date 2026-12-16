@@ -1,0 +1,6 @@
+{
+  "name": "Amazon cloud",
+  "components": [
+    "com.amazon.drive/com.amazon.drive.activity.MainActivity"
+  ]
+}

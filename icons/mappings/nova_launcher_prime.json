@@ -1,0 +1,6 @@
+{
+  "name": "Nova launcher prime",
+  "components": [
+    "com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.prime.NovaLauncherPrimeActivity"
+  ]
+}

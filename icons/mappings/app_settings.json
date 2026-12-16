@@ -1,0 +1,6 @@
+{
+  "name": "App settings",
+  "components": [
+    "de.robv.android.xposed.mods.appsettings/de.robv.android.xposed.mods.appsettings.XposedModActivity"
+  ]
+}

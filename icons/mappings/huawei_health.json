@@ -1,0 +1,8 @@
+{
+  "name": "Huawei health",
+  "components": [
+    "com.huawei.health/com.huawei.health.MainActivity",
+    "com.huawei.health/com.huawei.health.ui.SplashActivity",
+    "com.huawei.health/com.huawei.healthcloud.cardui.MainActivity"
+  ]
+}

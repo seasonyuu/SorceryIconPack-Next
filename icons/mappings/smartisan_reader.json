@@ -1,0 +1,6 @@
+{
+  "name": "Smartisan reader",
+  "components": [
+    "com.smartisan.reader/com.smartisan.reader.activities.MainActivity_"
+  ]
+}

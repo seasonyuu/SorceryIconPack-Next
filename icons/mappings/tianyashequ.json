@@ -1,0 +1,7 @@
+{
+  "name": "Tianyashequ",
+  "components": [
+    "cn.tianya.light/cn.tianya.light.SplashActivity",
+    "cn.tianya.light/com.qihoo.util.StartActivity"
+  ]
+}

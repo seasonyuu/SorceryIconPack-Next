@@ -1,0 +1,7 @@
+{
+  "name": "Appso",
+  "components": [
+    "com.ifanr.appso/com.ifanr.appso.activity.LaunchActivity",
+    "com.ifanr.appso/com.ifanr.appso.module.launch.ui.activity.LaunchActivity"
+  ]
+}

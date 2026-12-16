@@ -1,0 +1,6 @@
+{
+  "name": "Google keep",
+  "components": [
+    "com.google.android.keep/com.google.android.keep.activities.BrowseActivity"
+  ]
+}

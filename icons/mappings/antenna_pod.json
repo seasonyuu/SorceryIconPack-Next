@@ -1,0 +1,7 @@
+{
+  "name": "Antenna pod",
+  "components": [
+    "de.danoeh.antennapod/de.danoeh.antennapod.activity.MainActivity",
+    "de.danoeh.antennapod/de.danoeh.antennapod.activity.SplashActivity"
+  ]
+}

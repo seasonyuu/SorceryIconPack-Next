@@ -1,0 +1,6 @@
+{
+  "name": "Sony smart connect",
+  "components": [
+    "com.sonyericsson.extras.liveware/com.sonyericsson.extras.liveware.ui.LaunchActivity"
+  ]
+}

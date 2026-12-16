@@ -1,0 +1,6 @@
+{
+  "name": "Letv sport",
+  "components": [
+    "com.lesports.glivesports/com.lesports.glivesports.launcher.LauncherActivity"
+  ]
+}

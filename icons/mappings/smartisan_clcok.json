@@ -1,0 +1,6 @@
+{
+  "name": "Smartisan clcok",
+  "components": [
+    "com.smartisan.clock/com.smartisanos.clock.activity.ClockActivity"
+  ]
+}

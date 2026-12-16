@@ -1,0 +1,7 @@
+{
+  "name": "Suning",
+  "components": [
+    "com.suning.mobile.ebuy/com.suning.mobile.ebuy.base.host.InitialActivity",
+    "com.suning.mobile.ebuy/com.suning.mobile.ebuy.host.initial.InitialActivty"
+  ]
+}

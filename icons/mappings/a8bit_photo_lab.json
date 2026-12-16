@@ -1,0 +1,6 @@
+{
+  "name": "A8bit photo lab",
+  "components": [
+    "com.ilixa.ebp/com.ilixa.ebp.ui.MainActivity"
+  ]
+}

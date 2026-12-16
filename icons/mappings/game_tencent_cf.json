@@ -1,0 +1,7 @@
+{
+  "name": "Game tencent cf",
+  "components": [
+    "com.tencent.tmgp.cf/com.putaolab.ptsdk.activity.PTMainActivity",
+    "com.tencent.tmgp.cf/com.tencent.tmgp.cf.AFMainActivity"
+  ]
+}

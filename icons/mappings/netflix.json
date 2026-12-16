@@ -1,0 +1,6 @@
+{
+  "name": "Netflix",
+  "components": [
+    "com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewActivity"
+  ]
+}

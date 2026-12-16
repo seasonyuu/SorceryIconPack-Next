@@ -1,0 +1,6 @@
+{
+  "name": "Ct client",
+  "components": [
+    "com.ct.client/com.ct.client.SplashActivity"
+  ]
+}

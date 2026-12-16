@@ -1,0 +1,6 @@
+{
+  "name": "Foursquare",
+  "components": [
+    "com.joelapenna.foursquared/com.joelapenna.foursquared.MainActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Share weibo",
+  "components": [
+    "com.hengye.share/com.hengye.share.Launcher"
+  ]
+}

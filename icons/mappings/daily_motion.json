@@ -1,0 +1,6 @@
+{
+  "name": "Daily motion",
+  "components": [
+    "com.dailymotion.dailymotion/com.dailymotion.dailymotion.mobile.activity.InterstitialActivity"
+  ]
+}

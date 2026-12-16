@@ -1,0 +1,6 @@
+{
+  "name": "Philm",
+  "components": [
+    "philm.vilo.im/philm.vilo.im.android.MainActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Sony sticker creator",
+  "components": [
+    "com.sonymobile.androidapp.cameraaddon.stickercreator/com.sonymobile.androidapp.cameraaddon.stickercreator.ModeSelectorActivity"
+  ]
+}

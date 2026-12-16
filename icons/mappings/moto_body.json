@@ -1,0 +1,6 @@
+{
+  "name": "Moto body",
+  "components": [
+    "com.motorola.omni/com.motorola.omni.MainActivity"
+  ]
+}

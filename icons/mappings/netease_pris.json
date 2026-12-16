@@ -1,0 +1,6 @@
+{
+  "name": "Netease pris",
+  "components": [
+    "com.netease.pris/com.netease.pris.activity.PRISActivityFlasScreen"
+  ]
+}

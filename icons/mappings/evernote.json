@@ -1,0 +1,7 @@
+{
+  "name": "Evernote",
+  "components": [
+    "com.evernote.world/com.evernote.ui.HomeActivity",
+    "com.evernote/com.evernote.ui.HomeActivity"
+  ]
+}

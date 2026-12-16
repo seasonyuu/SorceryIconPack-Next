@@ -1,0 +1,7 @@
+{
+  "name": "Anydo",
+  "components": [
+    "com.anydo/com.anydo.activity.SplashActivity",
+    "com.anydo/com.anydo.mainlist.MainListActivity"
+  ]
+}

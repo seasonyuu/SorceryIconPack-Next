@@ -1,0 +1,6 @@
+{
+  "name": "Chufaba",
+  "components": [
+    "com.jianlv.chufaba/com.jianlv.chufaba.moudles.welcome.WelcomeActivity"
+  ]
+}

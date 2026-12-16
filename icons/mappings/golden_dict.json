@@ -1,0 +1,7 @@
+{
+  "name": "Golden dict",
+  "components": [
+    "mobi.goldendict.android.free/mobi.goldendict.android.GoldenDict",
+    "mobi.goldendict.android/mobi.goldendict.android.GoldenDict"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Sony video tv slideview",
+  "components": [
+    "com.sony.tvsideview.phone/com.sony.tvsideview.MainActivity",
+    "com.sony.tvsideview.videoph/com.sony.tvsideview.MainActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Tencent qq tim",
+  "components": [
+    "com.tencent.tim/com.qihoo.util.StartActivity",
+    "com.tencent.tim/com.tencent.mobileqq.activity.SplashActivity"
+  ]
+}

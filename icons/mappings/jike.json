@@ -1,0 +1,9 @@
+{
+  "name": "Jike",
+  "components": [
+    "com.ruguoapp.jike/com.ruguoapp.jike.Launcher1",
+    "com.ruguoapp.jike/com.ruguoapp.jike.business.main.ui.SplashActivity",
+    "com.ruguoapp.jike/com.ruguoapp.jike.ui.activity.SplashActivity",
+    "com.ruguoapp.jike/com.ruguoapp.jike.ui.activity.WelcomeActivity"
+  ]
+}

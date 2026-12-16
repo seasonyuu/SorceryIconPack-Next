@@ -1,0 +1,6 @@
+{
+  "name": "Poweramp",
+  "components": [
+    "com.maxmpz.audioplayer/com.maxmpz.audioplayer.StartupActivity"
+  ]
+}

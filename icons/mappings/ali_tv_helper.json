@@ -1,0 +1,6 @@
+{
+  "name": "Ali tv helper",
+  "components": [
+    "com.yunos.tvhelper/com.yunos.tvhelper.ui.trunk.activitiy.WelcomeActivity"
+  ]
+}

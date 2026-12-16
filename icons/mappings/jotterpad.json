@@ -1,0 +1,6 @@
+{
+  "name": "Jotterpad",
+  "components": [
+    "com.jotterpad.x/com.jotterpad.x.MainActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Simple mind",
+  "components": [
+    "com.modelmakertools.simplemindfree/com.modelmakertools.simplemindfree.SimpleMindFreeEditorActivity",
+    "com.modelmakertools.simplemindpro/com.modelmakertools.simplemindpro.SimpleMindProEditorActivity"
+  ]
+}

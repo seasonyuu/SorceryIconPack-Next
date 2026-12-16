@@ -1,0 +1,6 @@
+{
+  "name": "Bilibili blue",
+  "components": [
+    "com.bilibili.app.blue/tv.danmaku.bili.ui.splash.SplashActivity"
+  ]
+}

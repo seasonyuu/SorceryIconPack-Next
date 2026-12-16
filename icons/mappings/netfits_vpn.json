@@ -1,0 +1,8 @@
+{
+  "name": "Netfits vpn",
+  "components": [
+    "cc.netpas.android_firewall/cc.netpas.android_firewall.activities.VPNHomeActivity",
+    "cc.netpas.android_firewall/net.netfits.android.netfits.home.HomeActivity",
+    "cc.netpas.android_firewall/net.netfits.android.netfits.splash.SplashActivity"
+  ]
+}

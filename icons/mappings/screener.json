@@ -1,0 +1,7 @@
+{
+  "name": "Screener",
+  "components": [
+    "de.toastcode.screener/de.toastcode.screener.LaunchActivity",
+    "de.toastcode.screener/de.toastcode.screener.MainActivity"
+  ]
+}

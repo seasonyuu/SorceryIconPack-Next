@@ -1,0 +1,6 @@
+{
+  "name": "Game sometimes you die",
+  "components": [
+    "de.stollenmayer.philipp.SometimesYouDie/com.ansca.corona.CoronaActivity"
+  ]
+}

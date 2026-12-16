@@ -1,0 +1,6 @@
+{
+  "name": "Adobe premiere clip",
+  "components": [
+    "com.adobe.premiereclip/com.adobe.premiereclip.SplashScreenActivity"
+  ]
+}

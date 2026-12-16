@@ -1,0 +1,6 @@
+{
+  "name": "Ifengwoo",
+  "components": [
+    "com.cyjh.gundam/com.cyjh.gundam.activity.GuiActivity"
+  ]
+}

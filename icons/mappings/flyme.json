@@ -1,0 +1,6 @@
+{
+  "name": "Flyme",
+  "components": [
+    "com.meizu.flyme.launcher/com.meizu.flyme.launcher.Launcher"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Luyinbao",
+  "components": [
+    "com.iflytek.recinbox/com.iflytek.recinbox.activity.SplashActivity"
+  ]
+}

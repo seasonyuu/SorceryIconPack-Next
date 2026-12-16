@@ -1,0 +1,6 @@
+{
+  "name": "Sony fm radio",
+  "components": [
+    "com.sonyericsson.fmradio/com.sonyericsson.fmradio.ui.FmRadioActivity"
+  ]
+}

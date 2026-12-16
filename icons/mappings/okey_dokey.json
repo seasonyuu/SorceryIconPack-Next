@@ -1,0 +1,7 @@
+{
+  "name": "Okey dokey",
+  "components": [
+    "com.zealer.thefunone/com.qihoo.util.StartActivity",
+    "com.zealer.thefunone/com.zealer.thefunone.activity.SplashActivity"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Shadowsocksr",
+  "components": [
+    "com.proxy.shadowsocksr/com.proxy.shadowsocksr.MainActivity",
+    "in.zhaoj.shadowsocksr/com.github.shadowsocks.Shadowsocks",
+    "in.zhaoj.shadowsockss/com.github.shadowsocks.Shadowsocks",
+    "net.htcp.shadowsocksr/com.github.shadowsocks.MainActivity",
+    "net.htcp.shadowsocksr/com.github.shadowsocks.Shadowsocks"
+  ]
+}

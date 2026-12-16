@@ -1,0 +1,6 @@
+{
+  "name": "Beiyue",
+  "components": [
+    "me.zheteng.cbreader.beiyue/me.zheteng.cbreader.ui.StartupActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Game olo",
+  "components": [
+    "com.Sennep.OLOgame/com.apportable.activity.VerdeActivity"
+  ]
+}

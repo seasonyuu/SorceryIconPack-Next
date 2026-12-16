@@ -1,0 +1,18 @@
+{
+  "name": "Contacts",
+  "components": [
+    "cn.nubia.contacts/cn.nubia.contacts.mainlist.PeopleActivity",
+    "com.android.contacts/com.android.contacts.DialtactsContactsEntryActivity",
+    "com.android.contacts/com.android.contacts.PeopleActivityAlias",
+    "com.android.contacts/com.android.contacts.activities.PeopleActivity",
+    "com.android.contacts/com.android.mms.ui.ConversationList",
+    "com.android.dialer/com.android.dialer.ContactsAcitivy",
+    "com.asus.contacts/com.android.contacts.activities.PeopleActivity",
+    "com.chinamobile.contacts.im/com.chinamobile.contacts.im.LoadingPage",
+    "com.google.android.contacts/com.android.contacts.activities.PeopleActivity",
+    "com.lenovo.ideafriend/com.lenovo.ideafriend.alias.MmsActivity",
+    "com.yulong.android.contacts/com.yulong.android.contacts.life.YellowPageActivity",
+    "com.yulong.android.contacts/com.yulong.android.contacts.ui.main.ContactMainActivity",
+    "com.zui.contacts/com.android.newcontact.vl.activity.XLaunchActivity"
+  ]
+}

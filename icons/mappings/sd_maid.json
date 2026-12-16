@@ -1,0 +1,7 @@
+{
+  "name": "Sd maid",
+  "components": [
+    "eu.thedarken.sdm/eu.thedarken.sdm.SDMMain",
+    "eu.thedarken.sdm/eu.thedarken.sdm.SDMMainActivity"
+  ]
+}

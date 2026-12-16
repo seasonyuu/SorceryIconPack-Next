@@ -1,0 +1,6 @@
+{
+  "name": "Terminal emulator",
+  "components": [
+    "jackpal.androidterm/jackpal.androidterm.Term"
+  ]
+}

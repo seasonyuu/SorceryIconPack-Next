@@ -1,0 +1,7 @@
+{
+  "name": "Toughwo",
+  "components": [
+    "com.toughwo/com.toughwo.activity.LoginActivity",
+    "com.toughwo/com.toughwo.activity.MainActivity"
+  ]
+}

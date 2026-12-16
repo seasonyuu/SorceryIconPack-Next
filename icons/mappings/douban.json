@@ -1,0 +1,7 @@
+{
+  "name": "Douban",
+  "components": [
+    "com.douban.frodo/com.douban.frodo.activity.SplashActivity",
+    "com.douban.movie/com.douban.movie.activity.SplashActivity"
+  ]
+}

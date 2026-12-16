@@ -1,0 +1,6 @@
+{
+  "name": "Cam scanner",
+  "components": [
+    "com.intsig.camscanner/com.intsig.camscanner.WelcomeActivity"
+  ]
+}

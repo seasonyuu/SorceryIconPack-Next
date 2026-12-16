@@ -1,0 +1,6 @@
+{
+  "name": "Convertbee",
+  "components": [
+    "com.convertbee/com.convertbee.MainActivity"
+  ]
+}

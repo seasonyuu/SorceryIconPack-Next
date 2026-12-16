@@ -1,0 +1,7 @@
+{
+  "name": "Nova launcher settings",
+  "components": [
+    "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaShortcutHandler",
+    "com.teslacoilsw.launcher/com.teslacoilsw.launcher.preferences.SettingsActivity"
+  ]
+}

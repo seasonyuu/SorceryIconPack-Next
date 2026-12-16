@@ -1,0 +1,6 @@
+{
+  "name": "Smartisan bbs",
+  "components": [
+    "com.smartisan.bbs/com.smartisan.bbs.activity.MainActivity_"
+  ]
+}

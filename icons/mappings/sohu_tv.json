@@ -1,0 +1,7 @@
+{
+  "name": "Sohu tv",
+  "components": [
+    "com.sohu.sohuvideo/com.sohu.sohuvideo.FirstNavigationActivityGroup",
+    "com.sohu.sohuvideo/com.sohu.sohuvideo.ui.MainActivity"
+  ]
+}

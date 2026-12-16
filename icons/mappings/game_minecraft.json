@@ -1,0 +1,12 @@
+{
+  "name": "Game minecraft",
+  "components": [
+    "com.mojang.minecraftpe/com.aiwu.Splash",
+    "com.mojang.minecraftpe/com.game.god.FaActivity",
+    "com.mojang.minecraftpe/com.kuaiyouxi.gamepad.sdk.shell.KyxShellActivity",
+    "com.mojang.minecraftpe/com.mojang.minecraftpe.MainActivity",
+    "com.mojang.minecraftpe/com.qihoo.util.StartActivity",
+    "com.mojang.minecraftpe/com.qiqiersan.sdk.QqesShellActivity",
+    "com.mojang.minecraftpe/com.showmcad.BoxPushActivity"
+  ]
+}

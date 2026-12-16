@@ -1,0 +1,6 @@
+{
+  "name": "Aloha",
+  "components": [
+    "com.wealoha.social/com.wealoha.social.ui.navi.NaviIntroActivity"
+  ]
+}

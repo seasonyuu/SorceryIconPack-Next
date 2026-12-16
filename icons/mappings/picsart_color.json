@@ -1,0 +1,6 @@
+{
+  "name": "Picsart color",
+  "components": [
+    "com.picsart.draw/com.palabs.artboard.activity.SplashScreenActivity"
+  ]
+}

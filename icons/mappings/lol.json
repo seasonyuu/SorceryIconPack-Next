@@ -1,0 +1,6 @@
+{
+  "name": "Lol",
+  "components": [
+    "com.tencent.qt.qtl/com.tencent.qt.qtl.activity.main.LauncherActivity"
+  ]
+}

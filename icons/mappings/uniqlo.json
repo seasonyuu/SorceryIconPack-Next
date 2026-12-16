@@ -1,0 +1,6 @@
+{
+  "name": "Uniqlo",
+  "components": [
+    "com.yek.android.uniqlo/com.yek.android.uniqlo.activity.WelcomeActivity"
+  ]
+}

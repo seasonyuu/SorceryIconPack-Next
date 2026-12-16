@@ -1,0 +1,6 @@
+{
+  "name": "Sony messaging",
+  "components": [
+    "com.sonyericsson.conversations/com.sonyericsson.conversations.ui.ConversationListActivity"
+  ]
+}

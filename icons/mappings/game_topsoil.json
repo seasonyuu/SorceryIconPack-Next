@@ -1,0 +1,6 @@
+{
+  "name": "Game topsoil",
+  "components": [
+    "com.kneeko.topsoil/com.kneeko.topsoil.AppActivity"
+  ]
+}

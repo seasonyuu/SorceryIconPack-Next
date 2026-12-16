@@ -1,0 +1,9 @@
+{
+  "name": "Bilibili",
+  "components": [
+    "com.bilibili.app.in/tv.danmaku.bili.ui.splash.SplashActivity",
+    "tv.danmaku.bili/tv.danmaku.bili.LauncherActivity",
+    "tv.danmaku.bili/tv.danmaku.bili.MainActivity",
+    "tv.danmaku.bili/tv.danmaku.bili.ui.splash.SplashActivity"
+  ]
+}

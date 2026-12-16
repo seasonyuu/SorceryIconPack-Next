@@ -1,0 +1,6 @@
+{
+  "name": "Samsung sreminder",
+  "components": [
+    "com.samsung.android.app.sreminder/com.samsung.android.app.sreminder.phone.cardlist.SReminderActivity"
+  ]
+}

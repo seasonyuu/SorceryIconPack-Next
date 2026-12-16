@@ -1,0 +1,6 @@
+{
+  "name": "Xiaomi gamecenter",
+  "components": [
+    "com.xiaomi.gamecenter/com.xiaomi.gamecenter.ui.MainTabActivity"
+  ]
+}

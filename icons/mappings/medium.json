@@ -1,0 +1,6 @@
+{
+  "name": "Medium",
+  "components": [
+    "com.medium.reader/com.medium.android.donkey.start.SignInActivity"
+  ]
+}

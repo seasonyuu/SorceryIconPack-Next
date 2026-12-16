@@ -1,0 +1,7 @@
+{
+  "name": "A36kr",
+  "components": [
+    "com.android36kr.app/com.android36kr.app.ui.activity.LogoActivity",
+    "com.android36kr.app/com.android36kr.login.ui.LogoActivity"
+  ]
+}

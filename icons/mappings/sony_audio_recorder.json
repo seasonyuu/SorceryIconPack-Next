@@ -1,0 +1,6 @@
+{
+  "name": "Sony audio recorder",
+  "components": [
+    "com.sonymobile.androidapp.audiorecorder/com.sonymobile.androidapp.audiorecorder.activity.MainActivity"
+  ]
+}

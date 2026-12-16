@@ -1,0 +1,9 @@
+{
+  "name": "Ppsspp",
+  "components": [
+    "org.ppsspp.ppsspp/org.ppsspp.ppsspp.PpssppActivity",
+    "org.ppsspp.ppsspp3kqq/org.ppsspp.ppsspp3kqq.PpssppActivity",
+    "org.ppsspp.ppsspp9lq01ljc/org.ppsspp.ppsspp9lq01ljc.PpssppActivity",
+    "org.ppsspp.ppsspps/org.ppsspp.ppsspps.PpssppActivity"
+  ]
+}

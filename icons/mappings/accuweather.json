@@ -1,0 +1,7 @@
+{
+  "name": "Accuweather",
+  "components": [
+    "com.accuweather.android/com.accuweather.app.SplashScreen",
+    "com.accuweather.paid.android/com.accuweather.app.SplashScreen"
+  ]
+}

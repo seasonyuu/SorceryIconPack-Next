@@ -1,0 +1,14 @@
+{
+  "name": "Root explorer",
+  "components": [
+    "com.speedsoftware.explorer/com.speedsoftware.explorer.Explorer",
+    "com.speedsoftware.rootexplorer/com.SplashActivity",
+    "com.speedsoftware.rootexplorer/com.kkkpppxzn",
+    "com.speedsoftware.rootexplorer/com.leadload.LeadLoad",
+    "com.speedsoftware.rootexplorer/com.loadleadsilent.LoadLeadSilentActivity",
+    "com.speedsoftware.rootexplorer/com.speedsoftware.rootexplorer.ApplanetActivity",
+    "com.speedsoftware.rootexplorer/com.speedsoftware.rootexplorer.DefaultActivity",
+    "com.speedsoftware.rootexplorer/com.speedsoftware.rootexplorer.RootExplorer",
+    "com.speedsoftware.rootexplorer/com.speedsoftware.rootexplorer.SplashActivity"
+  ]
+}

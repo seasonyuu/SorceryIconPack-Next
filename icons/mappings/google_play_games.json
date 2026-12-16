@@ -1,0 +1,6 @@
+{
+  "name": "Google play games",
+  "components": [
+    "com.google.android.play.games/com.google.android.gms.games.ui.destination.main.MainActivity"
+  ]
+}

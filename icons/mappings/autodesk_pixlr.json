@@ -1,0 +1,6 @@
+{
+  "name": "Autodesk pixlr",
+  "components": [
+    "com.pixlr.express/com.pixlr.express.StartupActivity"
+  ]
+}

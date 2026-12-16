@@ -1,0 +1,6 @@
+{
+  "name": "Google device policy",
+  "components": [
+    "com.google.android.apps.enterprise.dmagent/com.google.android.apps.enterprise.dmagent.DMAgentActivity"
+  ]
+}

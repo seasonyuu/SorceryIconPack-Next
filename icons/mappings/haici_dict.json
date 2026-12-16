@@ -1,0 +1,6 @@
+{
+  "name": "Haici dict",
+  "components": [
+    "cn.dict.android.pro/cn.dict.android.pro.activity.SplashActivity"
+  ]
+}

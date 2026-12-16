@@ -1,0 +1,6 @@
+{
+  "name": "Facebook lite",
+  "components": [
+    "com.facebook.lite/com.facebook.lite.MainActivity"
+  ]
+}

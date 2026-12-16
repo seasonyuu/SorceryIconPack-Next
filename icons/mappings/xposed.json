@@ -1,0 +1,13 @@
+{
+  "name": "Xposed",
+  "components": [
+    "de.robv.android.xposed.installer/de.robv.android.xposed.installer.WelcomeActivity",
+    "de.robv.android.xposed.installer/de.robv.android.xposed.installer.WelcomeActivity-dvdandroid",
+    "de.robv.android.xposed.installer/de.robv.android.xposed.installer.WelcomeActivity-hjmodi",
+    "de.robv.android.xposed.installer/de.robv.android.xposed.installer.WelcomeActivity-rovo",
+    "de.robv.android.xposed.installer/de.robv.android.xposed.installer.WelcomeActivity-rovo-old",
+    "de.robv.android.xposed.installer/de.robv.android.xposed.installer.WelcomeActivity-staol",
+    "de.robv.android.xposed.installer/de.robv.android.xposed.installer.WelcomeActivitydvdandroid",
+    "de.robv.android.xposed.installer/de.robv.android.xposed.installer.WelcomeActivityhjmodi"
+  ]
+}

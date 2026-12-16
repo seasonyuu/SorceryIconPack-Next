@@ -1,0 +1,6 @@
+{
+  "name": "Bridge",
+  "components": [
+    "moe.shizuku.bridge/moe.shizuku.bridge.MainActivity"
+  ]
+}

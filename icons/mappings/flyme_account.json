@@ -1,0 +1,10 @@
+{
+  "name": "Flyme account",
+  "components": [
+    "com.meizu.account/com.meizu.account.AccountCenterActivity",
+    "com.meizu.account/com.meizu.account.MeizuAccountActivity",
+    "com.meizu.account/com.meizu.account.OverSeaAccountCenterActivity",
+    "com.meizu.compaign/com.meizu.component.HomeActivity",
+    "com.meizu.compaign/com.meizu.welfarecentre.modules.home.HomePagerActivity"
+  ]
+}

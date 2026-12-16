@@ -1,0 +1,6 @@
+{
+  "name": "Ticwear",
+  "components": [
+    "com.mobvoi.companion/com.mobvoi.companion.StartEntry"
+  ]
+}

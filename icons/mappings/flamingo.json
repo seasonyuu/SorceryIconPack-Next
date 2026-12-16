@@ -1,0 +1,7 @@
+{
+  "name": "Flamingo",
+  "components": [
+    "com.samruston.twitter/com.samruston.twitter.Launcher1",
+    "com.samruston.twitter/com.samruston.twitter.MainActivity"
+  ]
+}

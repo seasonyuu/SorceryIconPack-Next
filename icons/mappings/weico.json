@@ -1,0 +1,6 @@
+{
+  "name": "Weico",
+  "components": [
+    "com.eico.weico/com.eico.weico.activity.LogoActivity"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Dianping",
+  "components": [
+    "com.dianping.v1/com.dianping.base.permission.PermissionActivity",
+    "com.dianping.v1/com.dianping.main.guide.SplashScreenActivity",
+    "com.dianping.v1/com.dianping.main.permission.PermissionActivity"
+  ]
+}

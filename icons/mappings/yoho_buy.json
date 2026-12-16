@@ -1,0 +1,6 @@
+{
+  "name": "Yoho buy",
+  "components": [
+    "com.yoho/com.yoho.yohobuy.start.ui.StartActivity"
+  ]
+}

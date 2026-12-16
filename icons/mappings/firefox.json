@@ -1,0 +1,7 @@
+{
+  "name": "Firefox",
+  "components": [
+    "cn.mozilla.firefox/cn.mozilla.firefox.App",
+    "org.mozilla.firefox/org.mozilla.firefox.App"
+  ]
+}

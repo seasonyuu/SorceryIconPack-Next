@@ -1,0 +1,7 @@
+{
+  "name": "Xiaomi barcode scanner",
+  "components": [
+    "com.miui.barcodescanner/com.miui.barcodescanner.activity.CaptureActivity",
+    "com.xiaomi.scanner/com.xiaomi.scanner.app.ScanActivity"
+  ]
+}

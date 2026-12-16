@@ -1,0 +1,6 @@
+{
+  "name": "Netease youqian",
+  "components": [
+    "com.netease.moneykeeper/com.netease.moneykeeper.ui.launch.LaunchActivity"
+  ]
+}

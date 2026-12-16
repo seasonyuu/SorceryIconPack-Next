@@ -1,0 +1,6 @@
+{
+  "name": "Battlenet authenticator",
+  "components": [
+    "com.blizzard.bma.cn/com.blizzard.bma.ui.welcome.SplashActivity"
+  ]
+}

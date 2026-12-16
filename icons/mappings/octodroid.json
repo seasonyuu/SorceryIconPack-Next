@@ -1,0 +1,6 @@
+{
+  "name": "Octodroid",
+  "components": [
+    "com.gh4a/com.gh4a.activities.Github4AndroidActivity"
+  ]
+}

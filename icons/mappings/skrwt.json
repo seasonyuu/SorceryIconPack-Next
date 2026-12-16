@@ -1,0 +1,7 @@
+{
+  "name": "Skrwt",
+  "components": [
+    "accky.kreved.skrwt.skrwt/accky.kreved.skrwt.skrwt.LaunchScreenActivity",
+    "accky.kreved.skrwt.skrwt/accky.kreved.skrwt.skrwt.activity.LaunchScreenActivity"
+  ]
+}

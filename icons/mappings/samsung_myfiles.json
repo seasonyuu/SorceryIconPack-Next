@@ -1,0 +1,7 @@
+{
+  "name": "Samsung myfiles",
+  "components": [
+    "com.sec.android.app.myfiles/com.sec.android.app.myfiles.MainActivity",
+    "com.sec.android.app.myfiles/com.sec.android.app.myfiles.common.MainActivity"
+  ]
+}

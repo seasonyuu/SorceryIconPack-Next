@@ -1,0 +1,6 @@
+{
+  "name": "Flower care",
+  "components": [
+    "com.huahuacaocao.flowercare/com.huahuacaocao.flowercare.activitys.login.WelcomeActivity"
+  ]
+}

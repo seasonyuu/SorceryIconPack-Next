@@ -1,0 +1,10 @@
+{
+  "name": "Jd",
+  "components": [
+    "com.jingdong.app.mall/com.androlua.Welcome",
+    "com.jingdong.app.mall/com.jingdong.app.mall.MainActivity",
+    "com.jingdong.app.mall/com.jingdong.app.mall.main.ConnectNetPromptActivity",
+    "com.jingdong.app.mall/com.jingdong.app.mall.main.MainActivity",
+    "com.jingdong.app.mall/com.jingdong.app.mall.preinstall.ConnectNetPromptActivity"
+  ]
+}

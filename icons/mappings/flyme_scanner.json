@@ -1,0 +1,6 @@
+{
+  "name": "Flyme scanner",
+  "components": [
+    "com.meizu.flyme.scanner/com.meizu.flyme.scanner.activity.ScannerActivity"
+  ]
+}

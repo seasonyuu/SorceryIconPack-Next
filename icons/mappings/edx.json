@@ -1,0 +1,6 @@
+{
+  "name": "Edx",
+  "components": [
+    "org.edx.mobile/org.edx.mobile.view.SplashActivity"
+  ]
+}

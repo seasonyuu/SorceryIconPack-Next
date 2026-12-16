@@ -1,0 +1,6 @@
+{
+  "name": "Quizlet",
+  "components": [
+    "com.quizlet.quizletandroid/com.quizlet.quizletandroid.activities.RootActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Quik",
+  "components": [
+    "com.stupeflix.replay/com.stupeflix.replay.features.home.HomeActivity",
+    "com.stupeflix.replay/com.stupeflix.replay.features.home.SplashActivity"
+  ]
+}

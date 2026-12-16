@@ -1,0 +1,21 @@
+{
+  "name": "Messaging",
+  "components": [
+    "com.android.messaging/com.android.messaging.ui.conversationlist.ConversationListActivity",
+    "com.android.mms/com.android.mms.MainUISelection",
+    "com.android.mms/com.android.mms.MultipleActivitiesMain",
+    "com.android.mms/com.android.mms.ui.BootActivity",
+    "com.android.mms/com.android.mms.ui.ConversationComposer",
+    "com.android.mms/com.android.mms.ui.ConversationList",
+    "com.android.mms/com.android.mms.ui.MainLayerTabSwitchActivity",
+    "com.android.mms/com.android.mms.ui.MessageTabActivity",
+    "com.android.mms/com.android.mms.ui.MmsTabActivity",
+    "com.android.mms/com.android.mms.ui.ModeActivity",
+    "com.android.mms/com.android.mms.ui.UiController",
+    "com.android.mms/com.android.mms.ui.ViewControllerActivity",
+    "com.android.mms/com.android.mms.ui.VissageActivity",
+    "com.android.mms/com.yulong.android.contacts.dial.DialActivity",
+    "com.android.mms/com.yulong.android.mms.ui.MmsMainListFormActivity",
+    "com.mms.ics.ext/com.mms.ics.ext.ui.ConversationList"
+  ]
+}

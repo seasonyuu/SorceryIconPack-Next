@@ -1,0 +1,6 @@
+{
+  "name": "Notify clean",
+  "components": [
+    "de.defim.apk.notifyclean/de.defim.apk.notifyclean.Launch0"
+  ]
+}

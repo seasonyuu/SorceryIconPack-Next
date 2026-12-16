@@ -1,0 +1,7 @@
+{
+  "name": "Cyanogenmod audiofx",
+  "components": [
+    "org.cyanogenmod.audiofx/org.cyanogenmod.audiofx.ActivityMusic",
+    "org.cyanogenmod.audiofx/org.cyanogenmod.audiofx.activity.ActivityMusic"
+  ]
+}

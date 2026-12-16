@@ -1,0 +1,6 @@
+{
+  "name": "Ditietong",
+  "components": [
+    "com.tc.cm/com.tc.cm.activity.CMCoverActivity"
+  ]
+}

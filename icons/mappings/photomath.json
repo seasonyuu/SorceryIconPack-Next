@@ -1,0 +1,6 @@
+{
+  "name": "Photomath",
+  "components": [
+    "com.microblink.photomath/com.microblink.photomath.main.MainActivity"
+  ]
+}

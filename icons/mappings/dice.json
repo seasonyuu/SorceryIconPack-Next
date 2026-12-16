@@ -1,0 +1,6 @@
+{
+  "name": "Dice",
+  "components": [
+    "de.topobyte.games.dice/de.topobyte.games.dice.DiceRoller"
+  ]
+}

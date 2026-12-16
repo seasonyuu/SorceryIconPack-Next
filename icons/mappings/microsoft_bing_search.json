@@ -1,0 +1,7 @@
+{
+  "name": "Microsoft bing search",
+  "components": [
+    "com.microsoft.bing/com.microsoft.clients.bing.activities.SplashActivity",
+    "com.microsoft.bing/com.microsoft.clients.bing.app.MainActivity"
+  ]
+}

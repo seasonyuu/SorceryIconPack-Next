@@ -1,0 +1,11 @@
+{
+  "name": "Camera",
+  "components": [
+    "com.android.camera/com.android.camera.Camera",
+    "com.android.camera/com.android.camera.CameraActivity",
+    "com.android.camera/com.android.camera.CameraActivityWraper",
+    "com.android.camera/com.android.camera.CameraLauncher",
+    "com.android.camera2/com.android.camera.CameraLauncher",
+    "com.android.gallery3d/com.android.camera.CameraLauncher"
+  ]
+}

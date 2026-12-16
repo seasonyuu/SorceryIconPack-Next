@@ -1,0 +1,9 @@
+{
+  "name": "Geometric weather",
+  "components": [
+    "wangdaye.com.geometricweather/wangdaye.com.geometricweather.Activity.MainActivity",
+    "wangdaye.com.geometricweather/wangdaye.com.geometricweather.UserInterface.MainActivity",
+    "wangdaye.com.geometricweather/wangdaye.com.geometricweather.ui.activity.MainActivity",
+    "wangdaye.com.geometricweather/wangdaye.com.geometricweather.view.activity.MainActivity"
+  ]
+}

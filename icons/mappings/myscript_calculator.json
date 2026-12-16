@@ -1,0 +1,6 @@
+{
+  "name": "Myscript calculator",
+  "components": [
+    "com.visionobjects.calculator/com.visionobjects.calculator.activity.MainActivity"
+  ]
+}

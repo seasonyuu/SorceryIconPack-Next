@@ -1,0 +1,6 @@
+{
+  "name": "Zedge",
+  "components": [
+    "net.zedge.android/net.zedge.android.Main"
+  ]
+}

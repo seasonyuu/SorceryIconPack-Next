@@ -1,0 +1,16 @@
+{
+  "name": "Game mihoyo bh 3",
+  "components": [
+    "com.miHoYo.bh3.bilibili/com.miHoYo.overridenativeactivity.OverrideNativeActivity",
+    "com.miHoYo.bh3.huawei/com.miHoYo.bh3.huawei.HuaweiACT",
+    "com.miHoYo.bh3.lenovo/com.lenovo.lsf.gamesdk.ui.WelcomeActivity",
+    "com.miHoYo.bh3.mz/com.miHoYo.bh3.mz.meizusdk",
+    "com.miHoYo.bh3.nearme.gamecenter/com.miHoYo.bh3.nearme.gamecenter.OppoSDKUtils",
+    "com.miHoYo.bh3.uc/com.miHoYo.overridenativeactivity.OverrideNativeActivity",
+    "com.miHoYo.bh3.wdj/com.miHoYo.bh3.wdj.Wdjact",
+    "com.miHoYo.bh3.wdj/com.miHoYo.overridenativeactivity.OverrideNativeActivity",
+    "com.miHoYo.bh3rdJP/com.miHoYo.overridenativeactivity.OverrideNativeActivity",
+    "com.miHoYo.enterprise.NGHSoD/com.miHoYo.overridenativeactivity.OverrideNativeActivity",
+    "com.tencent.tmgp.bh3/com.tencent.tmgp.bh3.AgentMain"
+  ]
+}

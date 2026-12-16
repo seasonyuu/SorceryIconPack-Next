@@ -1,0 +1,6 @@
+{
+  "name": "Screen mask",
+  "components": [
+    "cn.mixiaoxiao.myappscreenmask/cn.mixiaoxiao.myappscreenmask.MainActivity"
+  ]
+}

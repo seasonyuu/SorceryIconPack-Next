@@ -1,0 +1,6 @@
+{
+  "name": "Adobe sign manager",
+  "components": [
+    "com.adobe.echosign/com.adobe.echosign.ui.FirstTimeExperienceActivity"
+  ]
+}

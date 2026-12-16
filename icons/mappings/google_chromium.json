@@ -1,0 +1,6 @@
+{
+  "name": "Google chromium",
+  "components": [
+    "org.chromium.chrome/com.google.android.apps.chrome.Main"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Lanrenzhoumo",
+  "components": [
+    "com.lanrenzhoumo.weekend/com.lanrenzhoumo.weekend.SplashActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Ticktick",
+  "components": [
+    "com.ticktick.task/com.ticktick.task.activity.MeTaskActivity"
+  ]
+}

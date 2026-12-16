@@ -1,0 +1,7 @@
+{
+  "name": "Zhiboba",
+  "components": [
+    "android.zhibo8/android.zhibo8.ui.contollers.main.LaunchActivity",
+    "android.zhibo8/com.qihoo.util.StartActivity"
+  ]
+}

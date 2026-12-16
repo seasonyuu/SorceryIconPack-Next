@@ -1,0 +1,8 @@
+{
+  "name": "Douyu",
+  "components": [
+    "air.tv.douyu.android/tv.douyu.view.activity.MainActivity",
+    "air.tv.douyu.android/tv.douyu.view.activity.SplashActivity",
+    "tv.douyu/tv.douyu.control.activity.SplashActivity"
+  ]
+}

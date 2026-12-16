@@ -1,0 +1,6 @@
+{
+  "name": "Hangout dialer",
+  "components": [
+    "com.google.android.apps.hangoutsdialer/com.google.android.apps.hangoutsdialer.app.LaunchActivity"
+  ]
+}

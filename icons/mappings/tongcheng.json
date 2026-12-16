@@ -1,0 +1,6 @@
+{
+  "name": "Tongcheng",
+  "components": [
+    "com.tongcheng.android/com.tongcheng.android.LoadingActivity"
+  ]
+}

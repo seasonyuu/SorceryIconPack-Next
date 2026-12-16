@@ -1,0 +1,6 @@
+{
+  "name": "Ali taobao dianying",
+  "components": [
+    "com.taobao.movie.android/com.taobao.movie.android.app.home.activity.SplashActivity"
+  ]
+}

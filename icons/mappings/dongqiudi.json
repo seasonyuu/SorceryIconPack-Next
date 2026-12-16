@@ -1,0 +1,6 @@
+{
+  "name": "Dongqiudi",
+  "components": [
+    "com.dongqiudi.news/com.dongqiudi.news.BaseSplashActivity"
+  ]
+}

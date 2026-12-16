@@ -1,0 +1,7 @@
+{
+  "name": "Polarr",
+  "components": [
+    "photo.editor.polarr/co.polarr.polarrphotoeditor.EditorActivity",
+    "photo.editor.polarr/photo.editor.polarr.SplashScreen"
+  ]
+}

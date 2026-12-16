@@ -1,0 +1,6 @@
+{
+  "name": "Cuto wallpaper",
+  "components": [
+    "com.sspai.cuto.android/com.sspai.cuto.android.EntryActivity"
+  ]
+}

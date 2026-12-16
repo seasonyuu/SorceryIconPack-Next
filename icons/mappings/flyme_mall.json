@@ -1,0 +1,6 @@
+{
+  "name": "Flyme mall",
+  "components": [
+    "com.meizu.flyme.mall/com.meizu.flyme.mall.modules.home.HomeActivity"
+  ]
+}

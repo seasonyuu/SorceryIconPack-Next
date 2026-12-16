@@ -1,0 +1,6 @@
+{
+  "name": "Google chrome",
+  "components": [
+    "com.android.chrome/com.google.android.apps.chrome.Main"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Ecitic bank",
+  "components": [
+    "com.citiccard.mobilebank/com.citicbank.creditspace.DkkjClient",
+    "com.citiccard.mobilebank/com.dkkj.modules.SplashPage",
+    "com.ecitic.bank.mobile/com.citicbank.newmobilebank.ui.SplashActivity"
+  ]
+}

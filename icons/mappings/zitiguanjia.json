@@ -1,0 +1,7 @@
+{
+  "name": "Zitiguanjia",
+  "components": [
+    "com.xinmei365.font/com.xinmei365.font.activities.LauncherActivity",
+    "com.xinmei365.font/com.xinmei365.font.ui.activity.SplashActivity"
+  ]
+}

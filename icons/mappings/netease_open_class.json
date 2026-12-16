@@ -1,0 +1,6 @@
+{
+  "name": "Netease open class",
+  "components": [
+    "com.netease.vopen/com.netease.vopen.activity.WelcomeActivity"
+  ]
+}

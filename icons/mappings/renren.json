@@ -1,0 +1,6 @@
+{
+  "name": "Renren",
+  "components": [
+    "com.renren.mobile.android/com.renren.mobile.android.ui.WelcomeScreen"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Xinternalsd",
+  "components": [
+    "com.pyler.xinternalsd/com.pyler.xinternalsd.Preferences",
+    "com.pyler.xinternalsd/com.pyler.xinternalsd.Settings"
+  ]
+}

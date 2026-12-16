@@ -1,0 +1,6 @@
+{
+  "name": "Fifth third bank",
+  "components": [
+    "com.clairmail.fth/com.fifththird.mobilebanking.activity.LoginActivity"
+  ]
+}

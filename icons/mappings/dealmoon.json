@@ -1,0 +1,6 @@
+{
+  "name": "Dealmoon",
+  "components": [
+    "com.dealmoon.android/com.north.expressnews.WelcomeActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Microsoft bing keyboard",
+  "components": [
+    "com.bingime.ime/com.bingime.wizard.SetupWizardActivity"
+  ]
+}

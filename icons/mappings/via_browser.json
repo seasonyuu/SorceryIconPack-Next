@@ -1,0 +1,7 @@
+{
+  "name": "Via browser",
+  "components": [
+    "mark.via.gp/mark.via.ui.activity.BrowserActivity",
+    "mark.via/mark.via.ui.activity.BrowserActivity"
+  ]
+}

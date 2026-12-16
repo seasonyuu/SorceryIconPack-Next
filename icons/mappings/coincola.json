@@ -1,0 +1,7 @@
+{
+  "name": "Coincola",
+  "components": [
+    "com.newgo.coincola/com.newgo.coincola.account.start.SplashActivity",
+    "com.newgo.coincola/com.newgo.coincola.ui.account.start.SplashActivity"
+  ]
+}

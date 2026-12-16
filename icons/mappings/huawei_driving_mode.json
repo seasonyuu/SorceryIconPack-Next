@@ -1,0 +1,6 @@
+{
+  "name": "Huawei driving mode",
+  "components": [
+    "com.huawei.vdrive/com.huawei.vdrive.ui.VDriveActivity"
+  ]
+}

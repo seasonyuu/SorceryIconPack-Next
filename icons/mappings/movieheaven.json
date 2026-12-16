@@ -1,0 +1,8 @@
+{
+  "name": "Movieheaven",
+  "components": [
+    "com.dianping.movieheaven/com.dianping.movieheaven.activity.MainActivity",
+    "com.dianping.movieheaven/com.dianping.movieheaven.activity.SplashActivity",
+    "com.dianping.movieheaven/com.qihoo.util.StartActivity"
+  ]
+}

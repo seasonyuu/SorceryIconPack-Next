@@ -1,0 +1,6 @@
+{
+  "name": "Siyue musicassistant",
+  "components": [
+    "obdv.cf.tool.musicassistant/obdv.cf.tool.musicassistant.SplashActivity"
+  ]
+}

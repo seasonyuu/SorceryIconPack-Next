@@ -1,0 +1,24 @@
+{
+  "name": "Game netease onmyoji",
+  "components": [
+    "com.netease.onmyoji.baidu/com.netease.onmyoji.Launcher",
+    "com.netease.onmyoji.bili/com.netease.onmyoji.Launcher",
+    "com.netease.onmyoji.downjoy/com.downjoy.activity.SdkLoadActivity",
+    "com.netease.onmyoji.gh/com.netease.onmyoji.Launcher",
+    "com.netease.onmyoji.huawei/com.netease.onmyoji.Launcher",
+    "com.netease.onmyoji.kaopu.xmw/com.kaopu.splash.splashActivity",
+    "com.netease.onmyoji.lenovo/com.lenovo.lsf.gamesdk.ui.WelcomeActivity",
+    "com.netease.onmyoji.m4399/com.netease.onmyoji.Launcher",
+    "com.netease.onmyoji.mi/com.netease.onmyoji.Launcher",
+    "com.netease.onmyoji.mz/com.netease.onmyoji.Launcher",
+    "com.netease.onmyoji.na/com.netease.onmyoji.Launcher",
+    "com.netease.onmyoji.nearme.gamecenter/com.netease.onmyoji.Launcher",
+    "com.netease.onmyoji.qihoo/com.netease.onmyoji.Launcher",
+    "com.netease.onmyoji.sumsung/com.netease.onmyoji.Launcher",
+    "com.netease.onmyoji.uc/com.netease.onmyoji.Launcher",
+    "com.netease.onmyoji.vivo/com.netease.onmyoji.Launcher",
+    "com.netease.onmyoji.wdj/com.netease.onmyoji.Launcher",
+    "com.netease.onmyoji/com.netease.onmyoji.Launcher",
+    "com.tencent.tmgp.yys.zqb/com.netease.onmyoji.Launcher"
+  ]
+}

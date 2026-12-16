@@ -1,0 +1,6 @@
+{
+  "name": "Microsoft onedrive",
+  "components": [
+    "com.microsoft.skydrive/com.microsoft.skydrive.MainActivity"
+  ]
+}

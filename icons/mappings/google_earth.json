@@ -1,0 +1,7 @@
+{
+  "name": "Google earth",
+  "components": [
+    "com.google.earth/com.google.android.apps.earth.EarthActivity",
+    "com.google.earth/com.google.earth.EarthActivity"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Swiftkey keyboard",
+  "components": [
+    "com.touchtype.swiftkey.beta/com.touchtype.LauncherActivity",
+    "com.touchtype.swiftkey/com.touchtype.LauncherActivity",
+    "com.touchtype.swiftkey/com.touchtype.LauncherActivity-Icon"
+  ]
+}

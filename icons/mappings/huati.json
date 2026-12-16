@@ -1,0 +1,6 @@
+{
+  "name": "Huati",
+  "components": [
+    "com.huati/com.huluxia.ui.base.BBSAppStart"
+  ]
+}

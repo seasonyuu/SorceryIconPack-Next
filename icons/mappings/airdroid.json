@@ -1,0 +1,7 @@
+{
+  "name": "Airdroid",
+  "components": [
+    "com.sand.airdroid/com.sand.airdroid.Splash",
+    "com.sand.airdroid/com.sand.airdroid.ui.splash.SplashActivity_"
+  ]
+}

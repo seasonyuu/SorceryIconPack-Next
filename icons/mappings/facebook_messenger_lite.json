@@ -1,0 +1,6 @@
+{
+  "name": "Facebook messenger lite",
+  "components": [
+    "com.facebook.mlite/com.facebook.mlite.coreui.view.MainActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Cmbchina bank",
+  "components": [
+    "cmb.pb/cmb.pb.ui.PBInitActivity"
+  ]
+}

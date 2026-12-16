@@ -1,0 +1,7 @@
+{
+  "name": "Magnets toolbox",
+  "components": [
+    "com.magnets.toolbox/com.magnets.toolbox.ui.activity.WelcomeActivity",
+    "com.magnets.toolbox/com.qihoo.util.StartActivity"
+  ]
+}

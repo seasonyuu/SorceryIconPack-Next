@@ -1,0 +1,6 @@
+{
+  "name": "Line dict",
+  "components": [
+    "com.naver.android.globaldictcnen/com.naver.android.globaldict.LaunchActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Sesame shortcuts",
+  "components": [
+    "ninja.sesame.app.edge/ninja.sesame.app.edge.activities.MainActivity"
+  ]
+}

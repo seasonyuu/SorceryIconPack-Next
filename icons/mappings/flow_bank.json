@@ -1,0 +1,6 @@
+{
+  "name": "Flow bank",
+  "components": [
+    "com.flowbank.wo/com.flowbank.wo.activity.WelcomeActivity"
+  ]
+}

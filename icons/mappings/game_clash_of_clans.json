@@ -1,0 +1,26 @@
+{
+  "name": "Game clash of clans",
+  "components": [
+    "com.supercell.clashofclans.anzhi/com.supercell.clashofclans.GameAppKunlun",
+    "com.supercell.clashofclans.baidu/com.supercell.clashofclans.GameAppKunlun",
+    "com.supercell.clashofclans.ewan.kaopu/com.supercell.clashofclans.GameAppKunlun",
+    "com.supercell.clashofclans.ewan.kaopu/com.wandoujia.mariosdk.plugin.api.api.SplashActivity",
+    "com.supercell.clashofclans.huawei/com.supercell.clashofclans.GameAppKunlun",
+    "com.supercell.clashofclans.kunlun/com.supercell.clashofclans.GameAppKunlun",
+    "com.supercell.clashofclans.kunluo/com.supercell.clashofclans.GameAppKunlun",
+    "com.supercell.clashofclans.lenovo/com.lenovo.lsf.gamesdk.ui.WelcomeActivity",
+    "com.supercell.clashofclans.mi/com.supercell.clashofclans.mi.GameAppXiaomi",
+    "com.supercell.clashofclans.nearme.gamecenter/com.supercell.clashofclans.GameAppKunlun",
+    "com.supercell.clashofclans.qihoo/com.supercell.clashofclans.GameAppKunlun",
+    "com.supercell.clashofclans.uc/com.supercell.clashofclans.uc.GameApp",
+    "com.supercell.clashofclans.vivo/com.supercell.clashofclans.GameAppKunlun",
+    "com.supercell.clashofclans.wdj/com.downjoy.activity.SdkLoadActivity",
+    "com.supercell.clashofclans.wdj/com.flamingo.sdk.view.WDJSplashActivity",
+    "com.supercell.clashofclans.wdj/com.hjr.sdkkit.framework.channel.plugins.SDKLauncher",
+    "com.supercell.clashofclans.wdj/com.kf.framework.SplashActivity",
+    "com.supercell.clashofclans.wdj/com.supercell.clashofclans.GameAppKunlun",
+    "com.supercell.clashofclans/com.supercell.clashofclans.GameApp",
+    "com.supercell.clashofultrapowa/com.supercell.clashofclans.GameApp",
+    "com.tencent.tmgp.supercell.clashofclans/com.tencent.tmgp.supercell.clashofclans.GameAppTencent"
+  ]
+}

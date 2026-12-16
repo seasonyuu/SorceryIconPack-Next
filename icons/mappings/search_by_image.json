@@ -1,0 +1,7 @@
+{
+  "name": "Search by image",
+  "components": [
+    "rikka.searchbyimage/rikka.searchbyimage.ui.MainActivity",
+    "rikka.searchbyimage2/rikka.searchbyimage.ui.MainActivity"
+  ]
+}

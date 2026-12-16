@@ -1,0 +1,7 @@
+{
+  "name": "Clean master",
+  "components": [
+    "com.cleanmaster.mguard/com.keniu.security.main.MainActivity",
+    "com.cleanmaster.mguard_cn/com.keniu.security.main.MainActivity"
+  ]
+}

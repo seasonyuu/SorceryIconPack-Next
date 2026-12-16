@@ -1,0 +1,6 @@
+{
+  "name": "Huawei camera",
+  "components": [
+    "com.huawei.camera/com.huawei.camera"
+  ]
+}

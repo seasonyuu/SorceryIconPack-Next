@@ -1,0 +1,7 @@
+{
+  "name": "A115",
+  "components": [
+    "com.ylmf.androidclient/com.qihoo.util.StartActivity",
+    "com.ylmf.androidclient/com.ylmf.androidclient.UI.LogActivity"
+  ]
+}

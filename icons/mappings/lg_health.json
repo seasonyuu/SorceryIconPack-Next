@@ -1,0 +1,7 @@
+{
+  "name": "Lg health",
+  "components": [
+    "com.lge.lifetracker/com.lge.lifetracker.MainActivity",
+    "com.lge.lifetracker/com.lge.lifetracker.ui.MainActivity"
+  ]
+}

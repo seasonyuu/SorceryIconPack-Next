@@ -1,0 +1,6 @@
+{
+  "name": "Wordpress",
+  "components": [
+    "org.wordpress.android/org.wordpress.android.ui.WPLaunchActivity"
+  ]
+}

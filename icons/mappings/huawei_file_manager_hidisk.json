@@ -1,0 +1,6 @@
+{
+  "name": "Huawei file manager hidisk",
+  "components": [
+    "com.huawei.hidisk/com.huawei.hidisk.filemanager.FileManager"
+  ]
+}

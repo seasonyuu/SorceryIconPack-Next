@@ -1,0 +1,8 @@
+{
+  "name": "Tencent qq browser",
+  "components": [
+    "com.tencent.mtt.intl/com.tencent.mtt.SplashActivity",
+    "com.tencent.mtt/com.tencent.mtt.MainActivity",
+    "com.tencent.mtt/com.tencent.mtt.SplashActivity"
+  ]
+}

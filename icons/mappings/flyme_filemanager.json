@@ -1,0 +1,8 @@
+{
+  "name": "Flyme filemanager",
+  "components": [
+    "com.meizu.filemanager/com.meizu.flyme.filemanager.activity.FileManagerActivity",
+    "com.meizu.filemanager/com.meizu.flyme.filemanager.activity.HomeActivity",
+    "com.meizu.filemanager/com.meizu.flyme.filemanager.activity.HomeActivityForPad"
+  ]
+}

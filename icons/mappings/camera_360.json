@@ -1,0 +1,8 @@
+{
+  "name": "Camera 360",
+  "components": [
+    "camera360.lite.beauty.selfie.camera/us.pinguo.icecream.camera.CameraActivity",
+    "vStudio.Android.Camera360/vStudio.Android.Camera360.activity.CameraActivity",
+    "vStudio.Android.Camera360/vStudio.Android.Camera360.activity.FirstInitActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Powerful monitor",
+  "components": [
+    "com.glgjing.marvel/com.glgjing.marvel.HomeActivity"
+  ]
+}

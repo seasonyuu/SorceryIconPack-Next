@@ -1,0 +1,6 @@
+{
+  "name": "Team viewer remote control",
+  "components": [
+    "com.teamviewer.teamviewer.market.mobile/com.teamviewer.remotecontrollib.activity.MainActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Citymapper",
+  "components": [
+    "com.citymapper.app.release/com.citymapper.app.MainActivity"
+  ]
+}

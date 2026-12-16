@@ -1,0 +1,7 @@
+{
+  "name": "Kmplayer pro",
+  "components": [
+    "com.kmplayerpro/com.kmplayerpro.activity.SplashActivity",
+    "com.kmplayerpro/com.kmplayerpro.activity.googleAdVerIntro"
+  ]
+}

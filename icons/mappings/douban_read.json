@@ -1,0 +1,6 @@
+{
+  "name": "Douban read",
+  "components": [
+    "com.douban.book.reader/com.douban.book.reader.activity.WelcomeActivity_"
+  ]
+}

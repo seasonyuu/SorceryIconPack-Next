@@ -1,0 +1,6 @@
+{
+  "name": "Flyme weather",
+  "components": [
+    "com.meizu.flyme.weather/com.meizu.flyme.weather.WeatherMainActivity"
+  ]
+}

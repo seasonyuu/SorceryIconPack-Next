@@ -1,0 +1,6 @@
+{
+  "name": "Card news",
+  "components": [
+    "com.xio.cardnews/com.xio.cardnews.activity.MainActivity"
+  ]
+}

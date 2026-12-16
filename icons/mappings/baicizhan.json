@@ -1,0 +1,6 @@
+{
+  "name": "Baicizhan",
+  "components": [
+    "com.jiongji.andriod.card/com.baicizhan.main.activity.LoadingPageActivity"
+  ]
+}

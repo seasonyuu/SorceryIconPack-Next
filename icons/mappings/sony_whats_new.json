@@ -1,0 +1,6 @@
+{
+  "name": "Sony whats new",
+  "components": [
+    "com.sonymobile.entrance/com.sonymobile.entrance.EntranceActivity"
+  ]
+}

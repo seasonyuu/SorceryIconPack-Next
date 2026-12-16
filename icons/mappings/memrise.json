@@ -1,0 +1,6 @@
+{
+  "name": "Memrise",
+  "components": [
+    "com.memrise.android.memrisecompanion/com.memrise.android.memrisecompanion.ui.activity.LauncherActivity"
+  ]
+}

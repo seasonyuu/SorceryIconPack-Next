@@ -1,0 +1,6 @@
+{
+  "name": "Adobe color",
+  "components": [
+    "com.adobe.creativeapps.colorapp/com.adobe.switchToCapture.GatherSubAppsEOLActivity"
+  ]
+}

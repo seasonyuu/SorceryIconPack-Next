@@ -1,0 +1,7 @@
+{
+  "name": "Fenqile",
+  "components": [
+    "com.fenqile.fenqile/com.fenqile.ui.home.HomeActivity",
+    "com.fenqile.fenqile/com.fenqile.ui.splash.SplashActivity"
+  ]
+}

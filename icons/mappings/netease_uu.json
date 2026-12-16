@@ -1,0 +1,6 @@
+{
+  "name": "Netease uu",
+  "components": [
+    "com.netease.uu/com.netease.uu.activity.SplashScreenActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Gewala movie",
+  "components": [
+    "com.gewara/com.gewara.main.CoverActivity",
+    "com.gewara/com.qihoo.util.StartActivity"
+  ]
+}

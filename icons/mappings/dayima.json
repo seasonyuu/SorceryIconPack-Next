@@ -1,0 +1,6 @@
+{
+  "name": "Dayima",
+  "components": [
+    "com.yoloho.dayima/com.yoloho.dayima.activity.core.Launcher"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Jikexueyuan",
+  "components": [
+    "com.jikexueyuan.geekacademy/com.jikexueyuan.geekacademy.ui.activity.ActivitySplash"
+  ]
+}

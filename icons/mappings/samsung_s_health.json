@@ -1,0 +1,8 @@
+{
+  "name": "Samsung s health",
+  "components": [
+    "com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity",
+    "com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity",
+    "com.sec.android.app.shealth/com.sec.android.app.shealth.SplashScreenActivity"
+  ]
+}

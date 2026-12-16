@@ -1,0 +1,6 @@
+{
+  "name": "Bilibili live",
+  "components": [
+    "com.bilibili.bilibililive/com.bilibili.bilibililive.splash.SplashActivity"
+  ]
+}

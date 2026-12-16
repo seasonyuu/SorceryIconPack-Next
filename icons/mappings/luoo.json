@@ -1,0 +1,7 @@
+{
+  "name": "Luoo",
+  "components": [
+    "net.luoo.LuooFM/net.luoo.LuooFM.activity.common.SplashActivity",
+    "net.luoo.LuooFM/net.luoo.LuooFM.ui.SplashActivity"
+  ]
+}

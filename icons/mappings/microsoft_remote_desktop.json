@@ -1,0 +1,7 @@
+{
+  "name": "Microsoft remote desktop",
+  "components": [
+    "com.microsoft.rdc.android.beta/com.microsoft.rdc.ui.activities.HomeActivity",
+    "com.microsoft.rdc.android/com.microsoft.rdc.ui.activities.HomeActivity"
+  ]
+}

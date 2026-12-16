@@ -1,0 +1,7 @@
+{
+  "name": "Google snapseed",
+  "components": [
+    "com.niksoftware.snapseed/com.google.android.apps.snapseed.MainActivity",
+    "com.niksoftware.snapseed/com.google.android.apps.snapseed.WelcomeScreenActivity"
+  ]
+}

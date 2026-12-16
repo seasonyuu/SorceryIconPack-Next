@@ -1,0 +1,6 @@
+{
+  "name": "Baidu browser",
+  "components": [
+    "com.baidu.browser.apps/com.baidu.browser.framework.BdBrowserActivity"
+  ]
+}

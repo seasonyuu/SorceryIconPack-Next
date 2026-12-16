@@ -1,0 +1,6 @@
+{
+  "name": "Boss zhipin",
+  "components": [
+    "com.hpbr.bosszhipin/com.hpbr.bosszhipin.module.launcher.WelcomeActivity"
+  ]
+}

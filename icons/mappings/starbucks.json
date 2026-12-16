@@ -1,0 +1,7 @@
+{
+  "name": "Starbucks",
+  "components": [
+    "com.starbucks.cn/com.fs.starbucks.activity.StartActivity",
+    "com.starbucks.cn/com.starbucks.cn.ui.StartActivity"
+  ]
+}

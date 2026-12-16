@@ -1,0 +1,6 @@
+{
+  "name": "Himail",
+  "components": [
+    "cn.jadenine.himail/com.jadenine.email.ui.Welcome"
+  ]
+}

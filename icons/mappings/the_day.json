@@ -1,0 +1,6 @@
+{
+  "name": "The day",
+  "components": [
+    "bos.consoar.countdown/bos.consoar.countdown.ui.MainActivity"
+  ]
+}

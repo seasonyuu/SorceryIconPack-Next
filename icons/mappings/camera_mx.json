@@ -1,0 +1,6 @@
+{
+  "name": "Camera mx",
+  "components": [
+    "com.magix.camera_mx/com.magix.android.cameramx.main.LaunchingActivity"
+  ]
+}

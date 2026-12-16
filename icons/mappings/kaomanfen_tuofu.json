@@ -1,0 +1,6 @@
+{
+  "name": "Kaomanfen tuofu",
+  "components": [
+    "com.kaomanfen.kaotuofu/com.kaomanfen.kaotuofu.AppStartActivity"
+  ]
+}

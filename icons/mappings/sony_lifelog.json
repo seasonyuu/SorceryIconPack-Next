@@ -1,0 +1,6 @@
+{
+  "name": "Sony lifelog",
+  "components": [
+    "com.sonymobile.lifelog/com.sonymobile.lifelog.login.StartActivity"
+  ]
+}

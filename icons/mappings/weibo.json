@@ -1,0 +1,10 @@
+{
+  "name": "Weibo",
+  "components": [
+    "com.sina.weibo/com.sina.weibo.SplashActivity",
+    "com.sina.weibo/com.weico.international.activity.LogoActivity",
+    "com.sina.weibolite/com.sina.weibo.SplashActivity",
+    "com.weico.international/com.qihoo.util.StartActivity",
+    "com.weico.international/com.weico.international.activity.LogoActivity"
+  ]
+}

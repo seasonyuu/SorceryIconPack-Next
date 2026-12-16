@@ -1,0 +1,6 @@
+{
+  "name": "Castbox audiobook",
+  "components": [
+    "fm.castbox.audiobook.radio.podcast/fm.castbox.audio.radio.podcast.ui.main.MainActivity"
+  ]
+}

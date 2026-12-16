@@ -1,0 +1,6 @@
+{
+  "name": "Fetion",
+  "components": [
+    "cn.com.fetion/cn.com.fetion.activity.LaunchActivity"
+  ]
+}

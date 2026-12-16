@@ -1,0 +1,6 @@
+{
+  "name": "A3dmark",
+  "components": [
+    "com.futuremark.dmandroid.application/com.futuremark.dmandroid.application.activity.MainActivity"
+  ]
+}

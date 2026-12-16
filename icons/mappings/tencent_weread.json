@@ -1,0 +1,7 @@
+{
+  "name": "Tencent weread",
+  "components": [
+    "com.tencent.weread/com.tencent.weread.LauncherActivity",
+    "com.tencent.weread/com.tencent.weread.presenter.LauncherActivity"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Microsoft office onenote",
+  "components": [
+    "com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMLauncherActivity",
+    "com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity"
+  ]
+}

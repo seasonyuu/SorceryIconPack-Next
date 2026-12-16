@@ -1,0 +1,8 @@
+{
+  "name": "Ccb bank",
+  "components": [
+    "com.chinamworld.main/com.ccb.mbs.main.StartActivity",
+    "com.chinamworld.main/com.ccb.start.CcbSplashActivity",
+    "com.chinamworld.main/com.ccb.start.StartActivity"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Qiyu browser",
+  "components": [
+    "com.ruanmei.qiyubrowser/com.ruanmei.qiyubrowser.SplashActivity"
+  ]
+}

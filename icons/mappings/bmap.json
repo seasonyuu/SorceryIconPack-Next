@@ -1,0 +1,6 @@
+{
+  "name": "Bmap",
+  "components": [
+    "me.gfuil.bmap/me.gfuil.bmap.activity.MainActivity"
+  ]
+}
