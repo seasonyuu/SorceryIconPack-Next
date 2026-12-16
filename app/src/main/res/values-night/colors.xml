@@ -1,0 +1,5 @@
+<resources>
+    <color name="surface">#111A17</color>
+    <color name="accent">#82E4C4</color>
+    <color name="selected">#1A4738</color>
+</resources>
