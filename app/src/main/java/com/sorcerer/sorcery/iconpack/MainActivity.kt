@@ -52,7 +52,6 @@ class MainActivity : AppCompatActivity() {
     private fun dp(value: Int) = (resources.displayMetrics.density * value).toInt()
 
     override fun onCreate(state: Bundle?) {
-        AppCompatDelegate.setDefaultNightMode(prefs.getInt("mode", AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM))
         super.onCreate(state)
         ui = ActivityMainBinding.inflate(layoutInflater)
         setContentView(ui.root)

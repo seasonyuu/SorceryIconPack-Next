@@ -8,6 +8,7 @@ Keep them distinct in explicit intents and launcher mappings.
 See [the manifest](src/main/AndroidManifest.xml) for exported entry points.
 The Kotlin sources live in the [application package](src/main/java/com/sorcerer/sorcery/iconpack).
 
+- SorceryApplication restores the saved night mode before AppCompat attaches activity contexts.
 - MainActivity handles browsing, settings, icon previews and launcher picker results.
 - IconModel loads the repository on Dispatchers.IO.
 - IconRepository owns component matching, search and tabs.
