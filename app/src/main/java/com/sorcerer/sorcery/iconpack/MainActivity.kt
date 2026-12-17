@@ -233,10 +233,7 @@ class MainActivity : AppCompatActivity() {
                         .joinToString("\n\n") { getString(it) })
                     .setPositiveButton(R.string.close, null).show()
                 R.id.nav_feedback -> openLink("$PROJECT/issues/new/choose")
-                R.id.nav_about -> AlertDialog.Builder(this).setTitle(getString(R.string.app_name))
-                    .setMessage("${BuildConfig.VERSION_NAME}\nSorcererXW · SeasonYuu · GPL v2")
-                    .setPositiveButton(R.string.source) { _, _ -> openLink(PROJECT) }
-                    .setNegativeButton(R.string.close, null).show()
+                R.id.nav_about -> AboutDialog().show(supportFragmentManager, "about")
             }
             true
         }

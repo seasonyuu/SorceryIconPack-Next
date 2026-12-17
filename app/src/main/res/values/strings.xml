@@ -34,7 +34,20 @@
     <string name="about">About</string>
     <string name="help">Choose Sorcery Icons Next in the icon settings of a compatible launcher.</string>
     <string name="feedback">Report an issue</string>
-    <string name="source">Project and contributors</string>
+    <string name="about_slogan">Bring Material Design to your screen</string>
+    <plurals name="about_version">
+        <item quantity="one">Version %1$s · %2$d icon</item>
+        <item quantity="other">Version %1$s · %2$d icons</item>
+    </plurals>
+    <string name="about_next_credits">Next contributors</string>
+    <string name="about_next_names" translatable="false">SeasonYuu</string>
+    <string name="about_credits">Original contributors</string>
+    <string name="about_names" translatable="false">翟宅宅Jack · Tarrant Yan · nako liu</string>
+    <string name="about_author" translatable="false"><u>SorcererXW</u></string>
+    <string name="about_next_project">GitHub repository</string>
+    <string name="about_original_project">Original project on GitHub</string>
+    <string name="about_next_copyright" translatable="false">© 2026 SeasonYuu · GPL v2</string>
+    <string name="about_copyright" translatable="false">© 2016–2017 SorcererXW · GPL v2</string>
     <string name="no_browser">No app can open this link.</string>
     <string name="alternate">Manual picker icon</string>
     <string name="close">Close</string>

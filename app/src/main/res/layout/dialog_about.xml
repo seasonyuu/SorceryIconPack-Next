@@ -1,0 +1,49 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center_horizontal"
+        android:paddingLeft="24dp" android:paddingRight="24dp"
+        android:paddingTop="24dp" android:paddingBottom="8dp">
+        <ImageView android:layout_width="64dp" android:layout_height="64dp"
+            android:src="@mipmap/ic_launcher" android:contentDescription="@null"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:gravity="center" android:fontFamily="serif"
+            android:textStyle="bold" android:textSize="23sp" android:textColor="@color/primary_text"
+            android:text="@string/app_name"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:gravity="center" android:textSize="15sp"
+            android:text="@string/about_slogan"/>
+        <TextView android:id="@+id/version" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:gravity="center"
+            android:layout_marginTop="6dp" android:textSize="13sp"/>
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:layout_marginTop="16dp" android:background="?android:attr/listDivider"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:textSize="13sp" android:text="@string/about_next_credits"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:textSize="14sp" android:gravity="center"
+            android:lineSpacingExtra="2dp" android:textColor="@color/primary_text" android:text="@string/about_next_names"/>
+        <Button android:id="@+id/nextProject" style="@style/Widget.AppCompat.Button.Borderless.Colored"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textAllCaps="false" android:text="@string/about_next_project"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:gravity="center" android:textSize="12sp"
+            android:text="@string/about_next_copyright"/>
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:layout_marginTop="16dp" android:background="?android:attr/listDivider"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:textSize="13sp" android:text="@string/about_credits"/>
+        <Button android:id="@+id/author" style="@style/Widget.AppCompat.Button.Borderless.Colored"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textAllCaps="false" android:text="@string/about_author"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="14sp" android:gravity="center"
+            android:textColor="@color/primary_text" android:text="@string/about_names"/>
+        <Button android:id="@+id/originalProject" style="@style/Widget.AppCompat.Button.Borderless.Colored"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textAllCaps="false" android:text="@string/about_original_project"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:gravity="center" android:textSize="12sp"
+            android:text="@string/about_copyright"/>
+    </LinearLayout>
+</ScrollView>

@@ -33,7 +33,14 @@
     <string name="about">关于</string>
     <string name="help">请在支持第三方图标包的桌面设置中选择 Sorcery Icons Next。</string>
     <string name="feedback">问题反馈</string>
-    <string name="source">项目与贡献者</string>
+    <string name="about_slogan">让质感美化你的屏幕</string>
+    <plurals name="about_version">
+        <item quantity="other">版本 %1$s · %2$d 个图标</item>
+    </plurals>
+    <string name="about_next_credits">Next 版贡献者</string>
+    <string name="about_next_project">GitHub 仓库</string>
+    <string name="about_original_project">原版 GitHub 仓库</string>
+    <string name="about_credits">原版贡献者</string>
     <string name="no_browser">没有可打开此链接的应用。</string>
     <string name="alternate">可手动选择的图标</string>
     <string name="close">关闭</string>

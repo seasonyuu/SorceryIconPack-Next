@@ -12,6 +12,8 @@ The Kotlin sources live in the [application package](src/main/java/com/sorcerer/
   mode before activities attach. On API 31+, persist per-app night mode through
   UiModeManager so the system can theme the next starting window.
 - MainActivity handles browsing, icon previews and launcher picker results.
+- AboutDialog shows the visible catalog count and separate Next and original credits.
+  Keep each GitHub repository link in its own credits section and only Close in the footer.
 - SettingsActivity opens from the drawer and picker. Keep it private and refresh both
   catalog and search labels when MainActivity resumes after settings changes.
 - TabLayoutMediator links Material tabs to ViewPager2. CatalogPages saves each grid's
