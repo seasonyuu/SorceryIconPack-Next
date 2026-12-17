@@ -19,7 +19,7 @@
 ./gradlew -q iconReport
 ```
 
-调试包位于 `app/build/outputs/apk/debug/app-debug.apk`。本地生成的 Release 包默认未签名。仓库中的 `app/release/app-release.apk` 为原版迁移样本，请勿当作 Next 分发。
+调试包位于 `app/build/outputs/apk/debug/app-debug.apk`。按[签名指南](docs/RELEASE.md)配置本地密钥后，Debug 和 Release 自动使用相同签名。无配置时 Debug 使用默认调试签名，Release 未签名。仓库中的 `app/release/app-release.apk` 为原版迁移样本，请勿当作 Next 分发。
 
 新增图标只需提交同名 PNG 和 JSON。请先看[贡献指南](CONTRIBUTING.md)。
 

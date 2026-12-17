@@ -65,7 +65,7 @@ git status -sb
 ./gradlew :app:testDebugUnitTest
 ./gradlew :app:lintDebug
 ./gradlew :app:assembleDebug
-./gradlew clean build
+./gradlew -PsignRelease=false clean build
 python3 tools/verify-apk.py app/build/outputs/apk/debug/app-debug.apk
 python3 tools/verify-apk.py app/build/outputs/apk/release/app-release-unsigned.apk
 python3 tools/check-guides.py
@@ -145,7 +145,8 @@ Do not restore historical endpoints, telemetry or TLS bypasses.
 Never automatically submit a user's installed package list.
 The request UI lets the user preview and manually copy selected entries.
 Prefer package visibility queries limited to launcher activities.
-Production signing belongs to the protected release environment.
+Local Debug and Release share the configured certificate. Keep Debug builds private.
+Sign distributed builds in the protected release environment.
 Follow the [release guide](docs/RELEASE.md) and require human publication.
 
 ## Documentation maintenance

@@ -49,3 +49,11 @@ Install the debug APK on a disposable emulator, then run
 Check search by alias and package, installed filtering, drawer actions and copy preview.
 Check an external launcher separately when modifying apply behavior.
 See [release acceptance](../docs/RELEASE.md) before distributing an APK.
+
+## Signing
+
+Both variants automatically share the configured local key outside Git.
+Use `-PsignRelease=false` for unsigned release checks. GitHub Actions builds unsigned
+release APKs by default. Keep signed debug APKs private. Never initialize a new
+production identity for testing. Use a temporary `SORCERY_SIGNING_DIR` for
+[signing tests](../docs/RELEASE.md) and verify the APK certificate with apksigner.
