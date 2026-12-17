@@ -1,0 +1,22 @@
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_splash_tree">
+    <target android:name="trunk" android:animation="@animator/splash_trunk"/>
+    <target android:name="crown_bottom" android:animation="@animator/splash_crown_bottom"/>
+    <target android:name="crown_middle" android:animation="@animator/splash_crown_middle"/>
+    <target android:name="crown_top" android:animation="@animator/splash_crown_top"/>
+    <target android:name="lights_center" android:animation="@animator/splash_lights_center"/>
+    <target android:name="center_0" android:animation="@animator/splash_fade_center"/>
+    <target android:name="center_1" android:animation="@animator/splash_fade_center"/>
+    <target android:name="lights_inner_left" android:animation="@animator/splash_lights_inner_left"/>
+    <target android:name="inner_left_0" android:animation="@animator/splash_fade_inner_left"/>
+    <target android:name="inner_left_1" android:animation="@animator/splash_fade_inner_left"/>
+    <target android:name="lights_inner_right" android:animation="@animator/splash_lights_inner_right"/>
+    <target android:name="inner_right_0" android:animation="@animator/splash_fade_inner_right"/>
+    <target android:name="inner_right_1" android:animation="@animator/splash_fade_inner_right"/>
+    <target android:name="lights_outer_left" android:animation="@animator/splash_lights_outer_left"/>
+    <target android:name="outer_left_0" android:animation="@animator/splash_fade_outer_left"/>
+    <target android:name="outer_left_1" android:animation="@animator/splash_fade_outer_left"/>
+    <target android:name="lights_outer_right" android:animation="@animator/splash_lights_outer_right"/>
+    <target android:name="outer_right_0" android:animation="@animator/splash_fade_outer_right"/>
+    <target android:name="outer_right_1" android:animation="@animator/splash_fade_outer_right"/>
+</animated-vector>
