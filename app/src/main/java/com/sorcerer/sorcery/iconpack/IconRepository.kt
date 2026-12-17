@@ -54,6 +54,13 @@ class IconRepository(
     private val installedIds = installed.mapNotNull { byComponent[it.component]?.id }.toSet()
     val categories = icons.map { it.category }.filter(String::isNotEmpty).distinct().sorted()
 
+    // An app can already have artwork even when its launcher activity has changed.
+    // Keep exact component matching for launcher support and mapping corrections.
+    private val mappedPackages by lazy { byComponent.keys.mapTo(hashSetOf()) { it.substringBefore('/') } }
+    fun hasArtwork(app: LaunchEntry) = app.pkg in mappedPackages
+    val requestable by lazy { installed.filter { it.component !in byComponent } }
+    val missingArtwork by lazy { installed.filterNot(::hasArtwork) }
+
     fun gridItems(tab: String): List<GridItem> = when (tab) {
         "all" -> sections
         "installed" -> icons.filter { it.id in installedIds }

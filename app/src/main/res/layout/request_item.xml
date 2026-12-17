@@ -1,0 +1,20 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:gravity="center_vertical" android:paddingStart="8dp" android:paddingEnd="8dp"
+    android:paddingTop="8dp" android:paddingBottom="8dp"
+    android:background="?attr/selectableItemBackground" android:importantForAccessibility="no">
+    <ImageView android:id="@+id/icon" android:contentDescription="@null"
+        android:layout_width="56dp" android:layout_height="56dp"/>
+    <LinearLayout android:layout_width="0dp" android:layout_weight="1"
+        android:layout_height="wrap_content" android:layout_marginStart="12dp"
+        android:importantForAccessibility="noHideDescendants" android:orientation="vertical">
+        <TextView android:id="@+id/label" android:textSize="16sp" android:textColor="@color/primary_text"
+            android:maxLines="2" android:ellipsize="end"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/detail" android:textSize="12sp" android:textColor="@color/secondary_text"
+            android:singleLine="true" android:ellipsize="middle"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <CheckBox android:id="@+id/check" android:theme="@style/RequestMenuTheme"
+        android:layout_width="wrap_content" android:layout_height="48dp"/>
+</LinearLayout>

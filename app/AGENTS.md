@@ -55,6 +55,9 @@ python3 tools/verify-apk.py app/build/outputs/apk/debug/app-debug.apk
 Install the debug APK on a disposable emulator, then run
 `tools/test-picker.sh emulator-5554` with the actual serial.
 Check search by alias and package, installed filtering and copy preview.
+On Request icons, toggle the unmatched filter and rotate after selecting apps.
+The default filter excludes every mapped package, including unmatched launcher aliases.
+In the full list, only unmapped components are selectable. Hidden entries must never reach the preview.
 Scroll All to a section boundary, swipe to Installed, then tap a distant tab.
 Return to All and check that the same row is visible. Repeat after a theme change.
 Scroll the grid in both directions. Only tabs should remain below the status bar

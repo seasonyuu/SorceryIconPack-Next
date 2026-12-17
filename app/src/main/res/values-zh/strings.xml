@@ -53,4 +53,7 @@
     <string name="search_hint">搜索图标…</string>
     <string name="exit_search">退出搜索</string>
     <string name="clear_search">清空搜索</string>
+    <string name="unmatched_only">仅显示未适配图标</string>
+    <string name="supported_app">已适配</string>
+    <string name="unmapped_entry">已有图标 · 启动入口未适配</string>
 </resources>

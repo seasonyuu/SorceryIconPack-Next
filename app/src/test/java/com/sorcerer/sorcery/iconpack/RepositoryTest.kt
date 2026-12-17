@@ -36,6 +36,28 @@ class RepositoryTest {
         assertEquals(listOf(tg), catalog.searchAll("电报"))
     }
 
+    @Test fun requestableExcludesMappedComponentsButKeepsUnmatchedAliases() {
+        val alias = LaunchEntry("Alternative", tg.components.single().substringBefore('/') + "/org.example.Alias")
+        val catalog = IconRepository(listOf(tg), emptySet(), repo.installed + alias, arrayOf("telegram_x"))
+        assertEquals(listOf(alias), catalog.requestable)
+        assertEquals(2, catalog.installed.size)
+        assertTrue(repo.requestable.isEmpty())
+    }
+
+    @Test fun missingArtworkFiltersByExactPackageAcrossTheWholeList() {
+        val prefix = tg.components.single().substringBefore('/')
+        val unknown = List(80) { LaunchEntry("Telegram", "$prefix.extra$it/org.example.Main") }
+        val alias = LaunchEntry("New launcher", "$prefix/org.example.New")
+        val entries = unknown.take(60) + alias + unknown.drop(60)
+        val catalog = IconRepository(listOf(tg), emptySet(), entries, arrayOf("telegram_x"))
+
+        assertEquals(unknown, catalog.missingArtwork)
+        assertTrue(catalog.hasArtwork(alias))
+        assertTrue(alias in catalog.requestable)
+        assertTrue(catalog.gridItems("installed").isEmpty())
+        assertTrue(repo.missingArtwork.isEmpty())
+    }
+
     @Test fun tabsAndMatching() {
         assertEquals(listOf(tg), repo.gridItems("installed"))
         assertEquals(listOf(tg), repo.gridItems("chat"))

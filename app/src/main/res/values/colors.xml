@@ -9,4 +9,5 @@
     <color name="secondary_text">#727272</color>
     <color name="drawer_overlay">#00FFFFFF</color>
     <color name="search_card">#FFFFFF</color>
+    <color name="request_accent">#009688</color>
 </resources>
