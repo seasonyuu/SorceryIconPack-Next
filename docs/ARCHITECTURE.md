@@ -13,6 +13,7 @@ icons/{png,mappings,special,releases}
 - 桌面读取 XML、raw 和 assets 中的 appfilter 及 drawable 清单。日历组件与普通映射可共存，日期按 1 到 31 匹配。
 - IconModel 在 IO 调度器上解析索引和系统可见的 launcher activity。IconRepository 负责组件匹配及搜索，MainActivity 使用 TabLayoutMediator 同步分类标签和 ViewPager2。CatalogPages 为每个分类绑定独立的 RecyclerView，按分类 ID 保存网格位置。搜索结果使用独立列表。第三方选图时返回位图、资源 URI 与资源 ID。
 - 「已安装」优先匹配完整启动组件。若组件未命中，仅当该包名的所有映射都指向同一图标时才展示该图标。同一图标只显示一次。按已安装应用名搜索时仍要求组件精确匹配。
+- 主页侧栏和第三方选图页通过应用内的 SettingsActivity 打开设置。切换外观或语言后停留在设置页，返回时主页同步更新分类网格和搜索结果中的图标名称。
 - IconRequestActivity 默认排除已有图标映射的包名。显示全部时，精确匹配的组件不可选，同包未匹配的启动入口仍可申请。重新筛选会移除隐藏项的勾选。用户从勾选项构造本地文本，自行复制。外部浏览器负责访问本仓库。
 - app 的 namespace 保留 com.sorcerer.sorcery.iconpack，以便沿用原有类名。设备安装身份为 io.github.seasonyuu.sorceryiconpack。静态快捷方式、主题信息和自身映射必须与之相符。
 - legacy 保存旧版实现，不参与编译。历史 APK 只用于显式导入，普通构建不读取 APK。

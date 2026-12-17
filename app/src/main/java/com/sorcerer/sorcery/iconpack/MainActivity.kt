@@ -11,10 +11,8 @@ import androidx.activity.addCallback
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
-import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.content.ContextCompat
 import androidx.core.graphics.ColorUtils
-import androidx.core.os.LocaleListCompat
 import androidx.core.view.GravityCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowCompat
@@ -30,7 +28,6 @@ import androidx.recyclerview.widget.GridLayoutManager
 import com.google.android.material.tabs.TabLayoutMediator
 import com.sorcerer.sorcery.iconpack.databinding.ActivityHomeBinding
 import com.sorcerer.sorcery.iconpack.databinding.ActivityMainBinding
-import com.sorcerer.sorcery.iconpack.databinding.DialogSettingsBinding
 import com.sorcerer.sorcery.iconpack.databinding.IconCellBinding
 import kotlinx.coroutines.launch
 
@@ -53,7 +50,8 @@ class MainActivity : AppCompatActivity() {
             intent.action in setOf("org.adw.launcher.icons.ACTION_PICK_ICON",
                 "com.phonemetra.turbo.launcher.icons.ACTION_PICK_ICON")
     }
-    private fun icons() = Icons({ prefs.getBoolean("labels", true) }, ::select)
+    private var showLabels = true
+    private fun icons() = Icons({ showLabels }, ::select)
     private val results = icons()
     private var pages: CatalogPages? = null
     private var gridPadding = Rect()
@@ -245,38 +243,16 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun settings() {
-        val options = DialogSettingsBinding.inflate(layoutInflater)
-        options.labels.isChecked = prefs.getBoolean("labels", true)
-        options.labels.setOnCheckedChangeListener { _, checked ->
-            prefs.edit().putBoolean("labels", checked).apply()
+        startActivity(Intent(this, SettingsActivity::class.java))
+    }
+
+    override fun onResume() {
+        super.onResume()
+        val labels = prefs.getBoolean("labels", true)
+        if (labels != showLabels) {
+            showLabels = labels
             pages?.refreshLabels()
             results.notifyItemRangeChanged(0, results.itemCount)
         }
-        val settings = AlertDialog.Builder(this).setTitle(R.string.settings).setView(options.root)
-            .setPositiveButton(R.string.close, null).show()
-        options.appearance.setOnClickListener { appearance(settings) }
-        options.language.setOnClickListener { language(settings) }
-    }
-
-    private fun appearance(settings: AlertDialog) {
-        val app = application as SorceryApplication
-        val modes = intArrayOf(AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM,
-            AppCompatDelegate.MODE_NIGHT_NO, AppCompatDelegate.MODE_NIGHT_YES)
-        AlertDialog.Builder(this).setTitle(R.string.theme)
-            .setSingleChoiceItems(arrayOf(getString(R.string.system), getString(R.string.light), getString(R.string.dark)),
-                modes.indexOf(app.appearance)) { dialog, i ->
-                dialog.dismiss()
-                settings.dismiss()
-                app.changeAppearance(modes[i])
-            }.show()
-    }
-
-    private fun language(settings: AlertDialog) {
-        AlertDialog.Builder(this).setTitle(R.string.language)
-            .setItems(arrayOf(getString(R.string.system), "English", "中文")) { dialog, i ->
-                dialog.dismiss()
-                settings.dismiss()
-                AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(listOf("", "en", "zh")[i]))
-            }.show()
     }
 }

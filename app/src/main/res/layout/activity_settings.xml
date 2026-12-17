@@ -1,0 +1,37 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <View android:id="@+id/statusBar" android:background="@color/status_bar"
+        android:layout_width="match_parent" android:layout_height="0dp"/>
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar" android:background="@color/header"
+        android:elevation="4dp" android:minHeight="56dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        app:navigationIcon="@drawable/nav_back" app:navigationContentDescription="@string/back"
+        app:title="@string/settings" app:titleTextColor="@android:color/white"/>
+    <ScrollView android:id="@+id/body" android:clipToPadding="false"
+        android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingTop="8dp">
+            <LinearLayout android:id="@+id/appearance" style="@style/SettingsRow"
+                android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/theme" android:textSize="16sp" android:textColor="@color/primary_text"/>
+                <TextView android:id="@+id/appearanceValue" android:layout_marginTop="4dp"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textSize="14sp" android:textColor="?android:attr/textColorSecondary"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/language" style="@style/SettingsRow"
+                android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/language" android:textSize="16sp" android:textColor="@color/primary_text"/>
+                <TextView android:id="@+id/languageValue" android:layout_marginTop="4dp"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textSize="14sp" android:textColor="?android:attr/textColorSecondary"/>
+            </LinearLayout>
+            <androidx.appcompat.widget.SwitchCompat android:id="@+id/labels" style="@style/SettingsRow"
+                android:text="@string/labels" android:textSize="16sp" android:textColor="@color/primary_text"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

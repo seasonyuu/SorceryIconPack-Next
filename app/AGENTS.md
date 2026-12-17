@@ -11,7 +11,9 @@ The Kotlin sources live in the [application package](src/main/java/com/sorcerer/
 - SorceryApplication owns appearance settings. Before API 31, restore AppCompat night
   mode before activities attach. On API 31+, persist per-app night mode through
   UiModeManager so the system can theme the next starting window.
-- MainActivity handles browsing, settings, icon previews and launcher picker results.
+- MainActivity handles browsing, icon previews and launcher picker results.
+- SettingsActivity opens from the drawer and picker. Keep it private and refresh both
+  catalog and search labels when MainActivity resumes after settings changes.
 - TabLayoutMediator links Material tabs to ViewPager2. CatalogPages saves each grid's
   scroll position by category ID. Icons binds both catalog and search cells.
 - IconPreview animates the tapped icon and its visible label in the catalog or search.
@@ -94,8 +96,8 @@ shortcut and external picker as well.
 1. On a disposable emulator with the system in light mode, choose Dark in the app.
 2. Force-stop the app and launch it again. Confirm the dark theme survived.
 3. Select Follow system. The menu icon and drawer labels must be dark on light
-   backgrounds immediately. Check that the settings dialog closed and that
-   logcat has no new WindowLeaked errors.
+   backgrounds immediately. Keep Settings open after selection. Return to the grid
+   and check logcat for WindowLeaked errors.
 4. Repeat with the system dark and the app initially set to Light.
 
 ## Signing
