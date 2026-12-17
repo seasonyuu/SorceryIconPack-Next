@@ -66,8 +66,32 @@ class RepositoryTest {
         assertEquals(unknown, catalog.missingArtwork)
         assertTrue(catalog.hasArtwork(alias))
         assertTrue(alias in catalog.requestable)
-        assertTrue(catalog.gridItems("installed").isEmpty())
+        assertEquals(listOf(tg), catalog.gridItems("installed"))
+        assertTrue(catalog.searchAll(alias.name).isEmpty())
+        assertNull(catalog.byComponent[alias.component])
         assertTrue(repo.missingArtwork.isEmpty())
+    }
+
+    @Test fun installedFallsBackOnceForMultipleComponentsSharingOneIcon() {
+        val pkg = repo.installed.single().pkg
+        val icon = tg.copy(components = tg.components + "$pkg/org.example.Old")
+        val entries = listOf(LaunchEntry("New", "$pkg/org.example.New"), LaunchEntry("Alias", "$pkg/org.example.Alias"))
+        val catalog = IconRepository(listOf(icon), emptySet(), entries, emptyArray())
+        assertEquals(listOf(icon), catalog.gridItems("installed"))
+        assertEquals(entries, catalog.requestable)
+    }
+
+    @Test fun ambiguousPackageRequiresAnExactComponentEvenWithMultipleAliases() {
+        val pkg = repo.installed.single().pkg
+        val other = alt.copy(components = listOf("$pkg/org.example.Other", "$pkg/org.example.Old"))
+        val alias = LaunchEntry("Alias", "$pkg/org.example.Alias")
+        fun catalog(entries: List<LaunchEntry>) =
+            IconRepository(listOf(tg, other), emptySet(), entries, emptyArray())
+
+        val unmatched = catalog(listOf(alias))
+        assertTrue(unmatched.gridItems("installed").isEmpty())
+        assertTrue(unmatched.hasArtwork(alias))
+        assertEquals(listOf(tg), catalog(repo.installed + alias).gridItems("installed"))
     }
 
     @Test fun tabsAndMatching() {
