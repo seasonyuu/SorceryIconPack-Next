@@ -6,7 +6,6 @@ import android.graphics.Rect
 import android.net.Uri
 import android.os.Bundle
 import android.view.View
-import android.widget.ImageView
 import android.widget.Toast
 import androidx.activity.addCallback
 import androidx.activity.enableEdgeToEdge
@@ -32,6 +31,7 @@ import com.google.android.material.tabs.TabLayoutMediator
 import com.sorcerer.sorcery.iconpack.databinding.ActivityHomeBinding
 import com.sorcerer.sorcery.iconpack.databinding.ActivityMainBinding
 import com.sorcerer.sorcery.iconpack.databinding.DialogSettingsBinding
+import com.sorcerer.sorcery.iconpack.databinding.IconCellBinding
 import kotlinx.coroutines.launch
 
 const val PROJECT = "https://github.com/seasonyuu/SorceryIconPack-Next"
@@ -173,24 +173,25 @@ class MainActivity : AppCompatActivity() {
         }.attach()
     }
 
-    private fun select(icon: Icon) {
+    private var preview: IconPreview? = null
+
+    override fun onDestroy() {
+        preview?.dismiss()
+        super.onDestroy()
+    }
+
+    private fun select(icon: Icon, source: IconCellBinding) {
         if (picker) {
             val bitmap = BitmapFactory.decodeResource(resources, icon.resource)
             setResult(RESULT_OK, Intent().setData(Uri.parse("android.resource://$packageName/${icon.resource}"))
                 .putExtra("icon", bitmap)
                 .putExtra(Intent.EXTRA_SHORTCUT_ICON_RESOURCE, icon.resource))
             finish()
-        } else {
-            val packages = icon.components.map { it.substringBefore('/') }.distinct()
-            val image = ImageView(this).apply {
-                setImageResource(icon.resource)
-                adjustViewBounds = true
-                maxHeight = dp(160)
-                setPadding(0, dp(16), 0, dp(16))
+        } else if (preview == null) {
+            preview = IconPreview(this, icon, source).apply {
+                setOnDismissListener { preview = null }
+                show()
             }
-            AlertDialog.Builder(this).setTitle(icon.name)
-                .setMessage(icon.id + "\n" + packages.joinToString("\n").ifEmpty { getString(R.string.alternate) })
-                .setView(image).setPositiveButton(R.string.close, null).show()
         }
     }
 

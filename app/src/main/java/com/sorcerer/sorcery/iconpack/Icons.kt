@@ -11,7 +11,7 @@ import com.sorcerer.sorcery.iconpack.databinding.IconHeadingBinding
 
 internal class Icons(
     private val showNames: () -> Boolean,
-    private val select: (Icon) -> Unit
+    private val select: (Icon, IconCellBinding) -> Unit
 ) : RecyclerView.Adapter<RecyclerView.ViewHolder>() {
     private class IconHolder(val cell: IconCellBinding) : RecyclerView.ViewHolder(cell.root)
     private class HeadingHolder(val title: TextView) : RecyclerView.ViewHolder(title) {
@@ -39,11 +39,13 @@ internal class Icons(
         }
         val icon = items[position] as Icon
         with((holder as IconHolder).cell) {
+            image.alpha = 1f
+            label.alpha = 1f
             image.setImageResource(icon.resource)
             label.isVisible = showNames()
             label.text = icon.name
             root.contentDescription = icon.name
-            root.setOnClickListener { select(icon) }
+            root.setOnClickListener { select(icon, holder.cell) }
         }
     }
 }

@@ -14,6 +14,9 @@ The Kotlin sources live in the [application package](src/main/java/com/sorcerer/
 - MainActivity handles browsing, settings, icon previews and launcher picker results.
 - TabLayoutMediator links Material tabs to ViewPager2. CatalogPages saves each grid's
   scroll position by category ID. Icons binds both catalog and search cells.
+- IconPreview animates the tapped icon and its visible label in the catalog or search.
+  Fade in non-shared text during the second half of entry. Keep picker results immediate.
+  Check Back during entry, outside taps and Close with animations slowed.
 - IconModel loads the repository on Dispatchers.IO.
 - IconRepository owns component matching, search and tabs.
 - SearchPanel animates the title card into a global search surface. Keep its result list separate from the browsing grid and lock the drawer while searching.

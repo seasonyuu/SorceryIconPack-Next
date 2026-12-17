@@ -1,0 +1,29 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:padding="24dp">
+    <LinearLayout android:id="@+id/panel"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="center" android:orientation="vertical"
+        android:background="@drawable/preview_panel" android:clickable="true" android:focusable="false"
+        android:importantForAccessibility="no" android:paddingTop="24dp">
+        <ScrollView android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:gravity="center_horizontal"
+                android:paddingStart="24dp" android:paddingEnd="24dp">
+                <ImageView android:id="@+id/image" android:contentDescription="@null"
+                    android:layout_width="128dp" android:layout_height="128dp"/>
+                <TextView android:id="@+id/name" android:layout_marginTop="16dp"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center" android:textSize="22sp" android:fontFamily="sans-serif-medium"
+                    android:textColor="@color/primary_text"/>
+                <TextView android:id="@+id/details" android:layout_marginTop="8dp"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center" android:textSize="14sp" android:textColor="@color/secondary_text"/>
+            </LinearLayout>
+        </ScrollView>
+        <Button android:id="@+id/close" style="@style/Widget.AppCompat.Button.Borderless.Colored"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="end" android:layout_margin="12dp" android:text="@string/close"/>
+    </LinearLayout>
+</FrameLayout>
