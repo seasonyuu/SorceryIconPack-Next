@@ -126,6 +126,16 @@ Check the worktree and avoid mixing unrelated changes.
 Create focused branches under codex/ when working as an agent.
 Separate artwork imports, infrastructure, runtime behavior and documentation.
 Use explicit paths for staging. Inspect the staged diff before committing.
+Follow the [commit conventions](CONTRIBUTING.md#提交规范). Use a Chinese
+Conventional Commit subject with an optional module scope.
+Use `git commit --signoff` for the configured committer. Keep Git author and
+committer settings intact. For each agent-run commit, identify the agent
+actually executing the commit from its current runtime. Pass its documented
+or user-provided identity via `--trailer "Co-authored-by: Name <email>"`.
+Never default to a particular agent, infer identity from history, or invent
+an address. Ask if no reliable identity is available. Preserve existing
+credits on amend and check `git log -1 --format=%B` for missing or duplicate trailers.
+
 Use the [PR template](.github/pull_request_template.md).
 Use gh CLI and specify the target repository explicitly.
 

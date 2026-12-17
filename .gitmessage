@@ -1,0 +1,5 @@
+
+# 类型(范围): 中文摘要，例如 fix(app): 修复搜索后选错图标的问题
+# 空一行后可写原因、影响和验证结果。具体规范见 CONTRIBUTING.md。
+# 用 git commit -s 添加当前提交者的 Signed-off-by。
+# Agent 执行提交时用 --trailer 追加自身的 Co-authored-by，勿复用其他 Agent 的身份。
