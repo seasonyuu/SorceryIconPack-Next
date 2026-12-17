@@ -1,0 +1,10 @@
+{
+  "name": "ChatGPT",
+  "components": [
+    "com.openai.chatgpt/com.openai.chatgpt.MainActivity"
+  ],
+  "aliases": [
+    "OpenAI",
+    "Chat GPT"
+  ]
+}
