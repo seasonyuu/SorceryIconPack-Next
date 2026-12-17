@@ -30,7 +30,7 @@
 ## 维护文档
 
 - [项目架构](docs/ARCHITECTURE.md) · [迁移记录](docs/MIGRATION.md)
-- [图标设计](docs/ICON_GUIDELINES.md) · [图标适配](docs/CONTRIBUTING_ICONS.md)
+- [界面与图标设计规范](DESIGN.md) · [图标设计](docs/ICON_GUIDELINES.md) · [图标适配](docs/CONTRIBUTING_ICONS.md)
 - [发布流程](docs/RELEASE.md) · [AI 开发指南](AGENTS.md)
 
 感谢 [SorcererXW 和原项目贡献者](https://github.com/sorcererxw/SorceryIconPack)。保留原项目的 [GPL v2 许可](LICENSE) 和作品署名。
