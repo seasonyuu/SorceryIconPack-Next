@@ -11,10 +11,13 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 import org.json.JSONArray
 
+sealed interface GridItem
+data class SectionHeading(val title: String) : GridItem
+
 data class Icon(
     val id: String, val name: String, val resource: Int,
     val components: List<String>, val aliases: List<String>, val category: String
-) {
+) : GridItem {
     private val searchable = (listOf(id, name, category) + aliases + components).joinToString("\n")
     fun matches(query: String) = searchable.contains(query.trim(), ignoreCase = true)
 }
@@ -26,7 +29,27 @@ data class LaunchEntry(val name: String, val component: String) {
     val pkg get() = component.substringBefore('/')
 }
 
-class IconRepository(val icons: List<Icon>, val recent: Set<String>, val installed: List<LaunchEntry>) {
+class IconRepository(
+    val icons: List<Icon>, val recent: Set<String>, val installed: List<LaunchEntry>,
+    sectionOrder: Array<String>
+) {
+    // Use the same generated section markers and order as launcher pickers.
+    private val sections: List<GridItem> = icons.associateBy { it.id }.let { byId ->
+        sectionOrder.map { entry ->
+            if (entry.startsWith("**")) SectionHeading(entry.removeSurrounding("**"))
+            else byId.getValue(entry)
+        }
+    }
+
+    fun searchAll(query: String): List<Icon> {
+        if (query.isBlank()) return emptyList()
+        val text = query.trim()
+        val installedMatches = installed.asSequence()
+            .filter { it.name.contains(text, ignoreCase = true) }
+            .mapNotNull { byComponent[it.component] }
+        return (icons.asSequence().filter { it.matches(text) } + installedMatches).distinctBy { it.id }.toList()
+    }
+
     val byComponent = icons.flatMap { icon -> icon.components.map { it to icon } }.toMap()
     private val installedIds = installed.mapNotNull { byComponent[it.component]?.id }.toSet()
     val categories = icons.map { it.category }.filter(String::isNotEmpty).distinct().sorted()
@@ -40,9 +63,29 @@ class IconRepository(val icons: List<Icon>, val recent: Set<String>, val install
         }
     }
 
+    fun gridItems(tab: String): List<GridItem> = when (tab) {
+        "all" -> sections
+        "installed" -> icons.filter { it.id in installedIds }
+        "new" -> icons.filter { it.id in recent }
+        else -> icons.filter { it.category == tab }
+    }
+
     companion object {
-        private val groups = setOf("ali", "baidu", "netease", "google", "microsoft", "samsung",
-            "sony", "tencent", "xiaomi", "flyme", "oneplus", "huawei", "game")
+        val categoryLabels = mapOf(
+            "ali" to R.string.tab_ali,
+            "baidu" to R.string.tab_baidu,
+            "flyme" to R.string.tab_flyme,
+            "game" to R.string.tab_game,
+            "google" to R.string.tab_google,
+            "huawei" to R.string.tab_huawei,
+            "microsoft" to R.string.tab_microsoft,
+            "netease" to R.string.tab_netease,
+            "oneplus" to R.string.tab_oneplus,
+            "samsung" to R.string.tab_samsung,
+            "sony" to R.string.tab_sony,
+            "tencent" to R.string.tab_tencent,
+            "xiaomi" to R.string.tab_xiaomi
+        )
 
         fun load(context: Context): IconRepository {
             val rows = JSONArray(context.assets.open("icons.json").bufferedReader().use { it.readText() })
@@ -55,7 +98,7 @@ class IconRepository(val icons: List<Icon>, val recent: Set<String>, val install
                 }
                 val res = context.resources.getIdentifier(id, "drawable", context.packageName)
                 check(res != 0) { "Missing drawable $id" }
-                val group = groups.firstOrNull { id.startsWith(it + "_") }.orEmpty()
+                val group = id.substringBefore('_', "").takeIf { it in categoryLabels }.orEmpty()
                 Icon(id, row.getString("name"), res, strings("components"), strings("aliases"),
                     row.optString("category", group))
             }
@@ -65,7 +108,8 @@ class IconRepository(val icons: List<Icon>, val recent: Set<String>, val install
                 val a = it.activityInfo
                 LaunchEntry(it.loadLabel(pm).toString(), "${a.packageName}/${a.name}")
             }.distinctBy { it.component }.sortedBy { it.name.lowercase() }
-            return IconRepository(icons, context.resources.getStringArray(R.array.icon_pack_new).toSet(), installed)
+            return IconRepository(icons, context.resources.getStringArray(R.array.icon_pack_new).toSet(),
+                installed, context.resources.getStringArray(R.array.icon_pack))
         }
     }
 }
