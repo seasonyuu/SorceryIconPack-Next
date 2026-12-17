@@ -16,6 +16,7 @@ import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.content.ContextCompat
 import androidx.core.graphics.ColorUtils
 import androidx.core.os.LocaleListCompat
+import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.core.view.GravityCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowCompat
@@ -61,6 +62,7 @@ class MainActivity : AppCompatActivity() {
     private fun dp(value: Int) = (resources.displayMetrics.density * value).toInt()
 
     override fun onCreate(state: Bundle?) {
+        installSplashScreen()
         super.onCreate(state)
         enableEdgeToEdge()
         val home = ActivityHomeBinding.inflate(layoutInflater)
