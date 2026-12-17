@@ -1,0 +1,23 @@
+<objectAnimator xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="500" android:interpolator="@android:anim/linear_interpolator">
+    <propertyValuesHolder android:propertyName="scaleX" android:valueType="floatType">
+        <keyframe android:fraction="0" android:value="0"/>
+        <keyframe android:fraction="0.34" android:value="0"/>
+        <keyframe android:fraction="0.62" android:value="1.02" android:interpolator="@android:anim/decelerate_interpolator"/>
+        <keyframe android:fraction="0.8" android:value="0.99" android:interpolator="@android:anim/decelerate_interpolator"/>
+        <keyframe android:fraction="1" android:value="1" android:interpolator="@android:anim/decelerate_interpolator"/>
+    </propertyValuesHolder>
+    <propertyValuesHolder android:propertyName="scaleY" android:valueType="floatType">
+        <keyframe android:fraction="0" android:value="0"/>
+        <keyframe android:fraction="0.34" android:value="0"/>
+        <keyframe android:fraction="0.62" android:value="1.04" android:interpolator="@android:anim/decelerate_interpolator"/>
+        <keyframe android:fraction="0.8" android:value="0.99" android:interpolator="@android:anim/decelerate_interpolator"/>
+        <keyframe android:fraction="1" android:value="1" android:interpolator="@android:anim/decelerate_interpolator"/>
+    </propertyValuesHolder>
+    <propertyValuesHolder android:propertyName="translateY" android:valueType="floatType">
+        <keyframe android:fraction="0" android:value="31"/>
+        <keyframe android:fraction="0.34" android:value="31"/>
+        <keyframe android:fraction="0.62" android:value="0" android:interpolator="@android:anim/decelerate_interpolator"/>
+        <keyframe android:fraction="1" android:value="0"/>
+    </propertyValuesHolder>
+</objectAnimator>

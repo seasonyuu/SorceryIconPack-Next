@@ -2,29 +2,31 @@ package com.sorcerer.sorcery.iconpack
 
 import android.content.Intent
 import android.graphics.BitmapFactory
+import android.graphics.Rect
 import android.net.Uri
 import android.os.Bundle
-import android.view.Gravity
-import android.view.LayoutInflater
-import android.view.ViewGroup
-import android.widget.ImageView
-import android.widget.TextView
+import android.view.View
 import android.widget.Toast
+import androidx.activity.addCallback
+import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
-import androidx.appcompat.app.AppCompatDelegate
-import androidx.appcompat.widget.PopupMenu
-import androidx.core.os.LocaleListCompat
+import androidx.core.content.ContextCompat
+import androidx.core.graphics.ColorUtils
+import androidx.core.view.GravityCompat
 import androidx.core.view.ViewCompat
+import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.isVisible
-import androidx.core.widget.doAfterTextChanged
+import androidx.core.view.updateLayoutParams
+import androidx.drawerlayout.widget.DrawerLayout
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import androidx.recyclerview.widget.GridLayoutManager
-import androidx.recyclerview.widget.RecyclerView
+import com.google.android.material.tabs.TabLayoutMediator
+import com.sorcerer.sorcery.iconpack.databinding.ActivityHomeBinding
 import com.sorcerer.sorcery.iconpack.databinding.ActivityMainBinding
 import com.sorcerer.sorcery.iconpack.databinding.IconCellBinding
 import kotlinx.coroutines.launch
@@ -48,146 +50,206 @@ class MainActivity : AppCompatActivity() {
             intent.action in setOf("org.adw.launcher.icons.ACTION_PICK_ICON",
                 "com.phonemetra.turbo.launcher.icons.ACTION_PICK_ICON")
     }
-    private val adapter = Icons()
+    private var showLabels = true
+    private fun icons() = Icons({ showLabels }, ::select)
+    private val results = icons()
+    private var pages: CatalogPages? = null
+    private var gridPadding = Rect()
+    private lateinit var search: SearchPanel
     private fun dp(value: Int) = (resources.displayMetrics.density * value).toInt()
 
     override fun onCreate(state: Bundle?) {
-        AppCompatDelegate.setDefaultNightMode(prefs.getInt("mode", AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM))
         super.onCreate(state)
-        ui = ActivityMainBinding.inflate(layoutInflater)
-        setContentView(ui.root)
-        ViewCompat.setOnApplyWindowInsetsListener(ui.root) { view, insets ->
-            val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars() or
-                WindowInsetsCompat.Type.displayCutout() or WindowInsetsCompat.Type.ime())
-            view.setPadding(bars.left, 0, bars.right, bars.bottom)
-            ui.header.setPadding(0, bars.top, 0, 0)
-            insets
-        }
-        if (picker) ui.title.setText(R.string.picker)
-        ui.applyPack.isVisible = !picker
-        ui.applyPack.setOnClickListener { chooseLauncher() }
-        ui.more.setOnClickListener { menu() }
-        ui.grid.layoutManager = GridLayoutManager(this, (resources.configuration.screenWidthDp / 85).coerceAtLeast(3))
-        ui.grid.adapter = adapter
-        ui.search.doAfterTextChanged { refresh() }
+        enableEdgeToEdge()
+        val home = ActivityHomeBinding.inflate(layoutInflater)
+        ui = home.content
+        setContentView(home.root)
+        val onSearchProgress = setupEdgeToEdge(home)
+        if (state == null) showTreeIntro(home.root)
+        setupNavigation(home)
+        val columns = (resources.configuration.screenWidthDp / 85).coerceAtLeast(3)
+        ui.search.results.layoutManager = GridLayoutManager(this, columns)
+        ui.search.results.adapter = results
+        val back = onBackPressedDispatcher.addCallback(this, enabled = false) { search.show(false) }
+        search = SearchPanel(ui, WindowCompat.getInsetsController(window, home.root),
+            onModeChanged = { open ->
+                back.isEnabled = open
+                if (open) pages?.stopScrolling()
+                if (!picker) home.root.setDrawerLockMode(
+                    if (open) DrawerLayout.LOCK_MODE_LOCKED_CLOSED else DrawerLayout.LOCK_MODE_UNLOCKED
+                )
+            },
+            onProgress = onSearchProgress,
+            onQuery = ::refreshSearch
+        )
+        if (state?.getBoolean("searchActive") == true) search.show(true, animate = false)
         lifecycleScope.launch {
             repeatOnLifecycle(Lifecycle.State.STARTED) {
                 model.catalog.collect { result ->
                     result?.onSuccess { catalog ->
-                        if (ui.tabs.childCount == 0) tabs(catalog)
-                        refresh()
-                    }?.onFailure { ui.status.setText(R.string.failed) }
+                        if (pages == null) setupTabs(catalog, columns)
+                        refreshSearch()
+                    }?.onFailure {
+                        ui.status.setText(R.string.failed)
+                        refreshSearch()
+                    }
                 }
             }
         }
     }
 
-    private fun tabs(catalog: IconRepository) {
-        val labels = linkedMapOf("all" to getString(R.string.all), "installed" to getString(R.string.installed),
-            "new" to getString(R.string.recent))
-        catalog.categories.forEach { labels[it] = it.replaceFirstChar(Char::uppercase) }
-        labels.forEach { (key, label) ->
-            val tab = TextView(this).apply {
-                text = label
-                tag = key
-                gravity = Gravity.CENTER
-                isFocusable = true
-                setPadding(dp(17), 0, dp(17), 0)
-                setBackgroundResource(R.drawable.chip)
-                setOnClickListener { model.tab = key; refresh() }
+    override fun onSaveInstanceState(outState: Bundle) {
+        outState.putBoolean("searchActive", search.active)
+        super.onSaveInstanceState(outState)
+    }
+
+    private fun refreshSearch() {
+        val query = ui.search.query.text.toString()
+        val catalog = model.catalog.value
+        val matches = catalog?.getOrNull()?.searchAll(query).orEmpty()
+        ui.search.message.isVisible = query.isNotBlank() && matches.isEmpty()
+        ui.search.message.setText(when {
+            catalog == null -> R.string.loading
+            catalog.isFailure -> R.string.failed
+            else -> R.string.no_match
+        })
+        if (matches != results.items) {
+            results.items = matches
+            results.notifyDataSetChanged()
+            ui.search.results.scrollToPosition(0)
+            if (matches.isNotEmpty()) {
+                ui.search.results.alpha = 0f
+                ui.search.results.animate().alpha(1f).setDuration(160).start()
             }
-            ui.tabs.addView(tab, ViewGroup.LayoutParams.WRAP_CONTENT, dp(44))
         }
     }
 
-    private fun refresh() {
-        val catalog = model.catalog.value?.getOrNull() ?: return
-        for (i in 0 until ui.tabs.childCount) {
-            val tab = ui.tabs.getChildAt(i)
-            tab.isSelected = tab.tag == model.tab
+    private fun setupEdgeToEdge(home: ActivityHomeBinding): (Float) -> Unit {
+        val controller = WindowCompat.getInsetsController(window, home.root)
+        val status = ContextCompat.getColor(this, R.color.status_bar)
+        val searchStatus = ContextCompat.getColor(this, R.color.search_status_bar)
+        val artwork = home.navigation.getHeaderView(0)
+        controller.isAppearanceLightStatusBars = false
+        ViewCompat.setOnApplyWindowInsetsListener(home.root) { _, insets ->
+            val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout())
+            val bottom = maxOf(bars.bottom, insets.getInsets(WindowInsetsCompat.Type.ime()).bottom)
+            if (ui.statusBar.layoutParams.height != bars.top) ui.statusBar.updateLayoutParams { height = bars.top }
+            ui.header.setPadding(bars.left, 0, bars.right, 0)
+            ui.search.controls.setPadding(bars.left, 0, bars.right, 0)
+            ui.tabStrip.setPadding(bars.left, 0, bars.right, 0)
+            // Draw behind the gesture handle, but not behind navigation buttons.
+            val buttons = insets.getInsets(WindowInsetsCompat.Type.tappableElement()).bottom
+            // The grid moves with the app bar, so reserve fixed controls outside it.
+            val fixedBottom = if (buttons > 0 || bottom > bars.bottom) bottom else 0
+            ui.root.setPadding(0, 0, 0, fixedBottom)
+            gridPadding = Rect(dp(8) + bars.left, 0, dp(8) + bars.right, bottom - fixedBottom)
+            pages?.setPadding(gridPadding)
+            ui.search.body.setPadding(bars.left, 0, bars.right, bottom - fixedBottom)
+            home.navigation.setPadding(bars.left, 0, bars.right, bars.bottom)
+            artwork.minimumHeight = bars.top + dp(80)
+            WindowInsetsCompat.CONSUMED
         }
-        val list = catalog.search(ui.search.text.toString(), model.tab)
-        ui.count.text = getString(R.string.count, list.size)
-        ui.status.isVisible = list.isEmpty()
-        ui.status.setText(R.string.no_match)
-        if (list != adapter.items) {
-            adapter.items = list
-            adapter.notifyDataSetChanged()
-            ui.grid.scrollToPosition(0)
+        // The toolbar and pinned tabs share the same status bar. Only search changes it.
+        return { progress ->
+            ui.statusBar.setBackgroundColor(ColorUtils.blendARGB(status, searchStatus, progress))
         }
     }
 
-    private fun select(icon: Icon) {
+    private fun setupTabs(catalog: IconRepository, columns: Int) {
+        val keys = catalog.tabKeys
+        ui.status.isVisible = false
+        pages = CatalogPages(keys, catalog, columns, ::icons).also { it.setPadding(gridPadding) }
+        ui.pager.adapter = pages
+        TabLayoutMediator(ui.tabStrip, ui.pager) { tab, position ->
+            tab.text = when (val key = keys[position]) {
+                "new" -> getString(R.string.recent)
+                "installed" -> getString(R.string.installed)
+                "all" -> getString(R.string.all)
+                else -> IconRepository.categoryLabels[key]?.let { getString(it) }
+                    ?: key.replace('_', ' ').replaceFirstChar(Char::uppercase)
+            }
+        }.attach()
+    }
+
+    private var preview: IconPreview? = null
+
+    override fun onDestroy() {
+        preview?.dismiss()
+        super.onDestroy()
+    }
+
+    private fun select(icon: Icon, source: IconCellBinding) {
         if (picker) {
             val bitmap = BitmapFactory.decodeResource(resources, icon.resource)
             setResult(RESULT_OK, Intent().setData(Uri.parse("android.resource://$packageName/${icon.resource}"))
                 .putExtra("icon", bitmap)
                 .putExtra(Intent.EXTRA_SHORTCUT_ICON_RESOURCE, icon.resource))
             finish()
-        } else {
-            val packages = icon.components.map { it.substringBefore('/') }.distinct()
-            val image = ImageView(this).apply {
-                setImageResource(icon.resource)
-                adjustViewBounds = true
-                maxHeight = dp(160)
-                setPadding(0, dp(16), 0, dp(16))
+        } else if (preview == null) {
+            preview = IconPreview(this, icon, source).apply {
+                setOnDismissListener { preview = null }
+                show()
             }
-            AlertDialog.Builder(this).setTitle(icon.name)
-                .setMessage(icon.id + "\n" + packages.joinToString("\n").ifEmpty { getString(R.string.alternate) })
-                .setView(image).setPositiveButton(R.string.close, null).show()
         }
     }
 
-    private fun menu() {
-        val popup = PopupMenu(this, ui.more)
-        fun item(title: Int, action: () -> Unit) = popup.menu.add(title).setOnMenuItemClickListener { action(); true }
-        if (!picker) item(R.string.request) { startActivity(Intent(this, IconRequestActivity::class.java)) }
-        item(R.string.theme) {
-            val modes = intArrayOf(-1, 1, 2)
-            AlertDialog.Builder(this).setTitle(R.string.theme)
-                .setSingleChoiceItems(arrayOf(getString(R.string.system), getString(R.string.light), getString(R.string.dark)),
-                    modes.indexOf(prefs.getInt("mode", -1))) { dialog, i ->
-                    dialog.dismiss()
-                    prefs.edit().putInt("mode", modes[i]).apply()
-                    AppCompatDelegate.setDefaultNightMode(modes[i])
-                }.show()
+    private fun setupNavigation(home: ActivityHomeBinding) {
+        val drawer = home.root
+        val navigation = home.navigation
+        ui.more.isVisible = picker
+        if (picker) {
+            drawer.setDrawerLockMode(DrawerLayout.LOCK_MODE_LOCKED_CLOSED)
+            ui.title.setText(R.string.picker)
+            ui.openMenu.setImageResource(R.drawable.nav_close)
+            ui.openMenu.contentDescription = getString(R.string.close)
+            ui.openMenu.setOnClickListener { finish() }
+            ui.more.setOnClickListener { settings() }
+            return
         }
-        item(R.string.language) {
-            AlertDialog.Builder(this).setTitle(R.string.language)
-                .setItems(arrayOf(getString(R.string.system), "English", "中文")) { _, i ->
-                    AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(listOf("", "en", "zh")[i]))
-                }.show()
+
+        drawer.setDrawerTitle(GravityCompat.START, getString(R.string.app_name))
+        ui.openMenu.setOnClickListener { drawer.openDrawer(navigation) }
+        val back = onBackPressedDispatcher.addCallback(this, enabled = false) {
+            drawer.closeDrawer(navigation)
         }
-        item(R.string.labels) {
-            prefs.edit().putBoolean("labels", !prefs.getBoolean("labels", true)).apply()
-            adapter.notifyDataSetChanged()
-        }.apply { isCheckable = true; isChecked = prefs.getBoolean("labels", true) }
-        item(R.string.feedback) { openLink("$PROJECT/issues/new/choose") }
-        item(R.string.about) {
-            AlertDialog.Builder(this).setTitle(getString(R.string.app_name) + " " + BuildConfig.VERSION_NAME)
-                .setMessage(getString(R.string.help) + "\n\nSorcererXW · SeasonYuu · GPL v2")
-                .setPositiveButton(R.string.source) { _, _ -> openLink(PROJECT) }
-                .setNegativeButton(R.string.close, null).show()
+        drawer.addDrawerListener(object : DrawerLayout.SimpleDrawerListener() {
+            override fun onDrawerOpened(drawerView: View) {
+                back.isEnabled = true
+                WindowCompat.getInsetsController(window, drawer).hide(WindowInsetsCompat.Type.ime())
+            }
+
+            override fun onDrawerClosed(drawerView: View) {
+                back.isEnabled = false
+            }
+        })
+        navigation.setNavigationItemSelectedListener { item ->
+            drawer.closeDrawer(navigation)
+            when (item.itemId) {
+                R.id.nav_apply -> chooseLauncher()
+                R.id.nav_request -> startActivity(Intent(this, IconRequestActivity::class.java))
+                R.id.nav_settings -> settings()
+                R.id.nav_help -> AlertDialog.Builder(this).setTitle(R.string.help_title)
+                    .setMessage(listOf(R.string.help, R.string.help_picker, R.string.help_request)
+                        .joinToString("\n\n") { getString(it) })
+                    .setPositiveButton(R.string.close, null).show()
+                R.id.nav_feedback -> openLink("$PROJECT/issues/new/choose")
+                R.id.nav_about -> AboutDialog().show(supportFragmentManager, "about")
+            }
+            true
         }
-        popup.show()
     }
 
-    private class Holder(val cell: IconCellBinding) : RecyclerView.ViewHolder(cell.root)
-    private inner class Icons : RecyclerView.Adapter<Holder>() {
-        var items = emptyList<Icon>()
-        override fun getItemCount() = items.size
-        override fun onCreateViewHolder(parent: ViewGroup, type: Int) =
-            Holder(IconCellBinding.inflate(LayoutInflater.from(parent.context), parent, false))
+    private fun settings() {
+        startActivity(Intent(this, SettingsActivity::class.java))
+    }
 
-        override fun onBindViewHolder(holder: Holder, position: Int) {
-            val icon = items[position]
-            with(holder.cell) {
-                image.setImageResource(icon.resource)
-                label.isVisible = prefs.getBoolean("labels", true)
-                label.text = icon.name
-                root.contentDescription = icon.name
-                root.setOnClickListener { select(icon) }
-            }
+    override fun onResume() {
+        super.onResume()
+        val labels = prefs.getBoolean("labels", true)
+        if (labels != showLabels) {
+            showLabels = labels
+            pages?.refreshLabels()
+            results.notifyItemRangeChanged(0, results.itemCount)
         }
     }
 }

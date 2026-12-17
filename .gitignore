@@ -27,3 +27,4 @@ app/src/main/jniLibs/
 *.p12
 *.idsig
 .kotlin/
+signing.properties

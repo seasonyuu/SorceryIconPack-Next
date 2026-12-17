@@ -1,5 +1,13 @@
 <resources>
-    <color name="surface">#FAFCFB</color>
-    <color name="accent">#10644E</color>
-    <color name="selected">#C9F4E3</color>
+    <color name="header">#25B364</color>
+    <color name="status_bar">#1F9855</color>
+    <color name="search_status_bar">#757575</color>
+    <color name="surface">#F5F5F5</color>
+    <color name="accent">#6D4C41</color>
+    <color name="tab_text">#C3E4C5</color>
+    <color name="primary_text">#212121</color>
+    <color name="secondary_text">#727272</color>
+    <color name="drawer_overlay">#00FFFFFF</color>
+    <color name="search_card">#FFFFFF</color>
+    <color name="request_accent">#009688</color>
 </resources>

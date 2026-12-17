@@ -1,0 +1,8 @@
+<resources>
+    <!-- Keep the mandatory system starting window blank until our first frame. -->
+    <style name="AppTheme.Starting" parent="AppTheme">
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowSplashScreenBackground">@color/surface</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+    </style>
+</resources>

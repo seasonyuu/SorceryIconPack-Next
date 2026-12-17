@@ -1,0 +1,36 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:visibility="gone" android:clickable="true" android:focusable="true">
+    <FrameLayout android:id="@+id/bar" android:background="@color/search_card"
+        android:layout_width="match_parent" android:layout_height="56dp" android:elevation="4dp">
+        <LinearLayout android:id="@+id/controls" android:gravity="center_vertical"
+            android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageButton android:id="@+id/back" android:src="@drawable/nav_back"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                app:tint="@color/secondary_text" android:contentDescription="@string/exit_search"
+                android:layout_width="56dp" android:layout_height="match_parent"/>
+            <EditText android:id="@+id/query" android:background="@null" android:singleLine="true"
+                android:importantForAutofill="no" android:inputType="textFilter" android:imeOptions="actionSearch|flagNoExtractUi"
+                android:hint="@string/search_hint" android:textSize="17sp"
+                android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"/>
+            <ImageButton android:id="@+id/clear" android:src="@drawable/nav_close"
+                android:background="?attr/selectableItemBackgroundBorderless" android:visibility="invisible"
+                app:tint="@color/secondary_text" android:contentDescription="@string/clear_search"
+                android:layout_width="48dp" android:layout_height="match_parent"/>
+        </LinearLayout>
+    </FrameLayout>
+    <FrameLayout android:id="@+id/body" android:background="@color/surface"
+        android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@+id/graphic" android:src="@drawable/search_graphic"
+            android:alpha="0.1" app:tint="@color/primary_text"
+            android:contentDescription="@null" android:layout_gravity="center"
+            android:layout_width="200dp" android:layout_height="200dp"/>
+        <TextView android:id="@+id/message" android:visibility="gone" android:gravity="center"
+            android:layout_gravity="center" android:padding="24dp" android:textSize="16sp"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/results"
+            android:clipToPadding="false" android:scrollbars="vertical"
+            android:layout_width="match_parent" android:layout_height="match_parent"/>
+    </FrameLayout>
+</LinearLayout>

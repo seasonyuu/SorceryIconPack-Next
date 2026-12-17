@@ -16,6 +16,52 @@ android {
         minSdk 21
         targetSdk 35
     }
+    // Android Studio and the CLI use the same local identity for both variants.
+    // GitHub Actions signs the unsigned release in a separate protected job.
+    def signingMode = providers.gradleProperty('signRelease').getOrElse('auto')
+    if (!(signingMode in ['auto', 'true', 'false'])) {
+        throw new GradleException('Expected -PsignRelease=true, false or auto')
+    }
+    def customDir = System.getenv('SORCERY_SIGNING_DIR')
+    def dir = new File(customDir ?:
+            new File(System.getProperty('user.home'), '.config/sorcery-icons-next/signing').path)
+    def useLocalKey = signingMode == 'true' || (signingMode == 'auto' &&
+            System.getenv('GITHUB_ACTIONS') != 'true' && (customDir || dir.exists()))
+    if (useLocalKey) {
+        if (!dir.isAbsolute() || dir.canonicalFile.toPath().startsWith(rootDir.canonicalFile.toPath())) {
+            throw new GradleException('Use an absolute signing directory outside the repository')
+        }
+        def config = new File(dir, 'signing.properties')
+        def keyFile = new File(dir, 'release.p12')
+        if (!config.isFile() || !keyFile.isFile()) {
+            throw new GradleException('Missing signing files. Restore your backup or see docs/RELEASE.md')
+        }
+        def props = new Properties()
+        config.withInputStream { props.load(it) }
+        ['KEY_ALIAS', 'STORE_PASSWORD', 'KEY_PASSWORD', 'CERT_SHA256'].each { name ->
+            if (!props.getProperty(name)?.trim()) {
+                throw new GradleException("Missing signing property ${name}")
+            }
+        }
+        def keys = java.security.KeyStore.getInstance('PKCS12')
+        keyFile.withInputStream { keys.load(it, props.STORE_PASSWORD.toCharArray()) }
+        def cert = keys.getCertificate(props.KEY_ALIAS)
+        if (!cert || !java.security.MessageDigest.getInstance('SHA-256')
+                .digest(cert.encoded).encodeHex().toString().equalsIgnoreCase(props.CERT_SHA256)) {
+            throw new GradleException('Release signing certificate does not match CERT_SHA256')
+        }
+        signingConfigs {
+            localRelease {
+                storeFile keyFile
+                storeType 'PKCS12'
+                storePassword props.STORE_PASSWORD
+                keyAlias props.KEY_ALIAS
+                keyPassword props.KEY_PASSWORD
+            }
+        }
+        buildTypes.debug.signingConfig = signingConfigs.localRelease
+        buildTypes.release.signingConfig = signingConfigs.localRelease
+    }
     buildFeatures {
         buildConfig = true
         viewBinding = true
@@ -29,8 +75,11 @@ android {
 kotlin { compilerOptions { jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17 } }
 
 dependencies {
+    implementation 'androidx.drawerlayout:drawerlayout:1.2.0'
+    implementation 'com.google.android.material:material:1.13.0'
     implementation 'androidx.appcompat:appcompat:1.7.0'
     implementation 'androidx.recyclerview:recyclerview:1.2.1'
+    implementation 'androidx.viewpager2:viewpager2:1.1.0'
     implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7'
     implementation 'androidx.lifecycle:lifecycle-runtime-ktx:2.8.7'
     implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0'

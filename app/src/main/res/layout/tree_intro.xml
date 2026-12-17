@@ -1,0 +1,8 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/surface" android:clickable="true"
+    android:importantForAccessibility="noHideDescendants">
+    <ImageView android:id="@+id/tree" android:layout_gravity="center"
+        android:layout_width="288dp" android:layout_height="288dp"
+        android:contentDescription="@null"/>
+</FrameLayout>
