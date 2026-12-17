@@ -24,7 +24,6 @@
     <string name="no_match">没有匹配的图标</string>
     <string name="loading">正在加载图标…</string>
     <string name="failed">无法读取图标目录</string>
-    <string name="count">%1$d 个图标</string>
     <string name="theme">外观</string>
     <string name="system">跟随系统</string>
     <string name="dark">深色</string>
@@ -46,4 +45,12 @@
     <string name="open_issue">打开 GitHub</string>
     <string name="request_review">请先检查内容。复制后自行粘贴到公开的 GitHub 申请表中。</string>
     <string name="covered">所有可见应用均已适配。</string>
+    <string name="open_menu">打开导航菜单</string>
+    <string name="settings">设置</string>
+    <string name="help_title">使用帮助</string>
+    <string name="help_picker">单独更换图标时，在桌面长按应用图标，进入编辑并选择本图标包。具体操作取决于桌面。</string>
+    <string name="help_request">申请新图标时，打开“申请图标”，勾选应用，将预览内容复制到 GitHub Issue。</string>
+    <string name="search_hint">搜索图标…</string>
+    <string name="exit_search">退出搜索</string>
+    <string name="clear_search">清空搜索</string>
 </resources>

@@ -10,8 +10,12 @@ The Kotlin sources live in the [application package](src/main/java/com/sorcerer/
 
 - SorceryApplication restores the saved night mode before AppCompat attaches activity contexts.
 - MainActivity handles browsing, settings, icon previews and launcher picker results.
+- TabLayoutMediator links Material tabs to ViewPager2. CatalogPages saves each grid's
+  scroll position by category ID. Icons binds both catalog and search cells.
 - IconModel loads the repository on Dispatchers.IO.
 - IconRepository owns component matching, search and tabs.
+- SearchPanel animates the title card into a global search surface. Keep its result list separate from the browsing grid and lock the drawer while searching.
+- Unfiltered All uses the generated icon_pack array for full-width headings. Search and other tabs stay flat.
 - Launchers builds package-scoped third-party intents.
 - IconRequestActivity prepares user-selected, local-only request text.
 
@@ -23,7 +27,8 @@ Keep filesystem and package discovery work off the UI thread.
 Support API 21 onwards. Guard newer platform calls.
 Use [default strings](src/main/res/values/strings.xml) and [Chinese strings](src/main/res/values-zh/strings.xml).
 Check edge-to-edge insets, large text, keyboard and dark mode.
-Keep icon names available to screen readers even when labels are hidden.
+Check both label settings in the catalog and search results. Keep icon names
+available to screen readers even when labels are hidden.
 
 ## Compatibility
 
@@ -31,6 +36,8 @@ Preserve launcher discovery actions even when the app itself never sends them.
 Use the Next package in android.resource URIs.
 Return one bitmap in the icon extra, the shortcut resource ID and the URI.
 A second bitmap extra can exceed the transaction limit.
+Slow down animations on a disposable emulator and open and close search.
+The tab background and indicator should move with the labels, leaving no stationary strip.
 Test selecting an icon after a search with a single tap.
 When changing the app identity check shortcuts, theme metadata and self-mappings.
 Do not reintroduce network, storage or package enumeration permissions.
@@ -47,9 +54,24 @@ python3 tools/verify-apk.py app/build/outputs/apk/debug/app-debug.apk
 
 Install the debug APK on a disposable emulator, then run
 `tools/test-picker.sh emulator-5554` with the actual serial.
-Check search by alias and package, installed filtering, drawer actions and copy preview.
+Check search by alias and package, installed filtering and copy preview.
+Scroll All to a section boundary, swipe to Installed, then tap a distant tab.
+Return to All and check that the same row is visible. Repeat after a theme change.
+Scroll the grid in both directions. Only tabs should remain below the status bar
+when collapsed. Check cutouts, navigation modes and IME insets in both themes.
+Open the drawer by tap and swipe. Back should close it without changing the current tab.
+Verify that external picker mode locks the drawer and still returns a selection.
 Check an external launcher separately when modifying apply behavior.
 See [release acceptance](../docs/RELEASE.md) before distributing an APK.
+
+### Cold-start theme regression
+
+1. On a disposable emulator with the system in light mode, choose Dark in the app.
+2. Force-stop the app and launch it again. Confirm the dark theme survived.
+3. Select Follow system. The menu icon and drawer labels must be dark on light
+   backgrounds immediately. Check that the settings dialog closed and that
+   logcat has no new WindowLeaked errors.
+4. Repeat with the system dark and the app initially set to Light.
 
 ## Signing
 

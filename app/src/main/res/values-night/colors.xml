@@ -1,6 +1,11 @@
 <resources>
-    <color name="surface">#111A17</color>
-    <color name="accent">#82E4C4</color>
-    <color name="selected">#1A4738</color>
+    <color name="header">#282828</color>
+    <color name="status_bar">#202020</color>
+    <color name="search_status_bar">#202020</color>
+    <color name="surface">#0A0A0A</color>
+    <color name="accent">#009688</color>
     <color name="primary_text">#E6E6E6</color>
+    <color name="secondary_text">#BDBDBD</color>
+    <color name="drawer_overlay">#8C161616</color>
+    <color name="search_card">#161616</color>
 </resources>

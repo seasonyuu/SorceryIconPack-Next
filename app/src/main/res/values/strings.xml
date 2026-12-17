@@ -25,7 +25,6 @@
     <string name="no_match">No matching icons</string>
     <string name="loading">Loading icons…</string>
     <string name="failed">Could not load the icon catalog</string>
-    <string name="count">%1$d icons</string>
     <string name="theme">Appearance</string>
     <string name="system">Follow system</string>
     <string name="dark">Dark</string>
@@ -47,4 +46,12 @@
     <string name="open_issue">Open GitHub</string>
     <string name="request_review">Review before sharing. Copy the text and paste it in the public GitHub issue form.</string>
     <string name="covered">All visible apps have icons.</string>
+    <string name="open_menu">Open navigation menu</string>
+    <string name="settings">Settings</string>
+    <string name="help_title">Help</string>
+    <string name="help_picker">To change one icon, long-press it on your home screen and choose Edit, then select this pack. Options vary by launcher.</string>
+    <string name="help_request">To request an icon, open Request icons, select the app and copy the preview into a GitHub issue.</string>
+    <string name="search_hint">Search icons…</string>
+    <string name="exit_search">Exit search</string>
+    <string name="clear_search">Clear search</string>
 </resources>

@@ -54,15 +54,6 @@ class IconRepository(
     private val installedIds = installed.mapNotNull { byComponent[it.component]?.id }.toSet()
     val categories = icons.map { it.category }.filter(String::isNotEmpty).distinct().sorted()
 
-    fun search(query: String, tab: String) = icons.filter {
-        it.matches(query) && when (tab) {
-            "all" -> true
-            "installed" -> it.id in installedIds
-            "new" -> it.id in recent
-            else -> it.category == tab
-        }
-    }
-
     fun gridItems(tab: String): List<GridItem> = when (tab) {
         "all" -> sections
         "installed" -> icons.filter { it.id in installedIds }
@@ -117,7 +108,6 @@ class IconRepository(
 class IconModel(app: Application) : AndroidViewModel(app) {
     private val result = MutableStateFlow<Result<IconRepository>?>(null)
     val catalog = result.asStateFlow()
-    var tab = "all"
 
     init {
         viewModelScope.launch(Dispatchers.IO) {
