@@ -3,6 +3,7 @@ package com.sorcerer.sorcery.iconpack
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.ComponentName
+import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.Bundle
 import android.view.LayoutInflater
@@ -12,7 +13,6 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.content.res.AppCompatResources
-import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
@@ -35,12 +35,12 @@ class IconRequestActivity : AppCompatActivity() {
     private val selected = mutableSetOf<String>()
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        installSplashScreen()
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         ui = ActivityRequestBinding.inflate(layoutInflater)
         setContentView(ui.root)
         WindowCompat.getInsetsController(window, ui.root).isAppearanceLightStatusBars = false
+        if (savedInstanceState == null && intent.action == Intent.ACTION_VIEW) showTreeIntro(ui.root)
         ViewCompat.setOnApplyWindowInsetsListener(ui.root) { _, insets ->
             val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout())
             ui.statusBar.updateLayoutParams { height = bars.top }

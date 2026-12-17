@@ -23,13 +23,15 @@ class SplashTest {
             return List(nodes.length) { nodes.item(it) as Element }
         }
         val tree = elements("drawable/ic_splash_tree", "*").associateBy { it.getAttribute("android:name") }
-        val targets = elements("drawable-v31/ic_splash", "target")
+        val animation = elements("drawable-v23/tree_growth", "animated-vector").single()
+        assertEquals("@drawable/ic_splash_tree", animation.getAttribute("android:drawable"))
+        val targets = elements("drawable-v23/tree_growth", "target")
         assertTrue(targets.isNotEmpty())
         for (target in targets) {
             val name = target.getAttribute("android:name")
             val part = tree.getValue(name)
             val animator = target.getAttribute("android:animation").substringAfter('/')
-            val root = elements("animator-v31/$animator", "objectAnimator").single()
+            val root = elements("animator-v23/$animator", "objectAnimator").single()
             assertEquals("500", root.getAttribute("android:duration"))
             val properties = root.getElementsByTagName("propertyValuesHolder")
             for (index in 0 until properties.length) {

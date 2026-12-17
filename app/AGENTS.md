@@ -69,17 +69,18 @@ Verify that external picker mode locks the drawer and still returns a selection.
 Check an external launcher separately when modifying apply behavior.
 See [release acceptance](../docs/RELEASE.md) before distributing an APK.
 
-### Splash screen
+### Tree intro
 
-Both MainActivity and IconRequestActivity are launcher entry points. Keep AppTheme.Starting
-on both and call installSplashScreen() before super.onCreate(). The first draw dismisses
-the splash. Do not gate it on the catalog, a timer or animation completion.
+MainActivity and the request shortcut use an in-app tree_intro overlay after setContentView.
+Only play on a fresh launch, never on recreation or when opening requests from the drawer.
+Keep the platform starting window plain. Do not use the SplashScreen API to play or
+time the tree. Start the fade from the AnimatedVectorDrawable completion callback.
+Skip the intro on API 21–22 and when animations are disabled.
 
-Use the same ic_splash_tree vector for the static fallback and the API 31+ animated
-drawable. Match animator-v31 targets to vector names and keep their final values equal
-to the static artwork. Check the 432-unit viewport against a centered 288-unit diameter
-mask. Record actual launcher taps in both themes and with animations disabled.
-An adb start can omit the icon on Android 12. Verify the request shortcut and picker too.
+Keep animator-v23 targets in sync with ic_splash_tree and its static end state.
+Record launcher taps in both themes. Verify that the tree grows once, the lights appear
+before fading, and the status bar icons return to their normal colors. Check the request
+shortcut and external picker as well.
 
 ### Cold-start theme regression
 
