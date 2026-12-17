@@ -17,6 +17,8 @@ The Kotlin sources live in the [application package](src/main/java/com/sorcerer/
 - IconModel loads the repository on Dispatchers.IO.
 - IconRepository owns component matching, search and tabs.
 - SearchPanel animates the title card into a global search surface. Keep its result list separate from the browsing grid and lock the drawer while searching.
+- Tabs follow the original IconFlag order (New, Installed, All, then categories).
+  Open All first if New is empty. Build section headings only when binding All.
 - Unfiltered All uses the generated icon_pack array for full-width headings. Search and other tabs stay flat.
 - Launchers builds package-scoped third-party intents.
 - IconRequestActivity prepares user-selected, local-only request text.

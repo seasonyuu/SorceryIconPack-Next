@@ -34,7 +34,8 @@ class IconRepository(
     sectionOrder: Array<String>
 ) {
     // Use the same generated section markers and order as launcher pickers.
-    private val sections: List<GridItem> = icons.associateBy { it.id }.let { byId ->
+    private val sections: List<GridItem> by lazy {
+        val byId = icons.associateBy { it.id }
         sectionOrder.map { entry ->
             if (entry.startsWith("**")) SectionHeading(entry.removeSurrounding("**"))
             else byId.getValue(entry)
@@ -52,7 +53,14 @@ class IconRepository(
 
     val byComponent = icons.flatMap { icon -> icon.components.map { it to icon } }.toMap()
     private val installedIds = installed.mapNotNull { byComponent[it.component]?.id }.toSet()
-    val categories = icons.map { it.category }.filter(String::isNotEmpty).distinct().sorted()
+    private val recentIcons = icons.filter { it.id in recent }
+    val tabKeys = run {
+        val categories = icons.mapTo(sortedSetOf()) { it.category }
+        categories.remove("")
+        val first = if (recentIcons.isEmpty()) listOf("all", "installed", "new")
+            else listOf("new", "installed", "all")
+        first + categoryLabels.keys.filter { it in categories } + (categories - categoryLabels.keys - first)
+    }
 
     // An app can already have artwork even when its launcher activity has changed.
     // Keep exact component matching for launcher support and mapping corrections.
@@ -64,25 +72,26 @@ class IconRepository(
     fun gridItems(tab: String): List<GridItem> = when (tab) {
         "all" -> sections
         "installed" -> icons.filter { it.id in installedIds }
-        "new" -> icons.filter { it.id in recent }
+        "new" -> recentIcons
         else -> icons.filter { it.category == tab }
     }
 
     companion object {
-        val categoryLabels = mapOf(
+        // Preserve the original IconFlag order for categories present in this pack.
+        val categoryLabels = linkedMapOf(
             "ali" to R.string.tab_ali,
             "baidu" to R.string.tab_baidu,
-            "flyme" to R.string.tab_flyme,
-            "game" to R.string.tab_game,
-            "google" to R.string.tab_google,
-            "huawei" to R.string.tab_huawei,
-            "microsoft" to R.string.tab_microsoft,
             "netease" to R.string.tab_netease,
-            "oneplus" to R.string.tab_oneplus,
+            "google" to R.string.tab_google,
+            "microsoft" to R.string.tab_microsoft,
             "samsung" to R.string.tab_samsung,
             "sony" to R.string.tab_sony,
             "tencent" to R.string.tab_tencent,
-            "xiaomi" to R.string.tab_xiaomi
+            "xiaomi" to R.string.tab_xiaomi,
+            "flyme" to R.string.tab_flyme,
+            "oneplus" to R.string.tab_oneplus,
+            "huawei" to R.string.tab_huawei,
+            "game" to R.string.tab_game
         )
 
         fun load(context: Context): IconRepository {

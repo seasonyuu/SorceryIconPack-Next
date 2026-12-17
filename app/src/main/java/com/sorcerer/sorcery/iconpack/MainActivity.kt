@@ -158,18 +158,18 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun setupTabs(catalog: IconRepository, columns: Int) {
-        val labels = linkedMapOf("all" to getString(R.string.all), "installed" to getString(R.string.installed),
-            "new" to getString(R.string.recent))
-        catalog.categories.forEach { key ->
-            labels[key] = IconRepository.categoryLabels[key]?.let { getString(it) }
-                ?: key.replace('_', ' ').replaceFirstChar(Char::uppercase)
-        }
-        val keys = labels.keys.toList()
+        val keys = catalog.tabKeys
         ui.status.isVisible = false
         pages = CatalogPages(keys, catalog, columns, ::icons).also { it.setPadding(gridPadding) }
         ui.pager.adapter = pages
         TabLayoutMediator(ui.tabStrip, ui.pager) { tab, position ->
-            tab.text = labels.getValue(keys[position])
+            tab.text = when (val key = keys[position]) {
+                "new" -> getString(R.string.recent)
+                "installed" -> getString(R.string.installed)
+                "all" -> getString(R.string.all)
+                else -> IconRepository.categoryLabels[key]?.let { getString(it) }
+                    ?: key.replace('_', ' ').replaceFirstChar(Char::uppercase)
+            }
         }.attach()
     }
 

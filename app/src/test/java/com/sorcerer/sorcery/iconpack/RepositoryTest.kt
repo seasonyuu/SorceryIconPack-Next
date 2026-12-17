@@ -9,6 +9,18 @@ class RepositoryTest {
     private val repo = IconRepository(listOf(tg, alt), setOf("blue"), listOf(LaunchEntry("Telegram", tg.components.single())),
         arrayOf("**B**", "blue", "**T**", "telegram_x"))
 
+    @Test fun tabsFollowOriginalOrderWithExtraCategoriesLast() {
+        val icons = listOf(tg, alt.copy(category = "game"), alt.copy(id = "other", category = "google"))
+        val catalog = IconRepository(icons, setOf("blue"), emptyList(), emptyArray())
+        assertEquals(listOf("new", "installed", "all", "google", "game", "chat"), catalog.tabKeys)
+        assertEquals(listOf(icons[1]), catalog.gridItems(catalog.tabKeys.first()))
+    }
+
+    @Test fun emptyUpdateOpensAll() {
+        val catalog = IconRepository(listOf(alt), emptySet(), emptyList(), arrayOf("blue"))
+        assertEquals(listOf("all", "installed", "new"), catalog.tabKeys)
+    }
+
     @Test fun sectionsFollowLauncherOrderOnlyForUnfilteredAllTab() {
         assertEquals(listOf(SectionHeading("B"), alt, SectionHeading("T"), tg), repo.gridItems("all"))
         assertTrue(repo.searchAll("  ").isEmpty())
