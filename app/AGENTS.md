@@ -8,7 +8,9 @@ Keep them distinct in explicit intents and launcher mappings.
 See [the manifest](src/main/AndroidManifest.xml) for exported entry points.
 The Kotlin sources live in the [application package](src/main/java/com/sorcerer/sorcery/iconpack).
 
-- SorceryApplication restores the saved night mode before AppCompat attaches activity contexts.
+- SorceryApplication owns appearance settings. Before API 31, restore AppCompat night
+  mode before activities attach. On API 31+, persist per-app night mode through
+  UiModeManager so the system can theme the next starting window.
 - MainActivity handles browsing, settings, icon previews and launcher picker results.
 - TabLayoutMediator links Material tabs to ViewPager2. CatalogPages saves each grid's
   scroll position by category ID. Icons binds both catalog and search cells.
@@ -66,6 +68,18 @@ Open the drawer by tap and swipe. Back should close it without changing the curr
 Verify that external picker mode locks the drawer and still returns a selection.
 Check an external launcher separately when modifying apply behavior.
 See [release acceptance](../docs/RELEASE.md) before distributing an APK.
+
+### Splash screen
+
+Both MainActivity and IconRequestActivity are launcher entry points. Keep AppTheme.Starting
+on both and call installSplashScreen() before super.onCreate(). The first draw dismisses
+the splash. Do not gate it on the catalog, a timer or animation completion.
+
+Use the same ic_splash_tree vector for the static fallback and the API 31+ animated
+drawable. Match animator-v31 targets to vector names and keep their final values equal
+to the static artwork. Check the 432-unit viewport against a centered 288-unit diameter
+mask. Record actual launcher taps in both themes and with animations disabled.
+An adb start can omit the icon on Android 12. Verify the request shortcut and picker too.
 
 ### Cold-start theme regression
 

@@ -259,15 +259,15 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun appearance(settings: AlertDialog) {
+        val app = application as SorceryApplication
         val modes = intArrayOf(AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM,
             AppCompatDelegate.MODE_NIGHT_NO, AppCompatDelegate.MODE_NIGHT_YES)
         AlertDialog.Builder(this).setTitle(R.string.theme)
             .setSingleChoiceItems(arrayOf(getString(R.string.system), getString(R.string.light), getString(R.string.dark)),
-                modes.indexOf(AppCompatDelegate.getDefaultNightMode())) { dialog, i ->
+                modes.indexOf(app.appearance)) { dialog, i ->
                 dialog.dismiss()
                 settings.dismiss()
-                prefs.edit().putInt("mode", modes[i]).apply()
-                AppCompatDelegate.setDefaultNightMode(modes[i])
+                app.changeAppearance(modes[i])
             }.show()
     }
 
