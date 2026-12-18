@@ -1,0 +1,11 @@
+{
+  "name": "vivo calendar",
+  "components": [
+    "com.bbk.calendar/com.bbk.calendar.MainActivity"
+  ],
+  "aliases": [
+    "vivo 日历",
+    "vivo日历",
+    "OriginOS 日历"
+  ]
+}
