@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>GitHub</title>
+  <!-- Silhouette adapted from GitHub Mobile 1.288.0, ic_launcher_foreground. -->
+  <defs>
+    <circle id="disc" cx="128" cy="128" r="118"/>
+    <clipPath id="edge"><use href="#disc"/></clipPath>
+    <filter id="blur" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="cat" transform="translate(3 5) scale(5.68)"
+      d="M16.555 46V42.4108
+         C16.555,41.8873 16.5275,40.1513 16.5275,38.3051
+         C11,39.3247 9.57,36.955 9.13,35.715
+         C8.8825,35.0812 7.81,33.1248 6.875,32.6013
+         C6.105,32.188 5.005,31.1685 6.8475,31.1409
+         C8.58,31.1134 9.8175,32.7391 10.23,33.4004
+         C12.21,36.7345 15.3725,35.7977 16.6375,35.219
+         C16.83,33.7862 17.4075,32.8217 18.04,32.2707
+         C13.145,31.7196 8.03,29.8183 8.03,21.3865
+         C8.03,18.9893 8.8825,17.0053 10.285,15.4622
+         C10.065,14.9111 9.295,12.6517 10.505,9.6206
+         C10.505,9.6206 12.3475,9.042 16.555,11.8801
+         C18.315,11.3841 20.185,11.1361 22.055,11.1361
+         C23.925,11.1361 25.795,11.3841 27.555,11.8801
+         C31.7625,9.0144 33.605,9.6206 33.605,9.6206
+         C34.815,12.6517 34.045,14.9111 33.825,15.4622
+         C35.2275,17.0053 36.08,18.9617 36.08,21.3865
+         C36.08,29.8458 30.9375,31.7196 26.0425,32.2707
+         C26.84,32.9595 27.5275,34.2822 27.5275,36.3488
+         C27.5275,39.2971 27.5,41.6668 27.5,42.4108V46Z"/>
+    <linearGradient id="shade" gradientUnits="userSpaceOnUse" x1="108" y1="108" x2="216" y2="216">
+      <stop stop-color="#0b1119" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#0b1119" stop-opacity=".04"/>
+    </linearGradient>
+  </defs>
+  <use href="#disc" y="4.5" opacity=".2" filter="url(#blur)"/>
+  <use href="#disc" fill="#303942"/>
+  <g clip-path="url(#edge)">
+    <path fill="url(#shade)" d="M194 60L300 166V280H126L37 187L61 191L95 212L103 191L61 149L71 105L144 95Z"/>
+    <use href="#cat" y="4" opacity=".25" filter="url(#blur)"/>
+    <use href="#cat" fill="#fff"/>
+    <use href="#disc" y="1.5" fill="none" stroke="white" stroke-opacity=".18" stroke-width="3"/>
+    <use href="#disc" y="-1.5" fill="none" stroke="black" stroke-opacity=".16" stroke-width="3"/>
+  </g>
+</svg>

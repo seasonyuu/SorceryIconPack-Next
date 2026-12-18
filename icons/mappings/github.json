@@ -1,0 +1,10 @@
+{
+  "name": "GitHub",
+  "components": [
+    "com.github.android/com.github.android.main.MainActivity"
+  ],
+  "aliases": [
+    "GitHub Mobile",
+    "Git Hub"
+  ]
+}
