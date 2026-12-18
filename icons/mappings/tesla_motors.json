@@ -1,5 +1,6 @@
 {
   "name": "Tesla motors",
+  "category": "cars",
   "components": [
     "com.teslamotors.tesla/com.teslamotors.TeslaApp.MainActivity"
   ]

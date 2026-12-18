@@ -1,5 +1,6 @@
 {
   "name": "Baidu navigate",
+  "category": "cars",
   "components": [
     "com.baidu.navi/com.baidu.navi.NaviActivity"
   ]

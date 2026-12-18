@@ -1,5 +1,6 @@
 {
   "name": "Didi",
+  "category": "cars",
   "components": [
     "com.sdu.didi.psnger/com.didi.sdk.app.DidiLoadDexActivity",
     "com.sdu.didi.psnger/com.didi.sdk.splash.SplashActivity"

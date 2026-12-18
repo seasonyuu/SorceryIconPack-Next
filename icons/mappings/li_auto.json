@@ -1,5 +1,6 @@
 {
   "name": "Li Auto",
+  "category": "cars",
   "components": [
     "com.chehejia.oc.m01/com.chehejia.oc.m01.business.home.LoginActivity"
   ],

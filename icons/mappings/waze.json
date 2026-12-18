@@ -1,5 +1,6 @@
 {
   "name": "Waze",
+  "category": "cars",
   "components": [
     "com.waze/com.waze.FreeMapAppActivity"
   ]

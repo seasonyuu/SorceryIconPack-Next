@@ -1,5 +1,6 @@
 {
   "name": "Yidaoyongche",
+  "category": "cars",
   "components": [
     "com.yongche.android/com.qihoo.util.StartActivity",
     "com.yongche.android/com.yongche.android.YDBiz.Welcome.LoadingActivity",

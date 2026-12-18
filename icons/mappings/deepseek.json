@@ -1,5 +1,6 @@
 {
   "name": "DeepSeek",
+  "category": "ai",
   "components": [
     "com.deepseek.chat/com.deepseek.chat.MainActivity"
   ],

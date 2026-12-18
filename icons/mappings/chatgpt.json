@@ -1,5 +1,6 @@
 {
   "name": "ChatGPT",
+  "category": "ai",
   "components": [
     "com.openai.chatgpt/com.openai.chatgpt.MainActivity"
   ],

@@ -1,5 +1,6 @@
 {
   "name": "Weche",
+  "category": "cars",
   "components": [
     "cn.buding.martin/cn.buding.martin.activity.SplashActivity"
   ]
