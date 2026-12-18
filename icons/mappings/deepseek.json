@@ -1,0 +1,10 @@
+{
+  "name": "DeepSeek",
+  "components": [
+    "com.deepseek.chat/com.deepseek.chat.MainActivity"
+  ],
+  "aliases": [
+    "深度求索",
+    "Deep Seek"
+  ]
+}
