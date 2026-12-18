@@ -93,6 +93,12 @@ class IconRepository(
         "all" -> sections
         "installed" -> installedIcons
         "new" -> recentIcons
+        "vivo" -> icons.filter { tab in it.categories }.sortedBy {
+            // Launcher day suffixes are unpadded, so lexical order puts 10 before 2.
+            if (it.id.startsWith("vivo_calendar_"))
+                "vivo_calendar_" + it.id.removePrefix("vivo_calendar_").padStart(2, '0')
+            else it.id
+        }
         else -> icons.filter { tab in it.categories }
     }
 
@@ -111,6 +117,7 @@ class IconRepository(
             "flyme" to R.string.tab_flyme,
             "oneplus" to R.string.tab_oneplus,
             "huawei" to R.string.tab_huawei,
+            "vivo" to R.string.tab_vivo,
             "game" to R.string.tab_game
         )
 

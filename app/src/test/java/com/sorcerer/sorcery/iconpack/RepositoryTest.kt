@@ -31,6 +31,19 @@ class RepositoryTest {
         assertEquals(icons, catalog.gridItems("all"))
     }
 
+    @Test fun vivoTabOrdersCalendarDaysAndOnlyInstallsTheBaseIcon() {
+        val component = "com.bbk.calendar/com.bbk.calendar.MainActivity"
+        val base = alt.copy(id = "vivo_calendar", components = listOf(component))
+        val days = (1..31).map { alt.copy(id = "vivo_calendar_$it") }
+        val icons = (days + base + alt).sortedBy { it.id }
+        val catalog = IconRepository(icons, emptySet(), listOf(LaunchEntry("日历", component)), emptyArray())
+
+        assertTrue("vivo" in catalog.tabKeys)
+        assertEquals(listOf(base) + days, catalog.gridItems("vivo"))
+        assertEquals(listOf(base), catalog.gridItems("installed"))
+        assertEquals(listOf(base), catalog.searchAll("com.bbk.calendar"))
+    }
+
     @Test fun emptyUpdateOpensAll() {
         val catalog = IconRepository(listOf(alt), emptySet(), emptyList(), arrayOf("blue"))
         assertEquals(listOf("all", "installed", "new"), catalog.tabKeys)
