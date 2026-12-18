@@ -10,6 +10,8 @@
     <string name="tab_baidu">Baidu</string>
     <string name="tab_flyme">Meizu</string>
     <string name="tab_game">Games</string>
+    <string name="tab_ai">AI</string>
+    <string name="tab_cars">Cars</string>
     <string name="tab_google">Google</string>
     <string name="tab_huawei">Huawei</string>
     <string name="tab_microsoft">Microsoft</string>

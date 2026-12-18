@@ -9,6 +9,8 @@
     <string name="tab_baidu">百度</string>
     <string name="tab_flyme">魅族</string>
     <string name="tab_game">游戏</string>
+    <string name="tab_ai">AI</string>
+    <string name="tab_cars">汽车</string>
     <string name="tab_google">谷歌</string>
     <string name="tab_huawei">华为</string>
     <string name="tab_microsoft">微软</string>
