@@ -8,6 +8,8 @@ adb shell cmd package resolve-activity --brief -a android.intent.action.MAIN -c 
 
 组件采用包名/完整类名。若工具显示 com.example.app/.MainActivity，需展开成 com.example.app/com.example.app.MainActivity。留意 activity-alias 和同一应用的多个桌面入口。
 
+新增图标使用英文 ID，优先将官方英文名转为 `lower_snake_case`。PNG、JSON 和可选 SVG 使用同一文件名主干。工具从 JSON 文件名读取 ID，文件内无需填写 `id`。例如理想汽车使用 `li_auto.json`，可将 `name` 设为 `Li Auto`，将「理想汽车」放入 `aliases` 供中文搜索。
+
 新增时提交 `icons/png/example.png` 和 `icons/mappings/example.json`，例如：
 
 ```json

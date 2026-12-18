@@ -9,7 +9,9 @@
 - Optional editable designs go in sources using the matching stem.
 
 Consult the [design rules](../docs/ICON_GUIDELINES.md).
-Use lower_snake_case IDs starting with a letter. Preserve existing IDs.
+Use English IDs for new icons, preferring the official English app or brand name.
+Use lower_snake_case starting with a letter (e.g. Li Auto becomes li_auto).
+Preserve existing IDs even when display names change.
 Export a transparent 256 × 256 PNG with an alpha channel.
 Do not upscale existing images to standardize the catalog.
 Preserve original artwork and credit. Include before/after previews for replacements.
