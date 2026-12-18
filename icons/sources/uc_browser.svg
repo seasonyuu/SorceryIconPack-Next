@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>UC Browser · UC 浏览器</title>
+  <!-- Squirrel redrawn from the supplied UC brand reference. -->
+  <defs>
+    <rect id="plate" x="26" y="26" width="204" height="204" rx="17"/>
+    <clipPath id="edge"><use href="#plate"/></clipPath>
+    <filter id="blur" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <g id="squirrel" transform="translate(26 26) scale(.51)">
+      <path d="M50 141A91 91 0 0 1 228.7 116.7L136 209.4C99 246.4 98 304 130 344
+               A125 125 0 0 1 87 141Z"/>
+      <path d="M206.5 180L296.5 90Q303 109 300 130A75 75 0 0 1 345.5 229.5H292
+               Q265 181 206.5 180Z"/>
+      <path d="M206 350A70.5 70.5 0 1 1 268 313A38 38 0 0 1 298 350Z"/>
+      <circle cx="319" cy="270" r="18.5"/>
+    </g>
+  </defs>
+  <use href="#plate" y="4.5" opacity=".2" filter="url(#blur)"/>
+  <use href="#plate" fill="#ff7210"/>
+  <g clip-path="url(#edge)">
+    <path fill="#e04300" opacity=".46" transform="translate(26 26) scale(.51)"
+          d="M87 314L190 417H420V213L296.5 90L258 129L205 76L93 109L50 141L85 176Z"/>
+    <use href="#squirrel" y="3" opacity=".21" filter="url(#blur)"/>
+    <use href="#squirrel" fill="white"/>
+    <use href="#plate" y="1.5" fill="none" stroke="white" stroke-opacity=".22" stroke-width="3"/>
+    <use href="#plate" y="-1.5" fill="none" stroke="black" stroke-opacity=".14" stroke-width="3"/>
+  </g>
+</svg>
