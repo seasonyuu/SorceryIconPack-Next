@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Alipay · 支付宝</title>
+  <!-- Wallet after SorcererXW's original Alipay icon. Mark based on the supplied brand reference. -->
+  <defs>
+    <rect id="wallet" x="26.5" y="26.5" width="203" height="203" rx="16"/>
+    <rect id="strap" x="187" y="113" width="52" height="30" rx="7"/>
+    <clipPath id="edge"><use href="#wallet"/></clipPath>
+    <clipPath id="tab"><use href="#strap"/></clipPath>
+    <filter id="shadow" x="-30%" y="-50%" width="160%" height="200%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <filter id="small" x="-35%" y="-40%" width="170%" height="180%">
+      <feGaussianBlur stdDeviation="1" in="SourceAlpha"/>
+    </filter>
+    <linearGradient id="leather" x2=".85" y2=".45">
+      <stop stop-color="#2581fd"/>
+      <stop offset="1" stop-color="#1074fd"/>
+    </linearGradient>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2=".1">
+      <stop offset=".58" stop-color="white"/>
+      <stop offset="1" stop-color="#acd0ff"/>
+    </linearGradient>
+    <linearGradient id="loop" x1=".42" y1=".72" x2=".59" y2=".99">
+      <stop stop-color="white"/>
+      <stop offset=".45" stop-color="#bddbff"/>
+      <stop offset=".88" stop-color="white"/>
+    </linearGradient>
+    <g id="mark" transform="translate(24 44) scale(.52)">
+      <path fill="url(#loop)" d="M177 75V53Q177 35 216 35Q219 35 219 38V75H299Q302 75 301 80Q300 95 295 95H219V122H272Q279 122 278 130C274 214 199 288 124 287C84 287 54 263 54 227H72C72 249 95 260 118 260C172 260 216 210 226 142H120Q116 142 118 134Q119 122 124 122H177V95H97Q93 95 95 87Q96 75 101 75Z"/>
+      <path fill="url(#silk)" d="M54 227C54 192 81 169 122 169C193 169 248 229 342 235Q351 235 349 246Q346 287 323 287C268 287 193 196 119 196C91 196 72 209 72 227Q72 241 84 250L65 261Q54 247 54 227Z"/>
+    </g>
+  </defs>
+  <g transform="translate(0 4.5)" opacity=".2" filter="url(#shadow)">
+    <use href="#wallet"/>
+    <use href="#strap"/>
+  </g>
+  <use href="#wallet" fill="url(#leather)"/>
+  <g clip-path="url(#edge)">
+    <path fill="#003997" opacity=".09" d="M137 63L158 84L180 84L241 145V240H114L60 186L85 156L111 144L86 118L96 116L74 94L120 86Z"/>
+    <path fill="none" stroke="white" stroke-opacity=".39" stroke-width="5" stroke-linecap="round"
+      d="M40 47 A10 10 0 0 1 50 40 M65 40h10m15 0h10m15 0h10m15 0h10m15 0h10m15 0h10
+         M215 48v10m0 15v10m0 15v10m0 15v10m0 15v10m0 15v10m0 15v10
+         M205 215.5h-10m-15 0h-10m-15 0h-10m-15 0h-10m-15 0h-10m-15 0h-10m-15 0H50Q46 215.5 44 213.5
+         M40 198v-10m0-15v-10m0-15v-10m0-15v-10m0-15v-10m0-15v-10"/>
+    <path fill="white" opacity=".2" d="M26.5 45.5a16 16 0 0 1 16-16h171a16 16 0 0 1 16 16V25h-203Z"/>
+    <path fill="black" opacity=".2" d="M26.5 210.5a16 16 0 0 0 16 16h171a16 16 0 0 0 16-16V231h-203Z"/>
+  </g>
+  <use href="#mark" y="2" opacity=".24" filter="url(#small)"/>
+  <use href="#mark"/>
+  <use href="#strap" y="3" opacity=".24" filter="url(#shadow)"/>
+  <use href="#strap" fill="#1165db"/>
+  <g clip-path="url(#tab)">
+    <path fill="white" opacity=".2" d="M187 122q0-7 7-7h38q7 0 7 7v-10h-52Z"/>
+    <path fill="black" opacity=".2" d="M187 134q0 7 7 7h38q7 0 7-7v10h-52Z"/>
+  </g>
+  <circle cx="204.5" cy="130" r="8" filter="url(#small)" opacity=".3"/>
+  <circle cx="204.5" cy="128" r="8" fill="#f9f9f9"/>
+</svg>
