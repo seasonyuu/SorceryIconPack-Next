@@ -1,0 +1,12 @@
+{
+  "name": "Gemini",
+  "category": "ai",
+  "components": [
+    "com.google.android.apps.bard/com.google.android.apps.bard.shellapp.BardEntryPointActivity"
+  ],
+  "aliases": [
+    "Google Gemini",
+    "Bard",
+    "双子座"
+  ]
+}
