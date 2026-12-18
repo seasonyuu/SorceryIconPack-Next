@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>多邻国 · 展翅</title>
+<!-- Duo redrawn from the supplied Duolingo mascot reference. -->
+<defs>
+ <filter id="soft" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="2.2"/></filter>
+ <path id="body" d="M58 77Q59 30 91 30C109 30 126 45 137 45C148 45 162 32 178 33C210 35 221 71 213 121C208 172 166 210 122 210C76 210 45 179 50 136Z"/>
+ <path id="left" d="M59 80L24 62Q8 55 11 75C16 111 34 132 64 141Z"/>
+ <path id="right" d="M197 111L235 114Q251 115 242 132Q225 165 187 171Z"/>
+ <rect id="foot" x="-11" y="-19" width="22" height="38" rx="11"/>
+ <g id="feet">
+  <use href="#foot" transform="translate(81 186) rotate(-18)"/>
+  <use href="#foot" transform="translate(161 213) rotate(60)"/>
+ </g>
+ <g id="owl"><use href="#left"/><use href="#right"/><use href="#body"/><use href="#feet"/></g>
+ <clipPath id="edge"><use href="#body"/></clipPath>
+ <g id="pupil">
+  <rect x="-10" y="-17" width="20" height="34" rx="10" fill="#414546"/>
+  <circle cx="-8" cy="-11" r="6" fill="#fff"/>
+ </g>
+</defs>
+<use href="#owl" y="4" opacity=".2" filter="url(#soft)"/>
+<use href="#right" fill="#49b800"/>
+<use href="#left" fill="#58cc02"/>
+<use href="#body" fill="#58cc02"/>
+<g clip-path="url(#edge)">
+ <use href="#body" y="2.5" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="5"/>
+ <use href="#body" y="-2" fill="none" stroke="#237900" stroke-opacity=".35" stroke-width="4"/>
+ <path fill="#89e219" d="M95 66Q96 48 103 54L108 60Q110 44 116 50C139 77 160 97 172 52Q174 44 187 64Q190 54 197 64Q213 79 210 109C208 148 176 152 158 129C128 157 82 145 81 109Q80 79 95 66Z"/>
+ <path fill="#89e219" d="M109 157L130 159Q122 176 109 157M140 161L161 162Q151 179 140 161M121 176L143 178Q134 195 121 176"/>
+ <g fill="white">
+  <rect x="91" y="72" width="49" height="62" rx="24.5"/>
+  <rect x="169" y="75" width="36" height="61" rx="18"/>
+ </g>
+ <use href="#pupil" transform="translate(124 102)"/>
+ <use href="#pupil" transform="translate(181 103) scale(.83 1)"/>
+ <path fill="#267e00" opacity=".15" d="M145 145L179 179L212 163L170 120Z"/>
+ <rect x="142" y="116" width="26" height="36" rx="13" fill="#f58a00"/>
+ <path fill="#913e23" d="M147 123H163V139A8 8 0 0 1 147 139Z"/>
+ <path fill="#ffb5c0" d="M147 130Q160 133 160 145Q151 151 147 141Z"/>
+ <path fill="#ffc200" d="M138 124Q141 110 155 110Q168 110 172 125Z"/>
+ <rect x="150" y="113" width="10" height="5" rx="2.5" fill="#ffe64c"/>
+</g>
+<use href="#feet" fill="#ff9600"/>
+</svg>
