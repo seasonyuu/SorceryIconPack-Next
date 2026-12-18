@@ -110,6 +110,17 @@ class RepositoryTest {
         assertEquals(entries, catalog.requestable)
     }
 
+    @Test fun installedGridUsesTheSnapshotBuiltDuringCatalogLoading() {
+        val entries = repo.installed.toMutableList()
+        val icons = mutableListOf(tg)
+        val catalog = IconRepository(icons, emptySet(), entries, emptyArray())
+        entries.clear()
+        icons.clear()
+
+        assertEquals(repo.installed, catalog.installedEntriesByIcon[tg.id])
+        assertEquals(listOf(tg), catalog.gridItems("installed"))
+    }
+
     @Test fun comparisonPrefersExactComponentsThenOrdersByNameAndComponent() {
         val main = repo.installed.single()
         val other = LaunchEntry("Beta", "other/other.Main")

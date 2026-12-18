@@ -37,9 +37,11 @@ data class LaunchEntry(val name: String, val component: String) {
 }
 
 class IconRepository(
-    val icons: List<Icon>, val recent: Set<String>, val installed: List<LaunchEntry>,
+    val icons: List<Icon>, val recent: Set<String>, launchEntries: List<LaunchEntry>,
     sectionOrder: Array<String>
 ) {
+    val installed = launchEntries.distinctBy { it.component }
+
     // Use the same generated section markers and order as launcher pickers.
     private val sections: List<GridItem> by lazy {
         val byId = icons.associateBy { it.id }
@@ -69,15 +71,16 @@ class IconRepository(
             }
         }
     }
-    val installedEntriesByIcon: Map<String, List<LaunchEntry>> by lazy {
-        installed.distinctBy { it.component }
-            .sortedWith(compareBy({ it.component !in byComponent }, { it.name.lowercase() }, { it.component }))
-            .mapNotNull { entry ->
-                val id = byComponent[entry.component]?.id ?: iconIdByPackage[entry.pkg]
-                id?.let { it to entry }
-            }.groupBy({ it.first }, { it.second })
+    // Build on IconModel's IO dispatcher before the pager binds its first page.
+    val installedEntriesByIcon: Map<String, List<LaunchEntry>> = buildMap<String, MutableList<LaunchEntry>> {
+        for (entry in installed) {
+            val id = byComponent[entry.component]?.id ?: iconIdByPackage[entry.pkg] ?: continue
+            getOrPut(id) { mutableListOf() }.add(entry)
+        }
+        val order = compareBy<LaunchEntry>({ it.component !in byComponent }, { it.name.lowercase() }, { it.component })
+        for (entries in values) if (entries.size > 1) entries.sortWith(order)
     }
-    private val installedIcons by lazy { icons.filter { it.id in installedEntriesByIcon } }
+    private val installedIcons = icons.filter { it.id in installedEntriesByIcon }
     private val recentIcons = icons.filter { it.id in recent }
     val tabKeys = run {
         val categories = icons.flatMapTo(sortedSetOf()) { it.categories }
@@ -149,7 +152,7 @@ class IconRepository(
             val installed = pm.queryIntentActivities(intent, 0).map {
                 val a = it.activityInfo
                 LaunchEntry(it.loadLabel(pm).toString(), "${a.packageName}/${a.name}")
-            }.distinctBy { it.component }.sortedBy { it.name.lowercase() }
+            }.sortedBy { it.name.lowercase() }
             return IconRepository(icons, context.resources.getStringArray(R.array.icon_pack_new).toSet(),
                 installed, context.resources.getStringArray(R.array.icon_pack))
         }
