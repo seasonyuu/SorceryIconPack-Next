@@ -7,6 +7,7 @@ import android.content.res.Resources
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Rect
+import android.graphics.drawable.Drawable
 import android.graphics.drawable.TransitionDrawable
 import android.os.Build
 import android.provider.Settings
@@ -25,8 +26,10 @@ import androidx.core.view.updateLayoutParams
 import androidx.lifecycle.lifecycleScope
 import com.sorcerer.sorcery.iconpack.databinding.DialogIconPreviewBinding
 import com.sorcerer.sorcery.iconpack.databinding.IconCellBinding
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
@@ -37,8 +40,7 @@ internal class IconPreview(
     private val source: IconCellBinding,
     private val entries: List<LaunchEntry>
 ) : AppCompatDialog(activity) {
-    private val scope = activity.lifecycleScope
-    private var loadIcon: Job? = null
+    private val loader = EntryIconLoader(activity.lifecycleScope, ::loadOriginal, ::renderOriginal)
     private var index = 0
     private val ui = DialogIconPreviewBinding.inflate(layoutInflater)
     private val original = source.image.drawable
@@ -111,38 +113,42 @@ internal class IconPreview(
         ui.details.text = listOf(icon.id, detail).joinToString("\n")
         ui.entry.text = context.getString(R.string.entry_position, entry.name, index + 1, entries.size)
         ui.appIcon.contentDescription = entry.name
-        loadIcon?.cancel()
-        loadIcon = scope.launch {
-            val pm = context.packageManager
-            val drawable = withContext(Dispatchers.IO) {
-                try {
-                    ComponentName.unflattenFromString(entry.component)?.let { component ->
-                        // PackageManager.getActivityIcon can return the active desktop icon pack on vivo.
-                        val activity = pm.getActivityInfo(component, 0)
-                        val id = activity.iconResource
-                        if (id == 0) null else pm.getResourcesForApplication(activity.applicationInfo)
-                            .getDrawable(id, null)
-                    }
-                } catch (_: PackageManager.NameNotFoundException) {
-                    null
-                } catch (_: Resources.NotFoundException) {
-                    null
-                } catch (_: SecurityException) {
-                    null
-                }
+        loader.select(entry)
+    }
+
+    private suspend fun loadOriginal(entry: LaunchEntry): Drawable? = withContext(Dispatchers.IO) {
+        val pm = context.packageManager
+        try {
+            ComponentName.unflattenFromString(entry.component)?.let { component ->
+                // PackageManager.getActivityIcon can return the active desktop icon pack on vivo.
+                val activity = pm.getActivityInfo(component, 0)
+                val id = activity.iconResource
+                if (id == 0) null else pm.getResourcesForApplication(activity.applicationInfo)
+                    .getDrawable(id, null)
             }
-            ui.appCaption.setText(if (drawable == null) R.string.original_unavailable else R.string.app_original)
-            val previous = ui.appIcon.drawable
-            val next = drawable ?: pm.defaultActivityIcon
-            if (previous == null || !animationsEnabled()) {
-                ui.appIcon.setImageDrawable(next)
-            } else {
-                val from = if (previous is TransitionDrawable) previous.getDrawable(1) else previous
-                val transition = TransitionDrawable(arrayOf(from, next))
-                transition.isCrossFadeEnabled = true
-                ui.appIcon.setImageDrawable(transition)
-                transition.startTransition(150)
-            }
+        } catch (_: PackageManager.NameNotFoundException) {
+            null
+        } catch (_: Resources.NotFoundException) {
+            null
+        } catch (_: SecurityException) {
+            null
+        }
+    }
+
+    private fun renderOriginal(loading: Boolean, drawable: Drawable?) {
+        if (loading) {
+            ui.appIcon.setImageDrawable(null)
+            ui.appCaption.setText(R.string.loading)
+            return
+        }
+        ui.appCaption.setText(if (drawable == null) R.string.original_unavailable else R.string.app_original)
+        val next = drawable ?: context.packageManager.defaultActivityIcon
+        if (ui.appIcon.isLaidOut && animationsEnabled()) {
+            val transition = TransitionDrawable(arrayOf(Color.TRANSPARENT.toDrawable(), next))
+            ui.appIcon.setImageDrawable(transition)
+            transition.startTransition(150)
+        } else {
+            ui.appIcon.setImageDrawable(next)
         }
     }
 
@@ -247,16 +253,38 @@ internal class IconPreview(
     private fun close() {
         if (closing) return
         closing = true
-        loadIcon?.cancel()
+        loader.cancel()
         if (!ui.root.isLaidOut) dismiss() else animator?.reverse() ?: animatePreview()
     }
 
     override fun dismiss() {
-        loadIcon?.cancel()
+        loader.cancel()
         animator?.removeAllListeners()
         animator?.cancel()
         source.image.alpha = 1f
         source.label.alpha = 1f
         super.dismiss()
+    }
+}
+
+/** Clear the previous result synchronously, even if the next lookup has to wait for IO. */
+internal class EntryIconLoader<T>(
+    private val scope: CoroutineScope,
+    private val load: suspend (LaunchEntry) -> T?,
+    private val render: (loading: Boolean, icon: T?) -> Unit
+) {
+    private var job: Job? = null
+
+    fun select(entry: LaunchEntry) {
+        cancel()
+        render(true, null)
+        job = scope.launch {
+            val icon = load(entry)
+            if (isActive) render(false, icon)
+        }
+    }
+
+    fun cancel() {
+        job?.cancel()
     }
 }
