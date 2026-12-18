@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>WeCom · 企业微信</title>
+  <!-- Redrawn from the WeCom 5.0.16 launcher icon. -->
+  <defs>
+    <filter id="blur" x="-20%" y="-25%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" in="SourceAlpha"/>
+    </filter>
+    <path id="blue" fill-rule="evenodd" d="M87 37.5C121 37.5 148 61 148 90Q148 92 147.8 94Q143 89 135 91V90C135 68 113.5 50 87 50S39 68 39 90Q39 107 54 119Q58 122 57 125L55.5 135L66 129Q69 127 71 128Q87 132.5 104 127Q104 133 112 138Q92 146 69 140L51 149Q44 152 44.5 145L46 129C33 119 26 105 26 90C26 61 53 37.5 87 37.5Z"/>
+    <path id="petal" d="M-1 -15C-6 -15 -9 -19 -9 -24A9 9 0 0 1 9 -24Q10 -16 15 -11Q18 -8 15 -7.5Q14 -7 12 -9Q7 -14 -1 -15Z"/>
+    <g id="petals" transform="translate(139.5 126)">
+      <use href="#petal" fill="#2dbc00"/>
+      <use href="#petal" transform="rotate(90)" fill="#0082ef"/>
+      <use href="#petal" transform="rotate(180)" fill="#fb6500"/>
+      <use href="#petal" transform="rotate(270)" fill="#ffcc00"/>
+    </g>
+    <g id="mark" transform="translate(128 128) scale(1.1) translate(-99 -98)">
+      <use href="#blue" fill="#0082ef"/>
+      <use href="#petals"/>
+    </g>
+    <rect id="plate" x="26" y="26" width="204" height="204" rx="17"/>
+    <clipPath id="edge"><use href="#plate"/></clipPath>
+    <linearGradient id="shade" gradientUnits="userSpaceOnUse" x1="110" y1="105" x2="210" y2="205">
+      <stop stop-color="#213b55" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#213b55" stop-opacity=".035"/>
+    </linearGradient>
+  </defs>
+  <use href="#plate" y="4.5" filter="url(#blur)" opacity=".2"/>
+  <use href="#plate" fill="#fafafa"/>
+  <g clip-path="url(#edge)">
+    <!-- The outer tangents follow the bubble and its tail at 45 degrees. -->
+    <path fill="url(#shade)" transform="translate(128 128) scale(1.1) translate(-99 -98)"
+          d="M133.3 55.71L210 132.41V210H106.29L45.45 149.17L50 133.68L40.49 124.17
+             L47 121L52 140L70 134Q89 139 107 132L116 126L136 106L142 85Z"/>
+    <use href="#plate" y="1.5" fill="none" stroke="white" stroke-width="3"/>
+    <use href="#plate" y="-1.5" fill="none" stroke="black" stroke-opacity=".12" stroke-width="3"/>
+  </g>
+  <use href="#mark" y="3" filter="url(#blur)" opacity=".18"/>
+  <use href="#mark"/>
+</svg>

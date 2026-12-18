@@ -1,0 +1,17 @@
+{
+  "name": "WeCom",
+  "components": [
+    "com.tencent.wework/com.tencent.wework.launch.LaunchSplashActivity",
+    "com.tencent.wework/com.tencent.wework.launch.LaunchSplashEduActivity",
+    "com.tencent.wework/com.tencent.wework.launch.LaunchSplashGovActivity",
+    "com.tencent.wework/com.tencent.wework.LaunchSplashActivityNormal",
+    "com.tencent.wework/com.tencent.wework.LaunchSplashActivityEdu",
+    "com.tencent.wework/com.tencent.wework.LaunchSplashActivityGov"
+  ],
+  "aliases": [
+    "企业微信",
+    "企業微信",
+    "WeChat Work",
+    "WeWork"
+  ]
+}
