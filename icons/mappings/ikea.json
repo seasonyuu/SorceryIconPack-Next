@@ -1,6 +1,12 @@
 {
-  "name": "Ikea",
+  "name": "IKEA",
   "components": [
-    "com.ikea.kompis/com.ikea.kompis.ksa.KSAStartupActivity"
+    "com.ikea.kompis/com.ikea.kompis.ksa.KSAStartupActivity",
+    "com.ingka.ikea.app.cn.prod/com.ingka.ikea.app.SplashActivity"
+  ],
+  "aliases": [
+    "宜家",
+    "宜家家居",
+    "IKEA宜家家居"
   ]
 }
