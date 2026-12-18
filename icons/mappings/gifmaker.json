@@ -1,6 +1,10 @@
 {
-  "name": "Gifmaker",
+  "name": "Kuaishou",
   "components": [
     "com.smile.gifmaker/com.yxcorp.gifshow.HomeActivity"
+  ],
+  "aliases": [
+    "快手",
+    "Gifmaker"
   ]
 }
