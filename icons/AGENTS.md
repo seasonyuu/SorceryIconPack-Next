@@ -26,6 +26,8 @@ Use an empty array for a picker-only icon.
 Add search aliases in the languages needed by the app.
 Use variantOf only to point to a visible primary, never to another variant.
 Use category for a custom tab. Keep all, installed and new reserved.
+Set category to `ai` or `cars` for the AI or Cars tab. These topics require
+explicit membership and retain the existing prefix-based category.
 Retain historical launcher aliases when another entry point appears.
 
 ## Daily tasks
