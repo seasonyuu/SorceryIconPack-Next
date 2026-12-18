@@ -1,0 +1,12 @@
+{
+  "name": "XPENG",
+  "category": "cars",
+  "components": [
+    "com.xiaopeng.mycarinfo/com.xiaopeng.mycarinfo.core.splashscreen.SplashEmptyActivity"
+  ],
+  "aliases": [
+    "小鹏汽车",
+    "小鹏",
+    "Xiaopeng"
+  ]
+}
