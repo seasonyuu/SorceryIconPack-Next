@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Walmart · 沃尔玛</title>
+  <!-- Spark redrawn from the Walmart China 1.31.0 launcher artwork. -->
+  <defs>
+    <filter id="blur" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="handle" d="M81 65V59A47 47 0 0 1 175 59V65H159V59A31 31 0 0 0 97 59V65Z"/>
+    <path id="base" d="M51 54H205Q219 54 220 68L232 212Q234 232 214 232H42Q22 232 24 212L36 68Q37 54 51 54Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <path id="ray" d="M-6.6 -23C-6.1 -14.3 6.1 -14.3 6.6 -23L9.2 -48.5C10 -61.5 -10 -61.5 -9.2 -48.5Z"/>
+    <g id="spark">
+      <use href="#ray"/>
+      <use href="#ray" transform="rotate(60)"/>
+      <use href="#ray" transform="rotate(120)"/>
+      <use href="#ray" transform="rotate(180)"/>
+      <use href="#ray" transform="rotate(240)"/>
+      <use href="#ray" transform="rotate(300)"/>
+    </g>
+    <linearGradient id="shade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="94" y2="94">
+      <stop stop-color="#00206e" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#00206e" stop-opacity=".05"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#blur)" opacity=".2" transform="translate(0 4.5)">
+    <use href="#handle"/>
+    <use href="#base"/>
+  </g>
+  <use href="#handle" fill="#003ba6"/>
+  <use href="#base" fill="#0053e2"/>
+  <g clip-path="url(#edge)">
+    <path fill="#1466ee" d="M18 164H238V240H18Z"/>
+    <g transform="translate(128 143) scale(1.18)">
+      <path fill="url(#shade)" d="M-6.54 -42.36L6.54 -55.44L186.54 124.56L184.63 152.47L175.37 161.73L-4.63 -18.27Z
+        M15.20 -6.82L24.46 -16.08L48.89 -30.99L228.89 149.01L215.81 162.09L195.20 173.18Z
+        M15.20 16.08L24.46 6.82L48.89 17.91L228.89 197.91L215.81 210.99L195.20 196.08Z
+        M-6.54 55.44L-4.63 27.53L4.63 18.27L184.63 198.27L186.54 222.36L173.46 235.44Z
+        M-48.89 30.99L-35.81 17.91L-15.20 6.82L164.80 186.82L155.54 196.08L131.11 210.99Z
+        M-48.89 -17.91L-35.81 -30.99L-15.20 -16.08L164.80 163.92L155.54 173.18L131.11 162.09Z"/>
+      <use href="#spark" y="2" filter="url(#blur)" opacity=".25"/>
+      <use href="#spark" fill="#ffc220"/>
+    </g>
+    <use href="#base" y="1.5" fill="none" stroke="white" stroke-opacity=".22" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="black" stroke-opacity=".15" stroke-width="3"/>
+  </g>
+</svg>
