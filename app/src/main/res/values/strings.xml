@@ -74,4 +74,10 @@
     <string name="unmatched_only">Only show apps without icons</string>
     <string name="supported_app">Already supported</string>
     <string name="unmapped_entry">Icon available · Unmatched launcher entry</string>
+    <string name="app_original">Original</string>
+    <string name="original_unavailable">Original unavailable</string>
+    <string name="previous_entry">Previous launcher entry</string>
+    <string name="next_entry">Next launcher entry</string>
+    <string name="entry_position">%1$s  %2$d/%3$d</string>
+    <string name="pack_caption" translatable="false">Sorcery</string>
 </resources>

@@ -19,6 +19,9 @@ The Kotlin sources live in the [application package](src/main/java/com/sorcerer/
 - TabLayoutMediator links Material tabs to ViewPager2. CatalogPages saves each grid's
   scroll position by category ID. Icons binds both catalog and search cells.
 - IconPreview animates the tapped icon and its visible label in the catalog or search.
+  Only Installed passes matched launcher entries to the preview. Keep the pack icon
+  as the shared element on the right. Load the original on demand and cancel on
+  switch or dismissal. Test rapid switching and missing activities in both themes.
   Fade in non-shared text during the second half of entry. Keep picker results immediate.
   Check Back during entry, outside taps and Close with animations slowed.
 - IconModel loads the repository on Dispatchers.IO.
@@ -70,6 +73,10 @@ python3 tools/verify-apk.py app/build/outputs/apk/debug/app-debug.apk
 Install the debug APK on a disposable emulator, then run
 `tools/test-picker.sh emulator-5554` with the actual serial.
 Check search by alias and package, installed filtering and copy preview.
+On vivo with Sorcery applied, open Bilibili under Installed. The left image
+must show the app's own artwork and the right image the Sorcery TV icon.
+Load the declared component icon from the app's resources. On vivo,
+PackageManager.getActivityIcon can return the themed icon for both sides.
 On Request icons, toggle the unmatched filter and rotate after selecting apps.
 The default filter excludes every mapped package, including unmatched launcher aliases.
 In the full list, only unmapped components are selectable. Hidden entries must never reach the preview.

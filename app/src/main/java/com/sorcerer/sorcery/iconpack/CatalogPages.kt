@@ -40,6 +40,7 @@ internal class CatalogPages(
         bound.add(holder)
         val grid = holder.ui.grid
         val icons = holder.icons
+        icons.installedEntries = if (key == "installed") catalog.installedEntriesByIcon else emptyMap()
         icons.items = catalog.gridItems(key)
         holder.ui.empty.isVisible = icons.items.isEmpty()
         grid.setPadding(padding.left, 0, padding.right, padding.bottom)

@@ -11,13 +11,14 @@ import com.sorcerer.sorcery.iconpack.databinding.IconHeadingBinding
 
 internal class Icons(
     private val showNames: () -> Boolean,
-    private val select: (Icon, IconCellBinding) -> Unit
+    private val select: (Icon, IconCellBinding, List<LaunchEntry>) -> Unit
 ) : RecyclerView.Adapter<RecyclerView.ViewHolder>() {
     private class IconHolder(val cell: IconCellBinding) : RecyclerView.ViewHolder(cell.root)
     private class HeadingHolder(val title: TextView) : RecyclerView.ViewHolder(title) {
         init { ViewCompat.setAccessibilityHeading(title, true) }
     }
 
+    var installedEntries: Map<String, List<LaunchEntry>> = emptyMap()
     var items = emptyList<GridItem>()
     override fun getItemCount() = items.size
     override fun getItemViewType(position: Int) =
@@ -45,7 +46,7 @@ internal class Icons(
             label.isVisible = showNames()
             label.text = icon.name
             root.contentDescription = icon.name
-            root.setOnClickListener { select(icon, holder.cell) }
+            root.setOnClickListener { select(icon, holder.cell, installedEntries[icon.id].orEmpty()) }
         }
     }
 }

@@ -1,4 +1,5 @@
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent" android:layout_height="match_parent"
     android:padding="24dp">
     <LinearLayout android:id="@+id/panel"
@@ -11,8 +12,50 @@
             <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
                 android:orientation="vertical" android:gravity="center_horizontal"
                 android:paddingStart="24dp" android:paddingEnd="24dp">
-                <ImageView android:id="@+id/image" android:contentDescription="@null"
-                    android:layout_width="128dp" android:layout_height="128dp"/>
+                <LinearLayout android:id="@+id/images" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:gravity="center"
+                    android:orientation="horizontal">
+                    <ImageView android:id="@+id/appIcon" android:visibility="gone"
+                        android:layout_width="96dp" android:layout_height="96dp"
+                        android:contentDescription="@null"/>
+                    <ImageView android:id="@+id/arrow" android:visibility="gone"
+                        android:layout_width="48dp" android:layout_height="24dp"
+                        android:src="@drawable/nav_back" android:rotation="180"
+                        app:tint="@color/secondary_text" android:alpha="0.65"
+                        android:contentDescription="@null"/>
+                    <ImageView android:id="@+id/image" android:contentDescription="@null"
+                        android:layout_width="128dp" android:layout_height="128dp"/>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/captions" android:visibility="gone"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <TextView android:id="@+id/appCaption" android:layout_width="0dp"
+                        android:layout_weight="1" android:layout_height="wrap_content"
+                        android:gravity="center" android:text="@string/app_original"
+                        android:textSize="14sp" android:textColor="@color/secondary_text"/>
+                    <Space android:layout_width="48dp" android:layout_height="1dp"/>
+                    <TextView android:layout_width="0dp" android:layout_weight="1"
+                        android:layout_height="wrap_content" android:gravity="center"
+                        android:text="@string/pack_caption" android:textSize="14sp"
+                        android:textColor="@color/secondary_text"/>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/selector" android:visibility="gone"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <ImageButton android:id="@+id/previous" android:layout_width="48dp"
+                        android:layout_height="48dp" android:src="@drawable/preview_chevron"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="@string/previous_entry"/>
+                    <TextView android:id="@+id/entry" android:layout_width="0dp"
+                        android:layout_weight="1" android:layout_height="wrap_content"
+                        android:accessibilityLiveRegion="polite" android:gravity="center"
+                        android:textSize="14sp" android:textColor="@color/primary_text"/>
+                    <ImageButton android:id="@+id/next" android:layout_width="48dp"
+                        android:layout_height="48dp" android:src="@drawable/preview_chevron"
+                        android:rotation="180" android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="@string/next_entry"/>
+                </LinearLayout>
                 <TextView android:id="@+id/name" android:layout_marginTop="16dp"
                     android:layout_width="match_parent" android:layout_height="wrap_content"
                     android:gravity="center" android:textSize="22sp" android:fontFamily="sans-serif-medium"

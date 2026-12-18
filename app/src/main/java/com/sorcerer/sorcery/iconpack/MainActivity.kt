@@ -178,7 +178,7 @@ class MainActivity : AppCompatActivity() {
         super.onDestroy()
     }
 
-    private fun select(icon: Icon, source: IconCellBinding) {
+    private fun select(icon: Icon, source: IconCellBinding, entries: List<LaunchEntry>) {
         if (picker) {
             val bitmap = BitmapFactory.decodeResource(resources, icon.resource)
             setResult(RESULT_OK, Intent().setData(Uri.parse("android.resource://$packageName/${icon.resource}"))
@@ -186,7 +186,7 @@ class MainActivity : AppCompatActivity() {
                 .putExtra(Intent.EXTRA_SHORTCUT_ICON_RESOURCE, icon.resource))
             finish()
         } else if (preview == null) {
-            preview = IconPreview(this, icon, source).apply {
+            preview = IconPreview(this, icon, source, entries).apply {
                 setOnDismissListener { preview = null }
                 show()
             }
