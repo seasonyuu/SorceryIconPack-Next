@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Pinduoduo · 拼多多</title>
+  <!-- Heart redrawn from Pinduoduo 8.36.0. Stacked cards follow SorcererXW's JD and Taobao icons. -->
+  <defs>
+    <rect id="back" x="42" y="26" width="172" height="105" rx="16"/>
+    <rect id="front" x="26" y="49" width="204" height="181" rx="16"/>
+    <clipPath id="edge"><use href="#front"/></clipPath>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <filter id="contact" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur stdDeviation="1.25"/>
+    </filter>
+    <linearGradient id="red" x2="0" y2="1">
+      <stop stop-color="#fa151e"/>
+      <stop offset="1" stop-color="#f40009"/>
+    </linearGradient>
+    <linearGradient id="shade" gradientUnits="userSpaceOnUse" x1="94" y1="86" x2="185" y2="177">
+      <stop stop-color="#80000a" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#80000a" stop-opacity=".05"/>
+    </linearGradient>
+    <g id="heart" fill-rule="evenodd">
+      <!-- Dress, shirt, glass and fruit -->
+      <path d="M17 54L54 28V80Z M37 44L41 47L45 44V49L44 51L49 61Q41 65 33 61L38 51L37 49Z"/>
+      <path d="M57 28L94 54L57 80Z M60 49L67 45Q70 50 73 45L80 49L77 53L76 52V62H64V52L63 53Z"/>
+      <path d="M98 54L135 28V80Z M117 44H130Q131 54 125 56V60L129 62H118L122 60V56Q116 54 117 44Z"/>
+      <path d="M138 28L175 54L138 80Z M143 55a8 8 0 1 0 16 0a8 8 0 1 0-16 0 M151 46Q145 46 145 41Q150 41 151 46Z"/>
+      <!-- Handbag, fish -->
+      <path d="M17 57L53 83L17 109Z M26 78Q30 70 35 78Q39 78 39 87Q39 91 35 91H26Q21 91 23 83Q23 78 26 78 M28 78H33Q30 74 28 78"/>
+      <path d="M175 57L139 83L175 109Z M150 83Q152 79 158 78L163 74V79L168 81L172 78V88L168 85L163 87V92L158 88Q152 87 150 83"/>
+      <!-- Shoe, camera, watch and mug -->
+      <path d="M17 112L54 86V138Z M32 118Q34 115 41 114L47 103Q52 103 50 109L49 119H47V111Q45 113 43 119Q36 121 32 118"/>
+      <path d="M57 86L94 112L57 138Z M61 108Q61 106 64 106H66L68 103H73L75 106H78Q80 106 80 108V117Q80 119 78 119H63Q61 119 61 117Z M65 112a5 5 0 1 0 10 0a5 5 0 1 0-10 0 M67 112a3 3 0 1 0 6 0a3 3 0 1 0-6 0"/>
+      <path d="M98 112L135 86V138Z M117 112a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0-13 0 M119 105L120 102H127L128 105Q123 103 119 105 M119 119L120 122H127L128 119Q123 121 119 119"/>
+      <path d="M138 86L175 112L138 138Z M143 106H158V109C164 109 164 117 158 117Q158 121 154 121H147Q143 121 143 117Z M158 111V115Q163 113 158 111 M145 101h2v3h-2Z M151 101h2v3h-2Z"/>
+      <!-- Umbrella and carton -->
+      <path d="M57 141L94.5 115V167Z M71 141Q73 132 81 131V129H83V131Q91 132 93 141Q87 139 83.5 141V147C83.5 153 76 153 76 146H79Q80.5 151 80.5 146V141Q76 139 71 141"/>
+      <path d="M97.5 115L135 141L97.5 167Z M103 136H116V149H103Z M103 134L110 129L116 134Z"/>
+      <path d="M83 64H89V73H93V78H89V83L92 82V88L89 89V99Q89 104 81 104L79 98H83V91L78 93L76 86L83 85V78H78V73H83Z
+               M95 73H99L95 66L101 64L105 72L109 64L115 66L111 73H116V79H112V85H117V91H112V104H106V91H102Q102 100 97 105L92 101Q96 97 96 91H94V85H96V79H95Z M102 79V85H106V79Z"/>
+    </g>
+  </defs>
+  <g transform="translate(0 4.5)" opacity=".2" filter="url(#shadow)">
+    <use href="#back"/><use href="#front"/>
+  </g>
+  <use href="#back" fill="#c51923"/>
+  <path fill="#fff" opacity=".2" d="M42 42Q43 26 58 26H198Q213 26 214 42Q211 29 198 29H58Q45 29 42 42"/>
+  <use href="#front" y="-1" opacity=".15" filter="url(#contact)"/>
+  <use href="#front" fill="url(#red)"/>
+  <g clip-path="url(#edge)">
+    <g transform="translate(37.76 47) scale(.94)">
+      <!-- Sweep each tile by (80, 80). A single nonzero fill keeps overlaps at the same opacity. -->
+      <path fill="url(#shade)" d="M17 54L54 28L134 108L134 160L97 134Z
+        M57 28L94 54L174 134L137 160L57 80Z
+        M98 54L135 28L215 108L215 160L178 134Z
+        M138 28L175 54L255 134L218 160L138 80Z
+        M17 57L53 83L133 163L97 189L17 109Z
+        M139 83L175 57L255 137L255 189L219 163Z
+        M17 112L54 86L134 166L134 218L97 192Z
+        M57 86L94 112L174 192L137 218L57 138Z
+        M98 112L135 86L215 166L215 218L178 192Z
+        M138 86L175 112L255 192L218 218L138 138Z
+        M57 141L94.5 115L174.5 195L174.5 247L137 221Z
+        M97.5 115L135 141L215 221L177.5 247L97.5 167Z"/>
+      <use href="#heart" y="2" opacity=".24" filter="url(#contact)"/>
+      <use href="#heart" fill="#fff"/>
+    </g>
+    <path fill="#fff" opacity=".2" d="M26 68a16 16 0 0 1 16-16h172a16 16 0 0 1 16 16V48H26Z"/>
+    <path opacity=".17" d="M26 211a16 16 0 0 0 16 16h172a16 16 0 0 0 16-16V231H26Z"/>
+  </g>
+</svg>

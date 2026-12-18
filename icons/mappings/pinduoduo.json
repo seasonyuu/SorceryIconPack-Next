@@ -1,0 +1,10 @@
+{
+  "name": "拼多多",
+  "components": [
+    "com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.ui.activity.MainFrameActivity"
+  ],
+  "aliases": [
+    "Pinduoduo",
+    "PDD"
+  ]
+}
