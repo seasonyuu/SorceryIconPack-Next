@@ -106,7 +106,22 @@ class RepositoryTest {
         val entries = listOf(LaunchEntry("New", "$pkg/org.example.New"), LaunchEntry("Alias", "$pkg/org.example.Alias"))
         val catalog = IconRepository(listOf(icon), emptySet(), entries, emptyArray())
         assertEquals(listOf(icon), catalog.gridItems("installed"))
+        assertEquals(entries.reversed(), catalog.installedEntriesByIcon[tg.id])
         assertEquals(entries, catalog.requestable)
+    }
+
+    @Test fun comparisonPrefersExactComponentsThenOrdersByNameAndComponent() {
+        val main = repo.installed.single()
+        val other = LaunchEntry("Beta", "other/other.Main")
+        val first = LaunchEntry("Beta", "other/other.Alias")
+        val fallback = LaunchEntry("Alpha", "other/other.New")
+        val icon = tg.copy(components = tg.components + other.component + first.component)
+        val catalog = IconRepository(listOf(icon), emptySet(),
+            listOf(fallback, main, other, first, main, fallback), emptyArray())
+
+        assertEquals(listOf(first, other, main, fallback), catalog.installedEntriesByIcon[tg.id])
+        assertEquals(listOf(icon), catalog.gridItems("installed"))
+        assertTrue(catalog.searchAll("Alpha").isEmpty())
     }
 
     @Test fun ambiguousPackageRequiresAnExactComponentEvenWithMultipleAliases() {
@@ -119,6 +134,8 @@ class RepositoryTest {
         val unmatched = catalog(listOf(alias))
         assertTrue(unmatched.gridItems("installed").isEmpty())
         assertTrue(unmatched.hasArtwork(alias))
+        assertTrue(unmatched.installedEntriesByIcon.isEmpty())
+        assertEquals(repo.installed, catalog(repo.installed + alias).installedEntriesByIcon[tg.id])
         assertEquals(listOf(tg), catalog(repo.installed + alias).gridItems("installed"))
     }
 

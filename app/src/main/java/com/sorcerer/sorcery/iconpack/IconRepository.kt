@@ -69,12 +69,15 @@ class IconRepository(
             }
         }
     }
-    private val installedIcons by lazy {
-        val ids = installed.mapNotNullTo(hashSetOf()) { entry ->
-            byComponent[entry.component]?.id ?: iconIdByPackage[entry.pkg]
-        }
-        icons.filter { it.id in ids }
+    val installedEntriesByIcon: Map<String, List<LaunchEntry>> by lazy {
+        installed.distinctBy { it.component }
+            .sortedWith(compareBy({ it.component !in byComponent }, { it.name.lowercase() }, { it.component }))
+            .mapNotNull { entry ->
+                val id = byComponent[entry.component]?.id ?: iconIdByPackage[entry.pkg]
+                id?.let { it to entry }
+            }.groupBy({ it.first }, { it.second })
     }
+    private val installedIcons by lazy { icons.filter { it.id in installedEntriesByIcon } }
     private val recentIcons = icons.filter { it.id in recent }
     val tabKeys = run {
         val categories = icons.flatMapTo(sortedSetOf()) { it.categories }

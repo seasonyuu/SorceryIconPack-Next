@@ -67,4 +67,9 @@
     <string name="unmatched_only">仅显示未适配图标</string>
     <string name="supported_app">已适配</string>
     <string name="unmapped_entry">已有图标 · 启动入口未适配</string>
+    <string name="app_original">应用原图</string>
+    <string name="original_unavailable">原图不可用</string>
+    <string name="previous_entry">上一个启动入口</string>
+    <string name="next_entry">下一个启动入口</string>
+    <string name="entry_position">%1$s  %2$d/%3$d</string>
 </resources>

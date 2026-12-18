@@ -1,9 +1,15 @@
 package com.sorcerer.sorcery.iconpack
 
 import android.animation.ValueAnimator
+import android.content.ComponentName
+import android.content.pm.PackageManager
+import android.content.res.Resources
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Rect
+import android.graphics.drawable.TransitionDrawable
+import android.os.Build
+import android.provider.Settings
 import android.view.View
 import android.view.ViewGroup.LayoutParams.MATCH_PARENT
 import android.view.Window
@@ -14,13 +20,26 @@ import androidx.appcompat.app.AppCompatDialog
 import androidx.core.animation.doOnEnd
 import androidx.core.graphics.drawable.toDrawable
 import androidx.core.view.doOnPreDraw
+import androidx.core.view.isVisible
 import androidx.core.view.updateLayoutParams
+import androidx.lifecycle.lifecycleScope
 import com.sorcerer.sorcery.iconpack.databinding.DialogIconPreviewBinding
 import com.sorcerer.sorcery.iconpack.databinding.IconCellBinding
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 /** A transparent window lets the icon and its visible label travel outside the preview panel. */
-internal class IconPreview(activity: MainActivity, icon: Icon, private val source: IconCellBinding) :
-    AppCompatDialog(activity) {
+internal class IconPreview(
+    activity: MainActivity,
+    private val icon: Icon,
+    private val source: IconCellBinding,
+    private val entries: List<LaunchEntry>
+) : AppCompatDialog(activity) {
+    private val scope = activity.lifecycleScope
+    private var loadIcon: Job? = null
+    private var index = 0
     private val ui = DialogIconPreviewBinding.inflate(layoutInflater)
     private val original = source.image.drawable
     private var animator: ValueAnimator? = null
@@ -37,9 +56,13 @@ internal class IconPreview(activity: MainActivity, icon: Icon, private val sourc
         }
         ui.name.text = icon.name
         ui.image.setImageResource(icon.resource)
-        val packages = icon.components.map { it.substringBefore('/') }.distinct()
-        ui.details.text = listOf(icon.id, packages.joinToString("\n")
-            .ifEmpty { context.getString(R.string.alternate) }).joinToString("\n")
+        if (entries.isEmpty()) {
+            val packages = icon.components.map { it.substringBefore('/') }.distinct()
+            ui.details.text = listOf(icon.id, packages.joinToString("\n")
+                .ifEmpty { context.getString(R.string.alternate) }).joinToString("\n")
+        } else {
+            setupComparison()
+        }
         ui.root.background = Color.BLACK.toDrawable()
         ui.close.setOnClickListener { close() }
         ui.root.setOnClickListener { close() }
@@ -52,6 +75,82 @@ internal class IconPreview(activity: MainActivity, icon: Icon, private val sourc
         ui.root.doOnPreDraw {
             if (!closing) animatePreview()
         }
+    }
+
+    private fun setupComparison() {
+        ui.appIcon.isVisible = true
+        ui.arrow.isVisible = true
+        ui.captions.isVisible = true
+        ui.image.contentDescription = icon.name
+        val maxSize = ui.appIcon.layoutParams.width
+        ui.images.addOnLayoutChangeListener { row, _, _, _, _, _, _, _, _ ->
+            val size = minOf(maxSize, (row.width - ui.arrow.width) / 2).coerceAtLeast(1)
+            for (view in listOf(ui.appIcon, ui.image)) {
+                if (view.layoutParams.width != size) view.updateLayoutParams {
+                    width = size
+                    height = size
+                }
+            }
+            val captionWidth = size * 2 + ui.arrow.width
+            if (ui.captions.layoutParams.width != captionWidth) {
+                ui.captions.updateLayoutParams { width = captionWidth }
+            }
+        }
+        ui.selector.isVisible = entries.size > 1
+        ui.previous.setOnClickListener { showEntry((index + entries.size - 1) % entries.size) }
+        ui.next.setOnClickListener { showEntry((index + 1) % entries.size) }
+        showEntry(0)
+    }
+
+    private fun showEntry(position: Int) {
+        if (closing) return
+        index = position
+        val entry = entries[index]
+        val ambiguous = entries.any { it != entry && it.name == entry.name && it.pkg == entry.pkg }
+        val detail = if (ambiguous) entry.component.replace('/', '\n') else entry.pkg
+        ui.details.text = listOf(icon.id, detail).joinToString("\n")
+        ui.entry.text = context.getString(R.string.entry_position, entry.name, index + 1, entries.size)
+        ui.appIcon.contentDescription = entry.name
+        loadIcon?.cancel()
+        loadIcon = scope.launch {
+            val pm = context.packageManager
+            val drawable = withContext(Dispatchers.IO) {
+                try {
+                    ComponentName.unflattenFromString(entry.component)?.let { component ->
+                        // PackageManager.getActivityIcon can return the active desktop icon pack on vivo.
+                        val activity = pm.getActivityInfo(component, 0)
+                        val id = activity.iconResource
+                        if (id == 0) null else pm.getResourcesForApplication(activity.applicationInfo)
+                            .getDrawable(id, null)
+                    }
+                } catch (_: PackageManager.NameNotFoundException) {
+                    null
+                } catch (_: Resources.NotFoundException) {
+                    null
+                } catch (_: SecurityException) {
+                    null
+                }
+            }
+            ui.appCaption.setText(if (drawable == null) R.string.original_unavailable else R.string.app_original)
+            val previous = ui.appIcon.drawable
+            val next = drawable ?: pm.defaultActivityIcon
+            if (previous == null || !animationsEnabled()) {
+                ui.appIcon.setImageDrawable(next)
+            } else {
+                val from = if (previous is TransitionDrawable) previous.getDrawable(1) else previous
+                val transition = TransitionDrawable(arrayOf(from, next))
+                transition.isCrossFadeEnabled = true
+                ui.appIcon.setImageDrawable(transition)
+                transition.startTransition(150)
+            }
+        }
+    }
+
+    // TransitionDrawable does not follow the system animator setting on its own.
+    private fun animationsEnabled() = if (Build.VERSION.SDK_INT >= 26) {
+        ValueAnimator.areAnimatorsEnabled()
+    } else {
+        Settings.Global.getFloat(context.contentResolver, Settings.Global.ANIMATOR_DURATION_SCALE, 1f) > 0f
     }
 
     private fun animatePreview() {
@@ -79,6 +178,10 @@ internal class IconPreview(activity: MainActivity, icon: Icon, private val sourc
 
             // Fade stationary text in over the second half of the same reversible timeline.
             val textAlpha = (2f * time - 1f).coerceIn(0f, 1f)
+            ui.appIcon.alpha = textAlpha
+            ui.arrow.alpha = 0.65f * textAlpha
+            ui.captions.alpha = textAlpha
+            ui.selector.alpha = textAlpha
             ui.details.alpha = textAlpha
             ui.close.alpha = textAlpha
             if (label == null) ui.name.alpha = textAlpha
@@ -144,10 +247,12 @@ internal class IconPreview(activity: MainActivity, icon: Icon, private val sourc
     private fun close() {
         if (closing) return
         closing = true
+        loadIcon?.cancel()
         if (!ui.root.isLaidOut) dismiss() else animator?.reverse() ?: animatePreview()
     }
 
     override fun dismiss() {
+        loadIcon?.cancel()
         animator?.removeAllListeners()
         animator?.cancel()
         source.image.alpha = 1f
