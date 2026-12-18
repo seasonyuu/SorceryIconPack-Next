@@ -1,0 +1,12 @@
+{
+  "name": "NIO",
+  "category": "cars",
+  "components": [
+    "cn.com.weilaihui3/com.nio.nioapp.cn.helper.ui.activity.SplashActivity"
+  ],
+  "aliases": [
+    "蔚来",
+    "蔚来汽车",
+    "Weilai"
+  ]
+}
