@@ -1,0 +1,11 @@
+{
+  "name": "Walmart",
+  "components": [
+    "cn.walmart.app/cn.walmart.app.SplashActivity"
+  ],
+  "aliases": [
+    "沃尔玛",
+    "沃尔玛中国",
+    "Wal-Mart"
+  ]
+}

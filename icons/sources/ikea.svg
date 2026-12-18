@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>IKEA · 宜家家居</title>
+  <!-- Storefront concept using the blue and yellow of IKEA China 5.25.0. -->
+  <defs>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <rect id="wall" x="13" y="42" width="230" height="168" rx="10"/>
+    <clipPath id="edge"><use href="#wall"/></clipPath>
+    <path id="sign" fill-rule="evenodd" d="M0 0H24L23 3V36L24 39H0L1 36V3Z
+      M34 0H57L56 3V17L68 2L67 0H92L78 17L93 39H66L67 37L56 21V36L57 39H34L35 36V3Z
+      M98 0H141V12L138 11H120V15H136V24H120V28H138L141 27V39H98L99 36V3Z
+      M159 0H190L204 39H180L179 34H164L162 39H145L160 3Z M171 10L167 25H176Z"/>
+    <path id="entry" d="M116 210V157L126 139H221L231 157V210Z"/>
+  </defs>
+  <use href="#wall" y="4.5" opacity=".2" filter="url(#blur)"/>
+  <use href="#wall" fill="#0058a2"/>
+  <g clip-path="url(#edge)">
+    <path fill="#004886" d="M13 129H243V210H13Z"/>
+    <path fill="#003767" opacity=".38" d="M36 109L145 218H255V122L207 74L185 86L164 75L146 90L119 75L89 90L67 75L54 91L37 74Z"/>
+    <g transform="translate(36 74) scale(.9)">
+      <use href="#sign" y="3" filter="url(#blur)" opacity=".3"/>
+      <use href="#sign" fill="#ffd800"/>
+    </g>
+    <path fill="#82ceee" d="M13 161H100V182H13Z"/>
+    <path stroke="#003d74" stroke-width="5" d="M36 161V182M59 161V182M82 161V182"/>
+    <use href="#entry" x="3" y="3" opacity=".28" filter="url(#blur)"/>
+    <use href="#entry" fill="#ffbd00"/>
+    <path fill="#143855" d="M130 167H217V210H130Z"/>
+    <path fill="#6fb4d7" d="M135 173H158V210H135Z M189 173H212V210H189Z"/>
+    <path fill="#ffdf18" d="M116 157H231L221 139H126Z"/>
+    <use href="#wall" y="3" fill="none" stroke="white" stroke-opacity=".17" stroke-width="6"/>
+    <use href="#wall" y="-3" fill="none" stroke="black" stroke-opacity=".15" stroke-width="6"/>
+  </g>
+</svg>

@@ -16,6 +16,34 @@ class RepositoryTest {
         assertEquals(listOf(icons[1]), catalog.gridItems(catalog.tabKeys.first()))
     }
 
+    @Test fun topicsRequireExplicitMembershipAndKeepVendorTabs() {
+        val keyboard = alt.copy(id = "ai_type_keyboard")
+        val chat = alt.copy(id = "chatgpt", category = "ai")
+        val deepSeek = alt.copy(id = "deepseek", category = "ai")
+        val driving = alt.copy(id = "huawei_driving_mode", category = "cars")
+        val icons = listOf(keyboard, chat, deepSeek, driving)
+        val catalog = IconRepository(icons, emptySet(), emptyList(), icons.map { it.id }.toTypedArray())
+
+        assertEquals(listOf("all", "installed", "new", "huawei", "ai", "cars"), catalog.tabKeys)
+        assertEquals(listOf(chat, deepSeek), catalog.gridItems("ai"))
+        assertEquals(listOf(driving), catalog.gridItems("cars"))
+        assertEquals(listOf(driving), catalog.gridItems("huawei"))
+        assertEquals(icons, catalog.gridItems("all"))
+    }
+
+    @Test fun vivoTabOrdersCalendarDaysAndOnlyInstallsTheBaseIcon() {
+        val component = "com.bbk.calendar/com.bbk.calendar.MainActivity"
+        val base = alt.copy(id = "vivo_calendar", components = listOf(component))
+        val days = (1..31).map { alt.copy(id = "vivo_calendar_$it") }
+        val icons = (days + base + alt).sortedBy { it.id }
+        val catalog = IconRepository(icons, emptySet(), listOf(LaunchEntry("日历", component)), emptyArray())
+
+        assertTrue("vivo" in catalog.tabKeys)
+        assertEquals(listOf(base) + days, catalog.gridItems("vivo"))
+        assertEquals(listOf(base), catalog.gridItems("installed"))
+        assertEquals(listOf(base), catalog.searchAll("com.bbk.calendar"))
+    }
+
     @Test fun emptyUpdateOpensAll() {
         val catalog = IconRepository(listOf(alt), emptySet(), emptyList(), arrayOf("blue"))
         assertEquals(listOf("all", "installed", "new"), catalog.tabKeys)

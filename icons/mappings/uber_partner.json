@@ -1,5 +1,6 @@
 {
   "name": "Uber partner",
+  "category": "cars",
   "components": [
     "com.ubercab.driver/com.ubercab.driver.feature.launch.LauncherActivity"
   ]

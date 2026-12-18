@@ -1,5 +1,6 @@
 {
   "name": "Uber",
+  "category": "cars",
   "components": [
     "com.didi.echo/com.didi.echo.bussiness.splash.SplashActivity",
     "com.didi.echo/com.didi.echo.host.MainActivity",

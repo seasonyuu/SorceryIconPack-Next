@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Xiaomi Auto · 小米汽车</title>
+  <!-- Redrawn from the Xiaomi Auto 2.11.2 launcher badge. -->
+  <defs>
+    <filter id="blur" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <rect id="plate" x="26" y="26" width="204" height="204" rx="17"/>
+    <clipPath id="edge"><use href="#plate"/></clipPath>
+    <path id="badge" d="M128 18C213 18 238 43 238 128S213 238 128 238S18 213 18 128S43 18 128 18Z"/>
+    <clipPath id="face"><use href="#badge"/></clipPath>
+    <path id="mi" d="M63 86H119C149 86 157 93 157 123V168Q157 170 155 170H138Q136 170 136 168V124Q136 104 117 104H82V168Q82 170 80 170H63Q61 170 61 168V88Q61 86 63 86Z
+      M100 119H118Q120 119 120 121V168Q120 170 118 170H100Q98 170 98 168V121Q98 119 100 119Z
+      M175 86H192Q194 86 194 88V168Q194 170 192 170H175Q173 170 173 168V88Q173 86 175 86Z"/>
+  </defs>
+  <use href="#plate" y="4.5" filter="url(#blur)" opacity=".2"/>
+  <use href="#plate" fill="#292f37"/>
+  <g clip-path="url(#edge)">
+    <path fill="#10151a" opacity=".36" d="M68 193L115 240H240V115L193 68Z"/>
+    <use href="#plate" y="3" fill="none" stroke="white" stroke-opacity=".15" stroke-width="6"/>
+    <use href="#plate" y="-3" fill="none" stroke="black" stroke-opacity=".2" stroke-width="6"/>
+  </g>
+  <g transform="translate(128 128) scale(0.69) translate(-128 -128)">
+    <use href="#badge" y="4.5" filter="url(#blur)" opacity="0.35"/>
+    <use href="#badge" fill="#c8d2de"/>
+    <g clip-path="url(#face)">
+      <path fill="#e5eaf0" d="M0 0H256L0 256Z"/>
+      <path fill="#f5f8fa" d="M0 0H172L0 172Z"/>
+      <use href="#badge" y="3" fill="none" stroke="white" stroke-opacity=".7" stroke-width="6"/>
+      <use href="#badge" y="-3" fill="none" stroke="#475567" stroke-opacity=".28" stroke-width="6"/>
+      <use href="#mi" y="2" fill="white" opacity=".65"/>
+      <use href="#mi" fill="#252b33"/>
+    </g>
+  </g>
+</svg>

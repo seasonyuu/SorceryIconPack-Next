@@ -18,7 +18,14 @@ data class Icon(
     val id: String, val name: String, val resource: Int,
     val components: List<String>, val aliases: List<String>, val category: String
 ) : GridItem {
-    private val searchable = (listOf(id, name, category) + aliases + components).joinToString("\n")
+    val categories = buildSet {
+        if (category.isEmpty() || category in IconRepository.topicLabels) {
+            val prefix = id.substringBefore('_', "")
+            if (prefix in IconRepository.prefixLabels) add(prefix)
+        }
+        if (category.isNotEmpty()) add(category)
+    }
+    private val searchable = (listOf(id, name) + categories + aliases + components).joinToString("\n")
     fun matches(query: String) = searchable.contains(query.trim(), ignoreCase = true)
 }
 
@@ -70,8 +77,7 @@ class IconRepository(
     }
     private val recentIcons = icons.filter { it.id in recent }
     val tabKeys = run {
-        val categories = icons.mapTo(sortedSetOf()) { it.category }
-        categories.remove("")
+        val categories = icons.flatMapTo(sortedSetOf()) { it.categories }
         val first = if (recentIcons.isEmpty()) listOf("all", "installed", "new")
             else listOf("new", "installed", "all")
         first + categoryLabels.keys.filter { it in categories } + (categories - categoryLabels.keys - first)
@@ -87,12 +93,18 @@ class IconRepository(
         "all" -> sections
         "installed" -> installedIcons
         "new" -> recentIcons
-        else -> icons.filter { it.category == tab }
+        "vivo" -> icons.filter { tab in it.categories }.sortedBy {
+            // Launcher day suffixes are unpadded, so lexical order puts 10 before 2.
+            if (it.id.startsWith("vivo_calendar_"))
+                "vivo_calendar_" + it.id.removePrefix("vivo_calendar_").padStart(2, '0')
+            else it.id
+        }
+        else -> icons.filter { tab in it.categories }
     }
 
     companion object {
         // Preserve the original IconFlag order for categories present in this pack.
-        val categoryLabels = linkedMapOf(
+        internal val prefixLabels = linkedMapOf(
             "ali" to R.string.tab_ali,
             "baidu" to R.string.tab_baidu,
             "netease" to R.string.tab_netease,
@@ -105,8 +117,15 @@ class IconRepository(
             "flyme" to R.string.tab_flyme,
             "oneplus" to R.string.tab_oneplus,
             "huawei" to R.string.tab_huawei,
+            "vivo" to R.string.tab_vivo,
             "game" to R.string.tab_game
         )
+
+        internal val topicLabels = linkedMapOf(
+            "ai" to R.string.tab_ai,
+            "cars" to R.string.tab_cars
+        )
+        val categoryLabels = prefixLabels + topicLabels
 
         fun load(context: Context): IconRepository {
             val rows = JSONArray(context.assets.open("icons.json").bufferedReader().use { it.readText() })
@@ -119,9 +138,8 @@ class IconRepository(
                 }
                 val res = context.resources.getIdentifier(id, "drawable", context.packageName)
                 check(res != 0) { "Missing drawable $id" }
-                val group = id.substringBefore('_', "").takeIf { it in categoryLabels }.orEmpty()
                 Icon(id, row.getString("name"), res, strings("components"), strings("aliases"),
-                    row.optString("category", group))
+                    row.optString("category", ""))
             }
             val intent = Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER)
             val pm = context.packageManager

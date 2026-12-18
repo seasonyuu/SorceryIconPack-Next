@@ -1,0 +1,11 @@
+{
+  "name": "Xiaomi Auto",
+  "category": "cars",
+  "components": [
+    "com.mi.car.mobile/com.mi.car.mobile.LauncherActivity"
+  ],
+  "aliases": [
+    "小米汽车",
+    "Xiaomi EV"
+  ]
+}

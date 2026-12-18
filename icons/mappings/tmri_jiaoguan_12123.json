@@ -1,5 +1,6 @@
 {
   "name": "Tmri jiaoguan 12123",
+  "category": "cars",
   "components": [
     "com.tmri.app.main/com.tmri.app.ui.activity.TmriActivity"
   ]

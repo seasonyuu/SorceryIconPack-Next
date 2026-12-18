@@ -1,0 +1,12 @@
+{
+  "name": "Claude",
+  "category": "ai",
+  "components": [
+    "com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity"
+  ],
+  "aliases": [
+    "Anthropic",
+    "Claude AI",
+    "克劳德"
+  ]
+}

@@ -23,6 +23,8 @@ The Kotlin sources live in the [application package](src/main/java/com/sorcerer/
   Check Back during entry, outside taps and Close with animations slowed.
 - IconModel loads the repository on Dispatchers.IO.
 - IconRepository owns component matching, search and tabs.
+  Keep explicit topic labels separate from prefix labels so IDs like
+  ai_type_keyboard do not implicitly join the AI tab.
 - Installed prefers exact components and falls back only to a unique icon ID per package.
   Keep installed-name search and request eligibility based on exact components.
 - SearchPanel animates the title card into a global search surface. Keep its result list separate from the browsing grid and lock the drawer while searching.

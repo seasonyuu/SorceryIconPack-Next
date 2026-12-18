@@ -3,6 +3,7 @@
   "com.android.calendar/com.android.calendar.AllInOneActivity": "google_calendar_",
   "com.android.calendar/com.android.calendar.homepage.AllInOneActivity": "xiaomi_calendar_",
   "com.android.calendar/com.meizu.flyme.calendar.AllInOneActivity": "flyme_calendar_",
+  "com.bbk.calendar/com.bbk.calendar.MainActivity": "vivo_calendar_",
   "com.google.android.calendar/com.android.calendar.AllInOneActivity": "google_calendar_",
   "com.lenovo.calendar/com.lenovo.calendar.SplashActivity": "lenovo_calendar_",
   "com.lenovo.calendar/com.lenovo.calendar.splashpic.SplashActivity": "lenovo_calendar_",

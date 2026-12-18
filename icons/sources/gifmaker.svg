@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Kuaishou · 快手</title>
+  <!-- Camera redrawn from the supplied Kuaishou brand reference. -->
+  <defs>
+    <rect id="plate" x="26" y="26" width="204" height="204" rx="16"/>
+    <clipPath id="edge"><use href="#plate"/></clipPath>
+    <filter id="blur" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <g id="camera" transform="translate(26 29) scale(.51)">
+      <path fill-rule="evenodd" d="M229 77.5A72 72 0 1 0 221 159.5A62 62 0 1 0 229 77.5Z
+        M209.5 113A43 43 0 1 1 123.5 113A43 43 0 1 1 209.5 113Z
+        M303.5 123A32.75 32.75 0 1 1 238 123A32.75 32.75 0 1 1 303.5 123Z"/>
+      <path fill-rule="evenodd" d="M151 233.5Q163 197 201 197H281A52 52 0 0 1 333 249
+        V293A52 52 0 0 1 281 345H201Q163 345 151 308.5L105 332
+        A26 26 0 0 1 67 309V233A26 26 0 0 1 105 210Z
+        M176 250A25.5 25.5 0 0 1 201.5 224.5H280A25.5 25.5 0 0 1 305.5 250
+        V292A25.5 25.5 0 0 1 280 317.5H201.5A25.5 25.5 0 0 1 176 292Z
+        M95 247Q95 238 104 242L148.5 263.5V278.5L104 301Q95 305 95 296Z"/>
+    </g>
+  </defs>
+  <use href="#plate" y="4.5" opacity=".2" filter="url(#blur)"/>
+  <use href="#plate" fill="#ff4905"/>
+  <g clip-path="url(#edge)">
+    <path fill="#ae2400" opacity=".3" transform="translate(26 29) scale(.51)"
+          d="M115.6 163.9L353 401.3H410V174.7L314.6 79.3L238 83L217.4 62.1L136 74Z
+             M74.6 327.4L160 412.8H410V280L201 207L165 229L153 258L104.7 209.7L75 239Z"/>
+    <use href="#camera" y="3" filter="url(#blur)" opacity=".22"/>
+    <use href="#camera" fill="white"/>
+    <use href="#plate" y="1.5" fill="none" stroke="white" stroke-opacity=".2" stroke-width="3"/>
+    <use href="#plate" y="-1.5" fill="none" stroke="black" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

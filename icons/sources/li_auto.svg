@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>理想汽车 · Li Auto</title>
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="body" d="M12 178V148C12 121 26 115 40 100C51 75 66 44 80 42Q128 36 176 42C190 44 205 75 216 100C230 115 244 121 244 148V178Q244 210 210 213Q128 218 46 213Q12 210 12 178Z"/>
+    <clipPath id="edge"><use href="#body"/></clipPath>
+  </defs>
+  <use href="#body" y="4.5" opacity=".2" filter="url(#shadow)"/>
+  <use href="#body" fill="#193b40"/>
+  <g clip-path="url(#edge)">
+    <use href="#body" y="3" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="6"/>
+    <path fill="#36585b" d="M41 100C53 75 67 46 81 44Q110 41 138 42L81 99Z"/>
+    <path fill="#008779" d="M8 101Q128 97 248 101V135H8Z"/>
+    <path fill="#00685f" d="M8 107C40 128 216 128 248 107V220H8Z"/>
+    <path fill="#002d2b" opacity=".33" d="M26 115Q128 142 230 115V123C198 145 66 145 26 115Z"/>
+    <g fill="none" stroke-linecap="round">
+      <path stroke="#092c2e" stroke-width="17" d="M32 114C56 130 200 130 224 114"/>
+      <path stroke="#f4ffff" stroke-width="8" d="M46 119C82 128 174 128 210 119"/>
+      <path stroke="#ffb31a" stroke-width="8" d="M32 114L38 117M218 117L224 114"/>
+      <path stroke="#ffe791" stroke-width="3" d="M32 113L38 116M218 116L224 113"/>
+    </g>
+    <path fill="#004840" d="M8 179C40 203 216 203 248 179V220H8Z"/>
+    <g fill="#123538">
+      <rect x="26" y="142" width="23" height="41" rx="9"/>
+      <rect x="207" y="142" width="23" height="41" rx="9"/>
+    </g>
+    <path stroke="#9fe8dc" stroke-width="7" stroke-linecap="round" d="M37.5 153V164M218.5 153V164"/>
+  </g>
+</svg>

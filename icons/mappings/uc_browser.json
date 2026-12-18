@@ -1,9 +1,46 @@
 {
-  "name": "Uc browser",
+  "name": "UC Browser",
   "components": [
     "com.UCMobile.internet.org/com.UCMobile.main.UCMobile",
     "com.UCMobile.intl/com.UCMobile.main.UCMobile",
     "com.UCMobile/com.UCMobile.main.UCMobile",
-    "com.android.browser/com.UCMobile.main.UCMobile"
+    "com.android.browser/com.UCMobile.main.UCMobile",
+    "com.ucmobile.lite/com.UCMobile.main.UCMobile",
+    "com.ucmobile.lite/com.UCMobile.main.Activity18thLaunch",
+    "com.ucmobile.lite/com.UCMobile.main.Activity18thLaunchNoFilter",
+    "com.ucmobile.lite/com.UCMobile.main.Activity19thLaunch",
+    "com.ucmobile.lite/com.UCMobile.main.Activity20thLaunch",
+    "com.ucmobile.lite/com.UCMobile.main.Activity21stLaunch",
+    "com.ucmobile.lite/com.UCMobile.main.Activity6thLaunch",
+    "com.ucmobile.lite/com.UCMobile.main.Activity6thLaunchNoFilter",
+    "com.ucmobile.lite/com.UCMobile.main.AexerLaunch",
+    "com.ucmobile.lite/com.UCMobile.main.AexerLaunchNoFilter",
+    "com.ucmobile.lite/com.UCMobile.main.BenefitLv1Launch",
+    "com.ucmobile.lite/com.UCMobile.main.BenefitLv2Launch",
+    "com.ucmobile.lite/com.UCMobile.main.BenefitLv3Launch",
+    "com.ucmobile.lite/com.UCMobile.main.BenefitLv4Launch",
+    "com.ucmobile.lite/com.UCMobile.main.BenefitLv5Launch",
+    "com.ucmobile.lite/com.UCMobile.main.BenefitLv6Launch",
+    "com.ucmobile.lite/com.UCMobile.main.CyberLauncher",
+    "com.ucmobile.lite/com.UCMobile.main.Default18thLaunch",
+    "com.ucmobile.lite/com.UCMobile.main.Default18thLaunchNoFilter",
+    "com.ucmobile.lite/com.UCMobile.main.DefaultDailyLaunch",
+    "com.ucmobile.lite/com.UCMobile.main.DefaultDailyLaunchNoFilter",
+    "com.ucmobile.lite/com.UCMobile.main.DefaultWorldCupLaunch",
+    "com.ucmobile.lite/com.UCMobile.main.DefaultWorldCupLaunchNoFilter",
+    "com.ucmobile.lite/com.UCMobile.main.DefaultWorldCupUULaunch",
+    "com.ucmobile.lite/com.UCMobile.main.DefaultWorldCupUULaunchNoFilter",
+    "com.ucmobile.lite/com.UCMobile.main.FestivalLaunch",
+    "com.ucmobile.lite/com.UCMobile.main.FestivalLaunchNoFilter",
+    "com.ucmobile.lite/com.UCMobile.main.MentalLaunch",
+    "com.ucmobile.lite/com.UCMobile.main.MentalLaunchNoFilter",
+    "com.ucmobile.lite/com.UCMobile.main.NormalUULaunch",
+    "com.ucmobile.lite/com.UCMobile.main.NormalUULaunchNoFilter"
+  ],
+  "aliases": [
+    "UC浏览器",
+    "UC浏览器极速版",
+    "UC Browser Lite",
+    "UC极速版"
   ]
 }
