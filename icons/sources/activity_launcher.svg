@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>活动启动器</title>
+  <!-- Redrawn for Sorcery from the Activity Launcher launcher icon. -->
+  <defs>
+    <rect id="base" x="53" y="12" width="150" height="228" rx="15"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <clipPath id="screen"><rect x="63" y="36" width="130" height="180" rx="3"/></clipPath>
+    <g id="rocket">
+      <path d="M128 48Q142 60 146 76H110Q114 60 128 48ZM109 81H147Q151 99 143 126H113Q105 99 109 81ZM104 105L108 125Q98 126 94 132Q92 113 104 105ZM152 105L148 125Q158 126 162 132Q164 113 152 105Z"/>
+      <circle cx="128" cy="186" r="19"/>
+      <rect transform="rotate(0 128 186)" x="123" y="161" width="10" height="12" rx="2"/>
+      <rect transform="rotate(45 128 186)" x="123" y="161" width="10" height="12" rx="2"/>
+      <rect transform="rotate(90 128 186)" x="123" y="161" width="10" height="12" rx="2"/>
+      <rect transform="rotate(135 128 186)" x="123" y="161" width="10" height="12" rx="2"/>
+      <rect transform="rotate(180 128 186)" x="123" y="161" width="10" height="12" rx="2"/>
+      <rect transform="rotate(225 128 186)" x="123" y="161" width="10" height="12" rx="2"/>
+      <rect transform="rotate(270 128 186)" x="123" y="161" width="10" height="12" rx="2"/>
+      <rect transform="rotate(315 128 186)" x="123" y="161" width="10" height="12" rx="2"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#394c59"/>
+  <g clip-path="url(#edge)">
+    <g clip-path="url(#screen)">
+      <rect x="63" y="36" width="130" height="180" fill="#7295a6"/>
+      <path d="M128 48L203 123V229H137L104 191L131 166L94 132L113 88Z" fill="#5e8091"/>
+      <use href="#rocket" fill="#fff"/>
+      <circle cx="128" cy="186" r="10" fill="#5e8091"/>
+      <path fill="#ffcb59" d="M120 139C120 128 136 128 136 139Q136 145 128 156Q120 145 120 139Z"/>
+    </g>
+    <rect x="108" y="22" width="40" height="5" rx="2.5" fill="#192d38"/>
+    <circle cx="128" cy="228" r="7" fill="#728b9b"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

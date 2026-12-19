@@ -1,0 +1,11 @@
+{
+  "name": "fnOS Photos",
+  "components": [
+    "com.trim.photo/com.trim.app.SplashActivity"
+  ],
+  "aliases": [
+    "飞牛相册",
+    "飞牛照片",
+    "fn Photos"
+  ]
+}

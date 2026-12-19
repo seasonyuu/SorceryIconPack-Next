@@ -1,0 +1,10 @@
+{
+  "name": "fnOS Music",
+  "components": [
+    "com.trim.music/com.trim.music.SplashActivity"
+  ],
+  "aliases": [
+    "飞牛音乐",
+    "fn Music"
+  ]
+}

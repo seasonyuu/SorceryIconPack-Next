@@ -1,0 +1,10 @@
+{
+  "name": "Feishu",
+  "components": [
+    "com.ss.android.lark/com.ss.android.lark.main.app.MainActivity"
+  ],
+  "aliases": [
+    "飞书",
+    "Lark"
+  ]
+}

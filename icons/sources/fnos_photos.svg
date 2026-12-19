@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>飞牛相册</title>
+  <!-- Redrawn for Sorcery from the fnOS Photos launcher icon. -->
+  <defs>
+    <path id="base" d="M128 10Q154 28 164 40Q181 37 210 44Q217 73 214 90Q226 100 244 126Q226 152 214 162Q217 179 210 208Q181 215 164 212Q154 224 128 242Q102 224 92 212Q75 215 46 208Q39 179 42 162Q30 152 12 126Q30 100 42 90Q39 73 46 44Q75 37 92 40Q102 28 128 10Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="petal" d="M128 126L91 41Q102 28 128 10Q154 28 165 41Z"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#fff"/>
+  <g clip-path="url(#edge)">
+    <use href="#petal" transform="rotate(0 128 126)" fill="#ffc44b"/>
+    <use href="#petal" transform="rotate(45 128 126)" fill="#ff995d"/>
+    <use href="#petal" transform="rotate(90 128 126)" fill="#ff7353"/>
+    <use href="#petal" transform="rotate(135 128 126)" fill="#f171a9"/>
+    <use href="#petal" transform="rotate(180 128 126)" fill="#9571da"/>
+    <use href="#petal" transform="rotate(225 128 126)" fill="#42baff"/>
+    <use href="#petal" transform="rotate(270 128 126)" fill="#39ca92"/>
+    <use href="#petal" transform="rotate(315 128 126)" fill="#8cd460"/>
+    <path transform="rotate(0 128 126)" fill="#acbd47" d="M128 126Q72 74 92 40Q142 56 128 126Z"/>
+    <path transform="rotate(45 128 126)" fill="#ffad40" d="M128 126Q72 74 92 40Q142 56 128 126Z"/>
+    <path transform="rotate(90 128 126)" fill="#f55e3c" d="M128 126Q72 74 92 40Q142 56 128 126Z"/>
+    <path transform="rotate(135 128 126)" fill="#e44972" d="M128 126Q72 74 92 40Q142 56 128 126Z"/>
+    <path transform="rotate(180 128 126)" fill="#b454ba" d="M128 126Q72 74 92 40Q142 56 128 126Z"/>
+    <path transform="rotate(225 128 126)" fill="#647ce1" d="M128 126Q72 74 92 40Q142 56 128 126Z"/>
+    <path transform="rotate(270 128 126)" fill="#37aeaf" d="M128 126Q72 74 92 40Q142 56 128 126Z"/>
+    <path transform="rotate(315 128 126)" fill="#4aba66" d="M128 126Q72 74 92 40Q142 56 128 126Z"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

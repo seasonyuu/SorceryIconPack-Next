@@ -1,0 +1,12 @@
+{
+  "name": "Xiaomi Speaker",
+  "components": [
+    "com.xiaomi.mico/com.xiaomi.mico.splash.SplashActivity"
+  ],
+  "aliases": [
+    "小米音箱",
+    "小爱音箱",
+    "小爱同学",
+    "Mi Speaker"
+  ]
+}

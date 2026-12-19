@@ -1,0 +1,10 @@
+{
+  "name": "Activity Launcher",
+  "components": [
+    "de.szalkowski.activitylauncher.oss/de.szalkowski.activitylauncher.MainActivity"
+  ],
+  "aliases": [
+    "活动启动器",
+    "活动管理器"
+  ]
+}

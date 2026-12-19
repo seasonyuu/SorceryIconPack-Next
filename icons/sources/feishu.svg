@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>飞书</title>
+  <!-- Redrawn for Sorcery from the Feishu launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <g id="bird">
+      <path fill="#00d1bb" d="M60 72Q58 70 62 70H124Q130 70 133 75Q145 90 149 109L113 136Q94 99 60 72Z"/>
+      <path fill="#153d9e" d="M91 147C126 132 126 104 164 104Q181 104 198 111C187 121 186 137 177 149Q153 176 91 147Z"/>
+      <path fill="#3971ff" d="M54 107Q54 104 57 107C91 141 148 174 177 146C154 187 96 198 57 172Q54 170 54 167Z"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#fff"/>
+  <g clip-path="url(#edge)">
+    <use href="#bird" y="3" opacity=".15" filter="url(#soft)"/>
+    <use href="#bird"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

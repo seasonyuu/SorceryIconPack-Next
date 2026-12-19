@@ -1,0 +1,11 @@
+{
+  "name": "Mi Fitness",
+  "components": [
+    "com.mi.health/com.xiaomi.fitness.login.SplashActivity"
+  ],
+  "aliases": [
+    "小米运动健康",
+    "Xiaomi Fitness",
+    "小米健康"
+  ]
+}
