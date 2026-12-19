@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>ProxyPin</title>
+  <!-- Redrawn for Sorcery from the ProxyPin launcher icon. -->
+  <defs>
+    <circle id="base" cx="128" cy="126" r="116"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="loop" d="M105 116L96 108C69 85 38 123 63 144Q81 160 102 141L151 96C191 61 243 119 204 157Q174 184 143 155L135 148L146 137L156 146C183 168 215 131 190 109Q173 93 152 112L103 157C63 192 11 134 50 96Q80 69 111 98L117 104Z"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#fff"/>
+  <g clip-path="url(#edge)">
+    <use href="#loop" y="4" fill="#187fce" opacity=".22" filter="url(#soft)"/>
+    <use href="#loop" fill="#209afa"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

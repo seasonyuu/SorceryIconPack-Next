@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>GKD</title>
+  <!-- Redrawn for Sorcery from the GKD launcher icon. -->
+  <defs>
+    <circle id="base" cx="128" cy="126" r="116"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="mark" d="M89 80L115 54L124 63L98 89ZM132 63L141 54L167 80L158 89ZM128 67L154 93L128 119L102 93ZM95 137Q100 165 98 195H55Q61 157 95 137ZM102 133Q128 122 154 133L152 195H105Q106 159 102 133ZM162 136Q193 152 202 195H160Z"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#fafafa"/>
+  <g clip-path="url(#edge)">
+    <use href="#mark" y="4" opacity=".16" filter="url(#soft)"/>
+    <use href="#mark" fill="#23232a"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

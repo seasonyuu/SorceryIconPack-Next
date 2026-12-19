@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>iDroid</title>
+  <!-- Redrawn for Sorcery from the iDroid launcher icon. -->
+  <defs>
+    <path id="base" d="M50 103Q50 64 84 41L72 19A3.5 3.5 0 0 1 78 15L90 37Q128 18 166 37L178 15A3.5 3.5 0 0 1 184 19L172 41Q206 64 206 103ZM50 111H206V192Q206 230 168 230H88Q50 230 50 192ZM20 123A11 11 0 0 1 42 123V180A11 11 0 0 1 20 180ZM214 123A11 11 0 0 1 236 123V180A11 11 0 0 1 214 180Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="apple" d="M128 145Q128 132 145 130Q144 141 128 145ZM125 151Q125 141 119 133L124 131Q129 138 129 151C160 131 183 169 157 204C146 218 139 208 128 208S109 218 98 203Q93 195 90 184C100 178 100 165 90 160Q100 139 125 151Z"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#39d986"/>
+  <g clip-path="url(#edge)">
+    <g fill="#fff">
+      <circle cx="94" cy="68" r="8"/>
+      <circle cx="162" cy="68" r="8"/>
+      <use href="#apple" fill="#15805a" opacity=".29" y="4" filter="url(#soft)"/>
+      <use href="#apple"/>
+    </g>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

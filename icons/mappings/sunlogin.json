@@ -1,0 +1,11 @@
+{
+  "name": "Sunlogin",
+  "components": [
+    "com.oray.sunlogin/com.oray.sunlogin.application.Main"
+  ],
+  "aliases": [
+    "向日葵远程控制",
+    "向日葵",
+    "Sunlogin Remote Control"
+  ]
+}

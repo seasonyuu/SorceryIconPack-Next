@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Shizuku-Next</title>
+  <!-- Redrawn for Sorcery from the Shizuku-Next launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="blue" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#578aff"/><stop offset="1" stop-color="#1835d8"/>
+    </linearGradient>
+    <path id="hex" d="M107 60H174Q178 60 180 64L214 120Q216 124 214 128L180 184Q178 188 174 188H107L68 124Z"/>
+    <path id="fast" d="M145 88Q145 79 152 85L177 105Q182 109 177 113L152 134Q145 139 145 131ZM169 87Q169 80 176 85L201 105Q206 109 201 113L176 134Q169 139 169 131V124L183 113Q188 109 183 105L169 94Z"/>
+    <path id="cat" d="M10 130L30 123Q39 96 53 86Q56 83 60 86Q76 98 84 121Q107 124 121 141Q142 136 168 144Q173 146 171 151Q165 174 151 190Q155 218 141 242H10Z"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="url(#blue)"/>
+  <g clip-path="url(#edge)">
+    <use href="#hex" y="5" opacity=".18" filter="url(#soft)"/>
+    <use href="#hex" fill="#647eff"/>
+    <use href="#fast" y="4" opacity=".23" filter="url(#soft)"/>
+    <use href="#fast" fill="#f6f7ff"/>
+    <use href="#cat" y="-2" opacity=".12" filter="url(#soft)"/>
+    <use href="#cat" fill="#f7f9ff"/>
+    <path fill="#a2afff" d="M40 126Q45 110 55 101Q64 110 67 121Q51 121 40 126ZM133 152Q145 150 159 153Q155 166 147 177Q142 161 133 152Z"/>
+    <circle cx="53" cy="156" r="7" fill="#3144cd"/>
+    <circle cx="106" cy="184" r="7" fill="#3144cd"/>
+    <path d="M16 185Q69 183 113 239H16Z" fill="#dce4ff"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

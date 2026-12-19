@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Haven</title>
+  <!-- Redrawn for Sorcery from the Haven launcher icon. -->
+  <defs>
+    <rect id="base" x="16" y="38" width="224" height="178" rx="16"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="prompt" d="M61 107L73 95L134 141L73 187L61 175L108 141ZM140 164H193V177H140Z"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#1b1b32"/>
+  <g clip-path="url(#edge)">
+    <path fill="#30304a" d="M16 38H240V72H16Z"/>
+    <circle cx="38" cy="55" r="5" fill="#ff778a"/>
+    <circle cx="55" cy="55" r="5" fill="#ffcf69"/>
+    <circle cx="72" cy="55" r="5" fill="#64d6ad"/>
+    <path fill="#101023" opacity=".65" d="M73 95L134 141L157 164H193L244 215V222H108L73 187L112 158L61 107Z"/>
+    <use href="#prompt" fill="white"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

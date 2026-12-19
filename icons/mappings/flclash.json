@@ -1,0 +1,9 @@
+{
+  "name": "FlClash",
+  "components": [
+    "com.follow.clash/com.follow.clash.MainActivity"
+  ],
+  "aliases": [
+    "Fl Clash"
+  ]
+}
