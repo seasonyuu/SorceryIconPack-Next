@@ -1,0 +1,13 @@
+{
+  "name": "vivo smart remote",
+  "components": [
+    "com.vivo.smartremote/com.vivo.smartremote.ui.MainActivity"
+  ],
+  "aliases": [
+    "vivo 智能遥控",
+    "vivo智能遥控",
+    "OriginOS 智能遥控",
+    "vivo 遥控器",
+    "vivo Remote"
+  ]
+}

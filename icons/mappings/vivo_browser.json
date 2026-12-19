@@ -1,0 +1,12 @@
+{
+  "name": "vivo browser",
+  "components": [
+    "com.vivo.browser/com.vivo.browser.BrowserActivity"
+  ],
+  "aliases": [
+    "vivo 浏览器",
+    "vivo浏览器",
+    "OriginOS 浏览器",
+    "Web Browser"
+  ]
+}

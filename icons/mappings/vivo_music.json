@@ -1,0 +1,13 @@
+{
+  "name": "vivo music",
+  "components": [
+    "com.android.bbkmusic/com.android.bbkmusic.WidgetToTrackActivity"
+  ],
+  "aliases": [
+    "vivo 音乐",
+    "vivo音乐",
+    "OriginOS 音乐",
+    "i音乐",
+    "vivo 音乐播放器"
+  ]
+}

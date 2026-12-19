@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>vivo 原子笔记</title>
+  <!-- Redrawn for Sorcery from the vivo notes launcher icon. -->
+  <defs>
+    <path id="base" d="M25 66Q25 55 36 52L89 38L167 142V46Q167 34 179 34H219Q231 34 231 46V188Q231 198 220 201L167 218L89 114V207Q89 219 77 219H37Q25 219 25 207Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="fold" x1="0" x2="1" y1="0" y2="0">
+      <stop stop-color="#ed9100"/>
+      <stop offset=".45" stop-color="#ffad00"/>
+      <stop offset="1" stop-color="#ffbf15"/>
+    </linearGradient>
+  </defs>
+  <use href="#base" y="4" opacity=".22" filter="url(#soft)"/>
+  <use href="#base" fill="#ffcc45"/>
+  <g clip-path="url(#edge)">
+    <path d="M25 66L89 48V36L25 53Z" fill="#ffdf7c"/>
+    <path d="M167 207L231 187V204L167 220Z" fill="#ffe388"/>
+    <path d="M89 34H167V222H89Z" fill="url(#fold)"/>
+    <path d="M41 154H73M41 171H73M41 188H65" stroke="#ffefb7" stroke-width="5" stroke-linecap="round"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

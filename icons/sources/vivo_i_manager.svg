@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>vivo 手机管家</title>
+  <!-- Redrawn for Sorcery from the vivo iManager launcher icon. -->
+  <defs>
+    <path id="base" d="M26 51Q128 -11 230 51V127C230 177 192 205 128 242C64 205 26 177 26 127Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-35%" y="-35%" width="170%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="facet" d="M51 66Q128 22 205 66V126Q205 165 128 211Q51 165 51 126Z"/>
+    <clipPath id="inset"><use href="#facet"/></clipPath>
+  </defs>
+  <use href="#base" y="4" opacity=".22" filter="url(#soft)"/>
+  <use href="#base" fill="#0bc3a2"/>
+  <g clip-path="url(#edge)">
+    <path fill="#00a78b" d="M128 121L231 51V243H128Z"/>
+    <use href="#facet" y="3" opacity=".12" filter="url(#soft)"/>
+    <use href="#facet" fill="#92eddd"/>
+    <g clip-path="url(#inset)">
+      <path fill="#58d9c6" d="M128 111L205 66V213H128Z"/>
+      <path fill="#f1fffd" d="M51 66L128 111L205 66V25H51Z"/>
+      <path fill="#c6edee" d="M51 66Q128 34 205 66V27H51Z"/>
+    </g>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>vivo 主题</title>
+  <!-- Redrawn for Sorcery from the vivo themes launcher icon. -->
+  <defs>
+    <path id="base" d="M69 21H187Q200 21 200 34V108Q200 133 178 142L149 154V219A21 21 0 0 1 107 219V154L78 142Q56 133 56 108V34Q56 21 69 21Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-35%" y="-35%" width="170%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="band" d="M56 95H200V120H56Z"/>
+  </defs>
+  <g transform="translate(115 125) rotate(36) scale(.95) translate(-128 -128)">
+  <use href="#base" y="4" opacity=".22" filter="url(#soft)"/>
+  <use href="#base" fill="#ff8657"/>
+  <g clip-path="url(#edge)">
+    <path fill="#ff6b60" d="M56 21H96V98H56Z"/>
+    <path fill="#ffac53" d="M162 21H201V98H162Z"/>
+    <path fill="#e9574c" d="M56 77Q102 99 140 76T200 68V105H56Z"/>
+    <path fill="#fff" d="M54 94H205V158H54Z"/>
+    <use href="#band" fill="#ffe0cf"/>
+    <path fill="#e9ebef" d="M77 120H200V160H141Z"/>
+    <path fill="#f16c46" d="M128 154H156V242H128Z"/>
+    <circle cx="128" cy="217" r="7" fill="#ffe1ce"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+  </g>
+</svg>

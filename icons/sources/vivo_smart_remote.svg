@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>vivo 智能遥控</title>
+  <!-- Redrawn for Sorcery from the vivo smart remote launcher icon. -->
+  <defs>
+    <rect id="base" x="54" y="13" width="148" height="226" rx="32"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-35%" y="-35%" width="170%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="pad" fill-rule="evenodd" d="M128 59a58 58 0 1 1 0 116a58 58 0 1 1 0-116M128 92a25 25 0 1 0 0 50a25 25 0 1 0 0-50"/>
+    <path id="arrow" d="M128 67L139 80H117Z"/>
+  </defs>
+  <use href="#base" y="4" opacity=".22" filter="url(#soft)"/>
+  <use href="#base" fill="#373c48"/>
+  <g clip-path="url(#edge)">
+    <path fill="#272b37" d="M86 158L172 79L212 119V253H181Z"/>
+    <circle cx="86" cy="39" r="10" fill="#ff6666"/>
+    <path d="M157 39H173" stroke="#747b89" stroke-width="8" stroke-linecap="round"/>
+    <use href="#pad" y="4" filter="url(#soft)" opacity=".3"/>
+    <use href="#pad" fill="#f8f9fc"/>
+    <g fill="#373c48">
+      <use href="#arrow"/>
+      <use href="#arrow" transform="rotate(90 128 117)"/>
+      <use href="#arrow" transform="rotate(180 128 117)"/>
+      <use href="#arrow" transform="rotate(270 128 117)"/>
+    </g>
+    <path d="M88 205H111M145 205H168" stroke="#737987" stroke-width="15" stroke-linecap="round"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

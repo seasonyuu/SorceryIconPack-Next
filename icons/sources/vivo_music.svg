@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>vivo 音乐</title>
+  <!-- A record sleeve with the single-note mark from vivo Music. -->
+  <defs>
+    <circle id="record" cx="150" cy="128" r="95"/>
+    <clipPath id="disc"><use href="#record"/></clipPath>
+    <rect id="sleeve" x="13" y="28" width="166" height="200" rx="15"/>
+    <clipPath id="edge"><use href="#sleeve"/></clipPath>
+    <filter id="soft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="note" fill-rule="evenodd" d="M104 116V81Q104 75 110 73L142 64Q149 62 149 69V83Q149 88 144 90L126 95V153A42 42 0 1 1 104 116Z
+      M84 133A20 20 0 1 0 84 173A20 20 0 1 0 84 133Z"/>
+  </defs>
+  <use href="#record" y="4" opacity=".22" filter="url(#soft)"/>
+  <use href="#record" fill="#25252b"/>
+  <g clip-path="url(#disc)">
+    <path fill="#414149" d="M150 128L219 38L244 78ZM150 128L240 187L208 222Z"/>
+    <g fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="2">
+      <circle cx="150" cy="128" r="80"/>
+      <circle cx="150" cy="128" r="67"/>
+    </g>
+    <circle cx="150" cy="128" r="44" fill="#ff5263"/>
+    <use href="#sleeve" x="4" y="2" opacity=".4" filter="url(#soft)"/>
+  </g>
+  <use href="#sleeve" y="4" opacity=".22" filter="url(#soft)"/>
+  <use href="#sleeve" fill="#ff5365"/>
+  <g clip-path="url(#edge)">
+    <path fill="#bc1b44" opacity=".36" d="M147 65L238 156V265H136L54 183L116 151L112 79Z"/>
+    <circle cx="84" cy="153" r="23" fill="#ff5365"/>
+    <use href="#note" y="3" opacity=".21" filter="url(#soft)"/>
+    <use href="#note" fill="#fff"/>
+    <use href="#sleeve" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#sleeve" y="-1.5" fill="none" stroke="#000" stroke-opacity=".14" stroke-width="3"/>
+  </g>
+</svg>
