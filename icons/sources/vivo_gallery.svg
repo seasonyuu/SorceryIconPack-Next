@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>vivo 相册</title>
+  <!-- Redrawn for Sorcery from the vivo gallery launcher icon. -->
+  <defs>
+    <rect id="base" x="27" y="28" width="202" height="200" rx="15" transform="rotate(-8 128 128)"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-35%" y="-35%" width="170%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <rect id="photo" x="26" y="40" width="204" height="178" rx="12"/>
+    <rect id="sky" x="36" y="50" width="184" height="151" rx="5"/>
+    <clipPath id="landscape"><use href="#sky"/></clipPath>
+  </defs>
+  <use href="#base" y="4" opacity=".22" filter="url(#soft)"/>
+  <use href="#base" fill="#b1cce5"/>
+  <g clip-path="url(#edge)">
+    <path fill="#90b3d8" d="M12 99L232 42V245H15Z"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+  <use href="#photo" y="4" opacity=".22" filter="url(#soft)"/>
+  <use href="#photo" fill="#fafafa"/>
+  <g clip-path="url(#landscape)">
+    <use href="#sky" fill="#53a5f7"/>
+    <circle cx="174" cy="82" r="15" fill="white"/>
+    <path fill="#93c6ff" d="M76 194L195 114L228 134V205H76Z"/>
+    <path fill="#ebf4ff" d="M33 154L110 102L223 172V205H33Z"/>
+    <path fill="#b4d5fc" d="M33 154L110 102V161L171 205H33Z"/>
+  </g>
+</svg>

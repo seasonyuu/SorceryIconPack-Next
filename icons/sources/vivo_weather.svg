@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>vivo 天气</title>
+  <!-- Redrawn for Sorcery from the vivo weather launcher icon. -->
+  <defs>
+    <circle id="base" cx="174" cy="84" r="62"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-35%" y="-35%" width="170%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="cloudBody" x1="0" y1="0" x2=".25" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".58" stop-color="#f0f6fb"/>
+      <stop offset="1" stop-color="#d1e3f4"/>
+    </linearGradient>
+    <linearGradient id="front" x1=".5" y1="0" x2=".55" y2="1">
+      <stop stop-color="#f8fcff"/>
+      <stop offset="1" stop-color="#c0d7ec"/>
+    </linearGradient>
+    <path id="cloud" d="M64 218A52 52 0 0 1 45 118A70 70 0 0 1 182 110A54 54 0 1 1 189 218Z"/>
+    <clipPath id="cloudEdge"><use href="#cloud"/></clipPath>
+  </defs>
+  <use href="#base" y="4" opacity=".22" filter="url(#soft)"/>
+  <use href="#base" fill="#ffca38"/>
+  <g clip-path="url(#edge)">
+    <path d="M109 70L153 63L238 148H109Z" fill="#ff9e20"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+  <use href="#cloud" y="4" filter="url(#soft)" opacity=".22"/>
+  <use href="#cloud" fill="url(#cloudBody)"/>
+  <g clip-path="url(#cloudEdge)">
+    <path fill="#b7d1e8" opacity=".55" d="M73 218Q101 164 151 124Q179 102 216 115L252 150V224H73Z"/>
+    <circle cx="64" cy="166" r="52" fill="url(#cloudBody)"/>
+    <path fill="url(#front)" d="M58 218Q84 216 111 185L161 135Q198 98 246 149V224H58Z"/>
+    <use href="#cloud" y="1.5" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3"/>
+    <use href="#cloud" fill="none" stroke="#789dbc" stroke-opacity=".35" stroke-width="3"/>
+  </g>
+</svg>

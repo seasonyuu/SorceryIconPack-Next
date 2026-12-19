@@ -1,0 +1,13 @@
+{
+  "name": "vivo recorder",
+  "components": [
+    "com.android.bbksoundrecorder/com.android.activity.ReclistActivity"
+  ],
+  "aliases": [
+    "vivo 录音机",
+    "vivo录音机",
+    "OriginOS 录音机",
+    "vivo 录音",
+    "Sound Recorder"
+  ]
+}

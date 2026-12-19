@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>vivo 电子邮件</title>
+  <!-- Redrawn for Sorcery from the vivo email launcher icon. -->
+  <defs>
+    <path id="base" d="M16 101Q16 94 23 89L43 75V43Q43 30 56 30H200Q213 30 213 43V75L233 89Q240 94 240 101V208Q240 224 224 224H32Q16 224 16 208Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-35%" y="-35%" width="170%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <rect id="letter" x="43" y="30" width="170" height="151" rx="13"/>
+  </defs>
+  <use href="#base" y="4" opacity=".22" filter="url(#soft)"/>
+  <use href="#base" fill="#2464bd"/>
+  <g clip-path="url(#edge)">
+    <use href="#letter" y="3" filter="url(#soft)" opacity=".22"/>
+    <use href="#letter" fill="#fafcff"/>
+    <path d="M79 71H177M79 91H177M79 111H143" stroke="#afc9e5" stroke-width="8" stroke-linecap="round"/>
+    <path d="M16 95L128 166L240 95V227H16Z" fill="#4798f8"/>
+    <path d="M16 224L240 95V230H16Z" fill="#2579e2"/>
+    <path d="M13 224L121 149Q128 144 135 149L243 224Z" fill="#67b6ff"/>
+    <path d="M16 95L111 155M240 95L139 153" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

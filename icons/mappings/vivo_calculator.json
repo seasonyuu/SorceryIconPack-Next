@@ -1,0 +1,11 @@
+{
+  "name": "vivo calculator",
+  "components": [
+    "com.android.bbkcalculator/com.android.bbkcalculator.Calculator"
+  ],
+  "aliases": [
+    "vivo 计算器",
+    "vivo计算器",
+    "OriginOS 计算器"
+  ]
+}

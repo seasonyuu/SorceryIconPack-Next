@@ -1,0 +1,12 @@
+{
+  "name": "vivo email",
+  "components": [
+    "com.vivo.email/com.vivo.email.activity.Welcome"
+  ],
+  "aliases": [
+    "vivo 电子邮件",
+    "vivo电子邮件",
+    "OriginOS 电子邮件",
+    "vivo 邮箱"
+  ]
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>vivo 录音机</title>
+  <!-- Redrawn for Sorcery from the vivo recorder launcher icon. -->
+  <defs>
+    <circle id="base" cx="128" cy="128" r="117"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-35%" y="-35%" width="170%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <g id="wave" fill="none" stroke-width="7" stroke-linecap="round">
+      <path d="M37 122v12M49 116v24M61 105v46M73 116v24M85 94v68M97 107v42M109 80v96" stroke="#ff5954"/>
+      <path d="M127 100v56M139 66v124M151 85v86M163 101v54M175 109v38M187 97v62M199 112v32M211 119v18M223 123v10" stroke="#c1c9d1"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".22" filter="url(#soft)"/>
+  <use href="#base" fill="#30343b"/>
+  <g clip-path="url(#edge)">
+    <path fill="#191d24" opacity=".5" d="M121 42L267 188V256H141L34 149V128L114 83Z"/>
+    <use href="#wave" y="3" filter="url(#soft)" opacity=".35"/>
+    <use href="#wave"/>
+    <path d="M118 44V212" stroke="#ff4947" stroke-width="6" stroke-linecap="round"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>
