@@ -1,0 +1,9 @@
+{
+  "name": "Termux",
+  "components": [
+    "com.termux/com.termux.app.TermuxActivity"
+  ],
+  "aliases": [
+    "终端"
+  ]
+}

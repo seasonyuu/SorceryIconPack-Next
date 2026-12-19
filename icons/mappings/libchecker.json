@@ -1,0 +1,9 @@
+{
+  "name": "LibChecker",
+  "components": [
+    "com.absinthe.libchecker/com.absinthe.libchecker.domain.home.ui.MainActivity"
+  ],
+  "aliases": [
+    "应用架构查看器"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Tailscale",
+  "components": [
+    "com.tailscale.ipn/com.tailscale.ipn.MainActivity"
+  ]
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Termux</title>
+  <!-- Redrawn from the Termux 0.118.1 launcher icon. -->
+  <defs>
+    <rect id="base" x="22" y="22" width="212" height="212" rx="27"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.1"/>
+    </filter>
+    <linearGradient id="shade" gradientUnits="userSpaceOnUse" x1="90" y1="90" x2="226" y2="226">
+      <stop stop-color="#000" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".45"/>
+    </linearGradient>
+    <path id="mark" d="M57 81h21l43 57-43 57H57l43-57Zm78 100h64v14h-64Z"/>
+  </defs>
+  <use href="#base" y="4" opacity=".2" filter="url(#soft)"/>
+  <use href="#base" fill="#0b0b0b"/>
+  <g clip-path="url(#edge)">
+    <path fill="url(#shade)" d="M78 81l100 100h21l60 60v20H123l-66-66 43-57-43-57Z"/>
+    <use href="#mark" y="3" opacity=".24" filter="url(#soft)"/>
+    <use href="#mark" fill="white"/>
+    <path fill="#202020" d="M22 49a27 27 0 0 1 27-27h158a27 27 0 0 1 27 27Z"/>
+    <path stroke="#414141" stroke-width="2" d="M22 49h212"/>
+    <path stroke="#bcbcbc" stroke-width="7" stroke-linecap="round" d="M48 36h.1m13 0h.1m13 0h.1"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

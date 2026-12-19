@@ -1,0 +1,9 @@
+{
+  "name": "剪映",
+  "components": [
+    "com.lemon.lv/com.vega.main.MainActivity"
+  ],
+  "aliases": [
+    "Jianying"
+  ]
+}
