@@ -1,6 +1,10 @@
 {
   "name": "Maimai",
   "components": [
-    "com.taou.maimai/com.taou.maimai.SplashActivity"
+    "com.taou.maimai/com.taou.maimai.SplashActivity",
+    "com.taou.maimai/com.taou.maimai.MainActivity"
+  ],
+  "aliases": [
+    "脉脉"
   ]
 }

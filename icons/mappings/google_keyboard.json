@@ -2,6 +2,10 @@
   "name": "Google keyboard",
   "components": [
     "com.google.android.inputmethod.latin/com.android.inputmethod.latin.setup.SetupActivity",
-    "com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.framework.core.LauncherActivity"
+    "com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.framework.core.LauncherActivity",
+    "com.google.android.inputmethod.latin/com.google.android.libraries.inputmethod.launcher.LauncherActivity"
+  ],
+  "aliases": [
+    "Gboard"
   ]
 }

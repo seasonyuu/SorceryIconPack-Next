@@ -1,6 +1,10 @@
 {
   "name": "Unionpay wallet",
   "components": [
-    "com.unionpay/com.unionpay.activity.UPActivityWelcome"
+    "com.unionpay/com.unionpay.activity.UPActivityWelcome",
+    "com.unionpay/com.unionpay.activity.UPActivityMain"
+  ],
+  "aliases": [
+    "云闪付"
   ]
 }

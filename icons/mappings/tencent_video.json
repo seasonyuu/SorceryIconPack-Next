@@ -4,6 +4,10 @@
     "com.tencent.qqlive/com.tencent.qqlive.activity.WelcomeActivity",
     "com.tencent.qqlive/com.tencent.qqlive.ona.activity.StartActivity",
     "com.tencent.qqlive/com.tencent.qqlive.ona.activity.WelcomeActivity",
-    "com.tencent.qqlivehd/com.tencent.qqlivehd.activity.WelcomeActivity"
+    "com.tencent.qqlivehd/com.tencent.qqlivehd.activity.WelcomeActivity",
+    "com.tencent.qqlive/com.tencent.qqlive.ona.activity.SplashHomeActivity"
+  ],
+  "aliases": [
+    "腾讯视频"
   ]
 }

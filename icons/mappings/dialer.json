@@ -46,6 +46,10 @@
     "com.lenovo.ideafriend/com.lenovo.ideafriend.alias.DialtactsActivity",
     "com.motorola.blur/com.motorola.blur.ViewIdentitiesFacetActivity",
     "com.yulong.android.contacts/com.yulong.android.contacts.dial.DialActivity",
-    "com.zui.contacts/com.android.newcontact.vl.activity.DialpadShutcut"
+    "com.zui.contacts/com.android.newcontact.vl.activity.DialpadShutcut",
+    "com.android.contacts/com.android.dialer.TwelveKeyDialer"
+  ],
+  "aliases": [
+    "电话"
   ]
 }

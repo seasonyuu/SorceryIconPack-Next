@@ -1,6 +1,7 @@
 {
   "name": "Apple music",
   "components": [
-    "com.apple.android.music/com.apple.android.music.onboarding.activities.SplashActivity"
+    "com.apple.android.music/com.apple.android.music.onboarding.activities.SplashActivity",
+    "com.apple.android.music/com.apple.android.music.common.MainActivity"
   ]
 }

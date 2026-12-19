@@ -1,7 +1,8 @@
 {
   "name": "Telegram",
   "components": [
-    "org.telegram.messenger/org.telegram.ui.LaunchActivity"
+    "org.telegram.messenger/org.telegram.ui.LaunchActivity",
+    "org.telegram.messenger/org.telegram.messenger.DefaultIcon"
   ],
   "aliases": [
     "电报"

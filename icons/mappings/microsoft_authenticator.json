@@ -1,6 +1,10 @@
 {
   "name": "Microsoft authenticator",
   "components": [
-    "com.azure.authenticator/com.azure.authenticator.ui.MainActivity"
+    "com.azure.authenticator/com.azure.authenticator.ui.MainActivity",
+    "com.azure.authenticator/com.azure.authenticator.ui.LaunchActivity"
+  ],
+  "aliases": [
+    "Authenticator"
   ]
 }

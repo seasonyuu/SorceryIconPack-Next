@@ -1,6 +1,10 @@
 {
   "name": "Open vpn",
   "components": [
-    "net.openvpn.openvpn/net.openvpn.openvpn.OpenVPNClient"
+    "net.openvpn.openvpn/net.openvpn.openvpn.OpenVPNClient",
+    "net.openvpn.openvpn/net.openvpn.unified.MainActivity"
+  ],
+  "aliases": [
+    "OpenVPN Connect"
   ]
 }

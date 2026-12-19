@@ -3,6 +3,10 @@
   "components": [
     "com.dianping.v1/com.dianping.base.permission.PermissionActivity",
     "com.dianping.v1/com.dianping.main.guide.SplashScreenActivity",
-    "com.dianping.v1/com.dianping.main.permission.PermissionActivity"
+    "com.dianping.v1/com.dianping.main.permission.PermissionActivity",
+    "com.dianping.v1/com.dianping.v1.NovaMainActivity"
+  ],
+  "aliases": [
+    "大众点评"
   ]
 }

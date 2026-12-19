@@ -1,6 +1,10 @@
 {
   "name": "Xiaohongshu",
   "components": [
-    "com.xingin.xhs/com.xingin.xhs.activity.SplashActivity"
+    "com.xingin.xhs/com.xingin.xhs.activity.SplashActivity",
+    "com.xingin.xhs/com.xingin.xhs.index.v2.IndexActivityV2"
+  ],
+  "aliases": [
+    "小红书"
   ]
 }

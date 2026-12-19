@@ -2,6 +2,10 @@
   "name": "Baidu maps",
   "components": [
     "com.baidu.BaiduMap/com.baidu.BaiduMap.BaiduMap",
-    "com.baidu.BaiduMap/com.baidu.baidumaps.WelcomeScreen"
+    "com.baidu.BaiduMap/com.baidu.baidumaps.WelcomeScreen",
+    "com.baidu.BaiduMap/com.baidu.baidumaps.WelcomeScreen.Alias0"
+  ],
+  "aliases": [
+    "百度地图"
   ]
 }

@@ -1,6 +1,10 @@
 {
   "name": "Unicom",
   "components": [
-    "com.sinovatech.unicom.ui/com.sinovatech.unicom.ui.WelcomeClient"
+    "com.sinovatech.unicom.ui/com.sinovatech.unicom.ui.WelcomeClient",
+    "com.sinovatech.unicom.ui/com.sinovatech.unicom.basic.ui.activity.WelcomeClient"
+  ],
+  "aliases": [
+    "中国联通"
   ]
 }

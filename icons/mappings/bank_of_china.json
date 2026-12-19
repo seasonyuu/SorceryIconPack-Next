@@ -2,6 +2,10 @@
   "name": "Bank of china",
   "components": [
     "com.chinamworld.bocmbci/com.chinamworld.bocmbci.biz.DexActivity",
-    "com.forms/com.forms.start.ActStart"
+    "com.forms/com.forms.start.ActStart",
+    "com.chinamworld.bocmbci/com.boc.bocsoft.mobile.bocmobile.buss.system.splash.SplashActivity"
+  ],
+  "aliases": [
+    "中国银行"
   ]
 }
