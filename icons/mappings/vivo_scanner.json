@@ -1,0 +1,13 @@
+{
+  "name": "vivo scanner",
+  "components": [
+    "com.vivo.vtouch/com.wibo.bigbang.ocr.ui.SplashActivity"
+  ],
+  "aliases": [
+    "vivo 扫描",
+    "vivo扫描",
+    "OriginOS 扫描",
+    "vivo 扫描仪",
+    "OCR"
+  ]
+}

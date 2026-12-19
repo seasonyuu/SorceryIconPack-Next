@@ -1,0 +1,13 @@
+{
+  "name": "vivo feedback",
+  "components": [
+    "com.bbk.iqoo.feedback/com.bbk.iqoo.feedback.ui.activities.SplashPrivacyActivity"
+  ],
+  "aliases": [
+    "vivo 意见反馈",
+    "vivo意见反馈",
+    "OriginOS 意见反馈",
+    "vivo 反馈",
+    "客户服务"
+  ]
+}

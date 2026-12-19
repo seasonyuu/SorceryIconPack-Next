@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>vivo 官网</title>
+  <!-- Redrawn for Sorcery from the vivo Space launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <g id="logo" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M48 115L65 143L82 115M98 115V143M114 115L131 143L148 115"/>
+      <rect x="160" y="115" width="47" height="28" rx="14"/>
+      <path d="M98 99V100" stroke-width="11"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#415bfa"/>
+  <g clip-path="url(#edge)">
+    <path fill="#1938be" opacity=".46" d="M48 118L63 135L85 112L99 126L102 115L102 94L131 123L151 112L165 125L202 115L254 167V252H163L61 146Z"/>
+    <use href="#logo" fill="none" stroke="#000" opacity=".16" filter="url(#soft)" y="3"/>
+    <use href="#logo" fill="none" stroke="white"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

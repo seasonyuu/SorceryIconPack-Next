@@ -1,0 +1,12 @@
+{
+  "name": "vivo photography",
+  "components": [
+    "com.vivo.symmetry/com.vivo.symmetry.launch.SplashActivity"
+  ],
+  "aliases": [
+    "vivo 摄影",
+    "vivo摄影",
+    "OriginOS 摄影",
+    "vivo 影像"
+  ]
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>vivo 蓝心小V</title>
+  <!-- Redrawn for Sorcery from the vivo BlueLM launcher icon. -->
+  <defs>
+    <circle id="base" cx="128" cy="128" r="117"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="sky" x1="0" x2=".75" y2="1">
+      <stop stop-color="#b3f1ff"/><stop offset=".65" stop-color="#5dbafa"/><stop offset="1" stop-color="#5384ee"/>
+    </linearGradient>
+    <linearGradient id="wave" x1=".2" x2=".9" y1="0" y2=".9">
+      <stop stop-color="#1e70ed"/><stop offset=".58" stop-color="#63acff"/><stop offset="1" stop-color="#aba1f4"/>
+    </linearGradient>
+    <path id="swell" d="M0 167C69 186 122 122 169 82Q232 31 263 160V264H0Z"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#e5f5ff"/>
+  <g clip-path="url(#edge)">
+    <path fill="url(#sky)" d="M0 205C58 95 103 228 141 65Q159-7 238 65L260 249H0Z"/>
+    <path fill="white" opacity=".45" d="M4 95Q87 29 165 90L96 169L4 188Z"/>
+    <use href="#swell" y="-3" filter="url(#soft)" opacity=".1"/>
+    <use href="#swell" fill="url(#wave)"/>
+    <path fill="#fff" opacity=".19" d="M3 177Q146 263 253 120L261 260H5Z"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

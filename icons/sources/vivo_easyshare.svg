@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>vivo 互传</title>
+  <!-- Redrawn for Sorcery from the vivo EasyShare launcher icon. -->
+  <defs>
+    <path id="base" d="M128 69A74 74 0 1 0 128 187A74 74 0 1 0 128 69Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <circle id="right" cx="172.67" cy="128" r="74"/>
+    <linearGradient id="purple" x2="0" y2="1">
+      <stop stop-color="#7462ef"/><stop offset="1" stop-color="#a19af7"/>
+    </linearGradient>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#35dbe6"/>
+  <g clip-path="url(#edge)">
+    <use href="#right" fill="url(#purple)"/>
+    <path d="M128 69A74 74 0 0 1 128 187A74 74 0 0 1 128 69Z" fill="#546bef"/>
+    <path d="M128 69A74 74 0 0 1 128 187" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

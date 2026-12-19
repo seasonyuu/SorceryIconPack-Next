@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>vivo 摄影</title>
+  <!-- Redrawn for Sorcery from the vivo photography launcher icon. -->
+  <defs>
+    <rect id="base" x="15" y="36" width="226" height="184" rx="29"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="back" x1="0" x2=".12" y1="0" y2="1">
+      <stop stop-color="#ff4958"/><stop offset="1" stop-color="#ff9a39"/>
+    </linearGradient>
+    <circle id="lens" cx="116" cy="130" r="74"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#ff6951"/>
+  <g clip-path="url(#edge)">
+    <use href="#base" fill="url(#back)"/>
+    <path fill="#da4936" opacity=".44" d="M169 79L265 175V240H121L62 181Z"/>
+    <use href="#lens" y="4" filter="url(#soft)" opacity=".17"/>
+    <use href="#lens" fill="#fff2de"/>
+    <circle cx="116" cy="130" r="59" fill="#ffae80"/>
+    <circle cx="116" cy="130" r="43" fill="#ff7659"/>
+    <circle cx="116" cy="130" r="29" fill="#ffab4e"/>
+    <circle cx="202" cy="69" r="12" fill="#ffeb77"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

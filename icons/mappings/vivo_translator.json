@@ -1,0 +1,12 @@
+{
+  "name": "vivo translator",
+  "components": [
+    "com.vivo.translator/com.vivo.translator.view.activity.MainActivity"
+  ],
+  "aliases": [
+    "vivo 翻译机",
+    "vivo翻译机",
+    "OriginOS 翻译机",
+    "vivo 翻译"
+  ]
+}

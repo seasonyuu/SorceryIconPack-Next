@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>vivo 使用技巧</title>
+  <!-- Redrawn for Sorcery from the vivo tips launcher icon. -->
+  <defs>
+    <path id="base" d="M128 10A89 89 0 0 1 196 157Q170 183 170 196V207Q169 226 148 229Q144 243 128 243Q112 243 108 229Q87 226 86 207V196Q86 183 60 157A89 89 0 0 1 128 10Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="wire" d="M128 191V133L95 101L111 86L128 103L145 86L161 101L128 133" stroke-linejoin="round" stroke-linecap="round" stroke-width="10" fill="none"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#ffc54b"/>
+  <g clip-path="url(#edge)">
+    <path d="M149 83L222 156V226H129L123 189V137L92 104Z" fill="#f29a20" opacity=".57"/>
+    <use href="#wire" stroke="#fffbe0"/>
+    <path fill="#5b5352" d="M76 183H181V255H76Z"/>
+    <path stroke="#837974" stroke-width="8" d="M81 190H175M81 206H175"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>
