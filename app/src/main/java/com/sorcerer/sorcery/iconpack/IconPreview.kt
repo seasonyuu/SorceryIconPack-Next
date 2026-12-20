@@ -43,6 +43,12 @@ internal class IconPreview(
     private val loader = EntryIconLoader(activity.lifecycleScope, ::loadOriginal, ::renderOriginal)
     private var index = 0
     private val ui = DialogIconPreviewBinding.inflate(layoutInflater)
+    // The floating dialog stops at the system bars. Dim the edge-to-edge host behind it.
+    private val host = activity.window.decorView
+    private val scrim = Color.BLACK.toDrawable().apply { alpha = 0 }
+    private val resizeScrim = View.OnLayoutChangeListener { view, _, _, _, _, _, _, _, _ ->
+        scrim.setBounds(0, 0, view.width, view.height)
+    }
     private val original = source.image.drawable
     private var animator: ValueAnimator? = null
     private var closing = false
@@ -65,7 +71,9 @@ internal class IconPreview(
         } else {
             setupComparison()
         }
-        ui.root.background = Color.BLACK.toDrawable()
+        scrim.setBounds(0, 0, host.width, host.height)
+        host.overlay.add(scrim)
+        host.addOnLayoutChangeListener(resizeScrim)
         ui.close.setOnClickListener { close() }
         ui.root.setOnClickListener { close() }
         onBackPressedDispatcher.addCallback { close() }
@@ -178,7 +186,7 @@ internal class IconPreview(
         motion.addUpdateListener {
             val time = it.animatedFraction
             val progress = easing.getInterpolation(time)
-            ui.root.background.alpha = (112 * progress).toInt()
+            scrim.alpha = (112 * progress).toInt()
             ui.panel.background.alpha = (255 * progress).toInt()
             if (image == null) ui.image.alpha = progress
 
@@ -261,6 +269,8 @@ internal class IconPreview(
         loader.cancel()
         animator?.removeAllListeners()
         animator?.cancel()
+        host.removeOnLayoutChangeListener(resizeScrim)
+        host.overlay.remove(scrim)
         source.image.alpha = 1f
         source.label.alpha = 1f
         super.dismiss()
