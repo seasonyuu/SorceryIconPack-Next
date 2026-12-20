@@ -33,7 +33,6 @@
  </g>
  <use href="#pupil" transform="translate(124 102)"/>
  <use href="#pupil" transform="translate(181 103) scale(.83 1)"/>
- <path fill="#267e00" opacity=".15" d="M145 145L179 179L212 163L170 120Z"/>
  <rect x="142" y="116" width="26" height="36" rx="13" fill="#f58a00"/>
  <path fill="#913e23" d="M147 123H163V139A8 8 0 0 1 147 139Z"/>
  <path fill="#ffb5c0" d="M147 130Q160 133 160 145Q151 151 147 141Z"/>

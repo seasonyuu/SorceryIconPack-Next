@@ -4,16 +4,11 @@
   <defs>
     <circle id="base" cx="128" cy="128" r="117"/>
     <clipPath id="edge"><use href="#base"/></clipPath>
-    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
-      <feGaussianBlur stdDeviation="2.2"/>
-    </filter>
     <path id="headset" d="M53 138V120A75 75 0 0 1 203 120V142M53 138Q53 207 128 207" fill="none" stroke-width="16" stroke-linecap="round"/>
     <path id="ear" d="M66 107H53Q36 107 36 130Q36 153 53 153H66Z"/>
   </defs>
-  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
   <use href="#base" fill="#4c8cf7"/>
   <g clip-path="url(#edge)">
-    <path fill="#2663d4" opacity=".44" d="M181 53L264 136V256H119L69 204L53 127L86 70Z"/>
     <use href="#headset" stroke="white"/>
     <use href="#ear" fill="white"/>
     <use href="#ear" fill="white" transform="translate(256 0) scale(-1 1)"/>

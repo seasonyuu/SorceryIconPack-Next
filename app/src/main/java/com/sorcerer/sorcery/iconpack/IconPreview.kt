@@ -144,12 +144,11 @@ internal class IconPreview(
     }
 
     private fun renderOriginal(loading: Boolean, drawable: Drawable?) {
+        ui.appCaption.setText(originalCaption(loading, drawable != null))
         if (loading) {
             ui.appIcon.setImageDrawable(null)
-            ui.appCaption.setText(R.string.loading)
             return
         }
-        ui.appCaption.setText(if (drawable == null) R.string.original_unavailable else R.string.app_original)
         val next = drawable ?: context.packageManager.defaultActivityIcon
         if (ui.appIcon.isLaidOut && animationsEnabled()) {
             val transition = TransitionDrawable(arrayOf(Color.TRANSPARENT.toDrawable(), next))
@@ -276,6 +275,10 @@ internal class IconPreview(
         super.dismiss()
     }
 }
+
+// A wrapping loading message would move the icon and title after their animation endpoints are measured.
+internal fun originalCaption(loading: Boolean, hasIcon: Boolean): Int =
+    if (loading || hasIcon) R.string.app_original else R.string.original_unavailable
 
 /** Clear the previous result synchronously, even if the next lookup has to wait for IO. */
 internal class EntryIconLoader<T>(

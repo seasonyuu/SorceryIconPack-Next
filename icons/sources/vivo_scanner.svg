@@ -8,14 +8,18 @@
       <feGaussianBlur stdDeviation="2.2"/>
     </filter>
     <path id="sheet" d="M75 123L121 98Q128 94 135 98L181 123Q190 128 181 133L135 158Q128 162 121 158L75 133Q66 128 75 123Z"/>
+    <clipPath id="lower"><use href="#sheet" y="35"/></clipPath>
     <path id="corner" d="M59 90V72Q59 59 72 59H90" fill="none" stroke-width="13" stroke-linecap="round"/>
   </defs>
   <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
   <use href="#base" fill="#ffb73b"/>
   <g clip-path="url(#edge)">
-    <path fill="#de7f17" opacity=".38" d="M135 98L244 207V244H148L73 169L128 136Z"/>
+    <path fill="#de7f17" opacity=".32"
+          d="M184.11 114.22L242 172.11V242H146.11L71.89 167.78L100 147.89L71.89 119.78L128 99Z"/>
     <use href="#sheet" y="35" fill="#ffe1a0"/>
-    <use href="#sheet" y="4" filter="url(#soft)" opacity=".17"/>
+    <g clip-path="url(#lower)">
+      <use href="#sheet" y="-6" filter="url(#soft)" opacity=".15"/>
+    </g>
     <use href="#sheet" fill="#fff" y="-11"/>
     <path stroke="#ffca68" stroke-width="6" d="M109 116L130 128M121 109L148 124"/>
     <g stroke="white">

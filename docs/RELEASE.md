@@ -58,8 +58,29 @@ python3 tools/init-signing.py
 
 缺失配置时签名步骤应失败。不要使用调试密钥发布，不把凭据放在仓库、日志或对话里。不要在没有备份的情况下开始首次发布。后续版本必须使用相同证书。
 
-1. 手工提高 app/version.properties 的 VERSION_CODE，更新 VERSION_NAME 和两份 themeinfo.xml 及 themecfg.xml 版本信息。同步 icons/releases/版本号.json 和 CHANGELOG.md 的二级版本标题。将变更通过本仓库 PR 合并到 master。
-2. 使用 Android CI 的手动运行入口验证 21、27、33、35、36 的选图结果。使用至少两款真实桌面验证自动识别、应用图标和手选。确认新的 APK 可以覆盖上一个 Next 正式版并保留设置。
-3. 在已通过测试的 master 提交上创建形如 v5.0.0 的版本标签并只推送该标签到 origin。标签触发 build 作业，验证提交为 master 的祖先、版本匹配、测试和 APK 内容。仅给可信的工作流及提交审批。
-4. 签名作业使用独立 runner，下载构建产物，核对证书指纹，生成 APK 和 SHA-256，创建 GitHub Release 草稿。下载草稿，运行 sha256sum -c 和 apksigner verify --verbose --print-certs，再次核对证书、签名及升级安装。
-5. 维护者检查更新记录与附件后手动发布。若失败，保留原正式版，修复问题并递增版本。不要覆盖已分发的 APK、复用已发布的版本号或移动已发布标签。
+## Android 多版本验收
+
+手动运行 Android CI 和推送发布标签都会调用同一个矩阵，覆盖 API 21、27、33、35、36。每个作业下载本次构建的同一份未签名 Release，使用临时密钥签署测试副本。矩阵无权读取正式密钥。PR 按[变更范围](../CONTRIBUTING.md#pr-自动检查)选择模拟器，合入 master 后仍运行构建和静态检查。
+
+本地复测请使用全新的、可丢弃的中英文模拟器，保留默认分类，明确指定序列号、实际 API 和已签名 APK。例如在 API 33 上运行以下命令。
+
+```sh
+python3 tools/test-android.py emulator-5554 33 app/build/outputs/apk/release/app-release.apk
+```
+
+脚本安装并冷启动应用，检查「已安装」原图加载、「全部」预览、搜索结果预览和关闭，再调用独立选图客户端。客户端检查返回位图为 256×256、资源 ID 有效且与 URI 一致。仍需在两款真实桌面上验证识别、应用、手选，并检查浅深色界面。已有 Next 正式版时，另外保留旧版数据做覆盖升级测试。
+
+## 正式签名与草稿验收
+
+1. 手工提高 app/version.properties 的 VERSION_CODE，更新 VERSION_NAME 和两份 themeinfo.xml 及 themecfg.xml 版本信息。在 `icons/releases/版本号.json` 中用 `added` 和 `updated` 分别记录新增和重绘的图标 ID，供「最近更新」展示。动态日历有独立代表图标时只列代表图标，跳过每日变体。将变更通过本仓库 PR 合并到 master。
+2. 手动运行上述矩阵并完成真实桌面验收。
+3. 在已通过测试的 master 提交上创建形如 v5.0.0 的版本标签并只推送该标签到 origin。标签触发 build 作业，验证提交为 master 的祖先、版本匹配、测试和 APK 内容。矩阵全部成功后才能进入 release 环境。仅给可信的工作流及提交审批。
+4. 独立签名作业核对未签名包 SHA-256，签名后检查唯一签名人、证书指纹、v1 和 v2 签名，并逐项比较签名前后除签名记录外的文件内容。创建草稿后自动重新下载 APK 和校验文件，逐字节对比、核对 SHA-256 并再次验签。即使草稿已生成，作业失败时也禁止发布。
+5. 把两个附件下载到同一个目录，切换到对应标签后从仓库根目录运行核验。使用独立保存的可信证书指纹（64 位十六进制，无冒号），替换示例版本号和路径。检查包名、版本、SDK、调试标志、资源和映射，使用草稿 APK 复测安装和升级。
+
+```sh
+export CERT_SHA256="$(gh variable get CERT_SHA256 -R seasonyuu/SorceryIconPack-Next --env release)"
+python3 tools/verify-apk.py --signed ~/Downloads/Sorcery-Icons-Next-v5.0.0.apk
+```
+
+6. 维护者核对并编辑草稿中的发布说明，检查附件后手动发布。若失败，保留原正式版，修复问题并递增版本。不要覆盖已分发的 APK、复用已发布的版本号或移动已发布标签。

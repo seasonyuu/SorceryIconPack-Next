@@ -9,6 +9,13 @@ import org.junit.Assert.assertEquals
 import org.junit.Test
 
 class EntryIconLoaderTest {
+    @Test fun loadingKeepsTheFinalCaptionWhileSharedElementsTravel() {
+        val loading = originalCaption(loading = true, hasIcon = false)
+        assertEquals(R.string.app_original, loading)
+        assertEquals(loading, originalCaption(loading = false, hasIcon = true))
+        assertEquals(R.string.original_unavailable, originalCaption(loading = false, hasIcon = false))
+    }
+
     @Test fun switchingClearsOldArtworkAndIgnoresLateResults() = runBlocking {
         val slow = CompletableDeferred<String>()
         val states = mutableListOf<Pair<Boolean, String?>>()

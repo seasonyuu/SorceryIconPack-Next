@@ -18,9 +18,10 @@ public class Probe extends Activity {
 
     @Override protected void onActivityResult(int request, int code, Intent data) {
         Bitmap icon = data == null ? null : data.getParcelableExtra("icon");
-        if (request == 5 && code == RESULT_OK && icon != null && data.getData() != null
-                && "io.github.seasonyuu.sorceryiconpack".equals(data.getData().getAuthority())
-                && data.getIntExtra(Intent.EXTRA_SHORTCUT_ICON_RESOURCE, 0) > 0) {
+        int id = data == null ? 0 : data.getIntExtra(Intent.EXTRA_SHORTCUT_ICON_RESOURCE, 0);
+        if (request == 5 && code == RESULT_OK && icon != null && id > 0
+                && icon.getWidth() == 256 && icon.getHeight() == 256
+                && ("android.resource://io.github.seasonyuu.sorceryiconpack/" + id).equals(data.getDataString())) {
             Log.i("SorceryProbe", getIntent().getStringExtra("run") + " PASS " + data.getData() + " " + icon.getWidth() + "x" + icon.getHeight());
         } else {
             Log.e("SorceryProbe", "FAIL");

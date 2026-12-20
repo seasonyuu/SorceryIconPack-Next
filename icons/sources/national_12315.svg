@@ -13,7 +13,7 @@
   <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
   <use href="#base" fill="#3969e1"/>
   <g clip-path="url(#edge)">
-    <path fill="#2958bf" d="M75 96L181 202H243V139L183 79L179 96L154 90L135 71L89 71Z" opacity=".6"/>
+    <path fill="#2958bf" d="M75 96L185 206H245V135.76L176.74 67.50L158 65H98L79 75Z" opacity=".6"/>
     <use href="#phone" fill="#ffca49"/>
     <use href="#digits" stroke="#fff"/>
     <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>

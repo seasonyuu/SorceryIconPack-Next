@@ -4,12 +4,8 @@
   <defs>
     <rect id="base" x="24" y="24" width="208" height="208" rx="20"/>
     <clipPath id="edge"><use href="#base"/></clipPath>
-    <filter id="soft" x="-35%" y="-35%" width="170%" height="180%">
-      <feGaussianBlur stdDeviation="2.2"/>
-    </filter>
     <circle id="equal" cx="182" cy="182" r="58"/>
   </defs>
-  <use href="#base" y="4" opacity=".22" filter="url(#soft)"/>
   <use href="#base" fill="#fafafa"/>
   <g clip-path="url(#edge)">
     <path fill="#e3e6e9" d="M24 24H128V232H24Z"/>
@@ -18,8 +14,6 @@
     <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
     <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
   </g>
-  <use href="#equal" y="4" filter="url(#soft)" opacity=".24"/>
   <use href="#equal" fill="#ff7c36"/>
-  <path fill="#dd4515" opacity=".32" d="M155 165H209L237 193Q229 229 193 238L155 200V190L169 189L155 175Z"/>
   <path d="M155 170H209M155 194H209" stroke="white" stroke-width="11"/>
 </svg>

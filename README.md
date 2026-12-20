@@ -2,7 +2,7 @@
 
 由 SeasonYuu 独立维护，延续 SorcererXW 的 SorceryIconPack。支持离线浏览、搜索、桌面选图和本地图标申请预览。保留历史图标风格和动态日历，包名为 `io.github.seasonyuu.sorceryiconpack`，可与原版共存。
 
-[下载发布版](https://github.com/seasonyuu/SorceryIconPack-Next/releases) · [适配申请](https://github.com/seasonyuu/SorceryIconPack-Next/issues/new/choose) · [更新记录](CHANGELOG.md)
+[下载发布版](https://github.com/seasonyuu/SorceryIconPack-Next/releases) · [适配申请](https://github.com/seasonyuu/SorceryIconPack-Next/issues/new/choose)
 
 ## 使用
 

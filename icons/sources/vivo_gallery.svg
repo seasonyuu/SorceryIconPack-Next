@@ -14,7 +14,7 @@
   <use href="#base" y="4" opacity=".22" filter="url(#soft)"/>
   <use href="#base" fill="#b1cce5"/>
   <g clip-path="url(#edge)">
-    <path fill="#90b3d8" d="M12 99L232 42V245H15Z"/>
+    <path fill="#90b3d8" d="M36 96H248V248H36Z"/>
     <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
     <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
   </g>
