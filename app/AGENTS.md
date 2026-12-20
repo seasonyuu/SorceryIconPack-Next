@@ -24,6 +24,9 @@ The Kotlin sources live in the [application package](src/main/java/com/sorcerer/
   switch or dismissal. Test rapid switching and missing activities in both themes.
   Fade in non-shared text during the second half of entry. Keep picker results immediate.
   Check Back during entry, outside taps and Close with animations slowed.
+  Keep the preview scrim on the edge-to-edge activity decor. In both themes,
+  compare status and navigation bar backgrounds before, during and after single
+  and Installed previews. Both must dim with the grid and fully recover on exit.
 - IconModel loads the repository on Dispatchers.IO.
 - IconRepository owns component matching, search and tabs.
   Keep explicit topic labels separate from prefix labels so IDs like
