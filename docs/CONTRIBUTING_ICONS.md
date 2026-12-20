@@ -10,6 +10,8 @@ adb shell cmd package resolve-activity --brief -a android.intent.action.MAIN -c 
 
 新增图标使用英文 ID，优先将官方英文名转为 `lower_snake_case`。PNG、JSON 和可选 SVG 使用同一文件名主干。工具从 JSON 文件名读取 ID，文件内无需填写 `id`。例如理想汽车使用 `li_auto.json`，可将 `name` 设为 `Li Auto`，将「理想汽车」放入 `aliases` 供中文搜索。
 
+新增或替换图标时，按[四倍超采样导出](ICON_GUIDELINES.md#四倍超采样导出)流程从源稿生成 256 × 256 PNG。提交前在浅、深背景上检查桌面尺寸和放大后的边缘。替换时附上前后对比图。
+
 新增时提交 `icons/png/example.png` 和 `icons/mappings/example.json`，例如：
 
 ```json

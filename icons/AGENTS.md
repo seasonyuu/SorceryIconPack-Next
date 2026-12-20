@@ -12,7 +12,11 @@ Consult the [design rules](../docs/ICON_GUIDELINES.md).
 Use English IDs for new icons, preferring the official English app or brand name.
 Use lower_snake_case starting with a letter (e.g. Li Auto becomes li_auto).
 Preserve existing IDs even when display names change.
-Export a transparent 256 × 256 PNG with an alpha channel.
+Use 4× supersampling for new and replacement artwork. Render the source at
+1024 × 1024 with transparency and shadows, then downsample once to a transparent
+sRGB 256 × 256 PNG. Average alpha over each 4 × 4 block and weight RGB by alpha.
+Use this downsampled PNG as the baseline for any further compression.
+Check desktop size and magnified edges on light and dark backgrounds.
 Do not upscale existing images to standardize the catalog.
 Preserve original artwork and credit. Include before/after previews for replacements.
 
