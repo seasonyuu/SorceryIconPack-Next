@@ -12,13 +12,13 @@
   <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
   <use href="#base" fill="#00caee"/>
   <g clip-path="url(#edge)">
-    <path fill="#03a8ed" d="M140 115L255 230H120Z"/>
+    <path fill="#03a8ed" d="M126.84 106.92L248 228.08H110Z"/>
     <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
     <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
   </g>
   <circle cx="174" cy="79" r="25" fill="#00cdee"/>
   <use href="#parent" y="4" opacity=".21" filter="url(#soft)"/>
   <use href="#parent" fill="#167df7"/>
-  <path fill="#1255de" d="M133 131Q143 144 143 160V221L116 219V173Q116 148 133 131Z"/>
+  <use href="#parent" fill="#1255de" clip-path="url(#edge)"/>
   <circle cx="87" cy="54" r="34" fill="#238cff"/>
 </svg>

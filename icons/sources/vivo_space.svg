@@ -16,7 +16,17 @@
   <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
   <use href="#base" fill="#415bfa"/>
   <g clip-path="url(#edge)">
-    <path fill="#1938be" opacity=".46" d="M48 118L63 135L85 112L99 126L102 115L102 94L131 123L151 112L165 125L202 115L254 167V252H163L61 146Z"/>
+    <!-- Project the letter strokes along the same diagonal, with a single opacity. -->
+    <g fill="#1938be" stroke="#1938be" stroke-width="9" stroke-linejoin="round" opacity=".38">
+      <g id="vShade">
+        <path d="M48 115L65 143L185 263L168 235Z"/>
+        <path d="M65 143L82 115L202 235L185 263Z"/>
+      </g>
+      <use href="#vShade" x="66"/>
+      <path d="M98 115V143L200 245H228Z"/>
+      <path d="M98 99V100L243 245V244Z" stroke-width="11"/>
+      <path d="M174 115H193A14 14 0 0 1 202.9 119.1L246 162.2V220.9L164.1 139A14 14 0 0 1 174 115Z"/>
+    </g>
     <use href="#logo" fill="none" stroke="#000" opacity=".16" filter="url(#soft)" y="3"/>
     <use href="#logo" fill="none" stroke="white"/>
     <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
