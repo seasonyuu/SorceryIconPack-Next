@@ -1,0 +1,12 @@
+{
+  "name": "Tencent Yuanbao",
+  "components": [
+    "com.tencent.hunyuan.app.chat/com.tencent.hunyuan.app.chat.biz.login.v2.HYLoginMainActivity"
+  ],
+  "aliases": [
+    "元宝",
+    "腾讯元宝",
+    "混元"
+  ],
+  "category": "ai"
+}

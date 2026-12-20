@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>节点小宝</title>
+  <!-- Redrawn for Sorcery from the JieDian XiaoBao launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="node" fill-rule="evenodd" transform="translate(128 127) scale(.92) translate(-128 -128)"
+      d="M79 109C79 75 99 52 126 52C157 52 176 78 180 114C205 128 218 154 210 176C200 204 166 213 125 195C94 212 54 205 45 174C38 149 54 125 79 109Z
+         M85 105L100 97L105 89Q108 84 114 87L132 97Q137 100 134 106Q132 110 133 125Q143 129 143 141L155 149C163 99 147 67 118 67C100 67 88 82 85 105Z
+         M123 112C88 126 63 147 63 169C63 192 88 206 118 191L103 183H94Q88 183 88 177L87 157Q87 151 93 151Q101 151 113 141Q112 130 123 125Z
+         M180 121V137L185 146Q187 151 182 154L164 164Q158 167 154 161Q152 157 137 150Q128 155 118 150L107 156C127 174 149 183 168 183C205 183 215 145 180 121Z"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#3973ff"/>
+  <g clip-path="url(#edge)">
+    <use href="#node" y="4" fill="#143ebf" opacity=".42" filter="url(#soft)"/>
+    <use href="#node" fill="white"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

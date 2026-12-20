@@ -1,0 +1,10 @@
+{
+  "name": "JieDian XiaoBao",
+  "components": [
+    "com.ionewu.android.jdxb/com.ionewu.android.jdxb.MainActivity"
+  ],
+  "aliases": [
+    "节点小宝",
+    "JDXB"
+  ]
+}

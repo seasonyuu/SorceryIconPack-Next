@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>美的美居</title>
+  <!-- Redrawn for Sorcery from the Midea SmartHome launcher icon. -->
+  <defs>
+    <path id="base" d="M17 112L114 23Q128 10 142 23L239 112Q253 127 235 127H217V216Q217 233 200 233H56Q39 233 39 216V127H21Q3 127 17 112Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="aqua" x1="0" y1="0" x2=".9" y2="1">
+      <stop stop-color="#00d1bf"/><stop offset="1" stop-color="#019ef4"/>
+    </linearGradient>
+    <g id="home" transform="translate(128 144) scale(.70) translate(-126 -128)">
+      <path d="M46 164C20 75 140 26 177 116C132 50 40 96 46 164ZM40 160Q71 232 147 192L141 154Q132 197 85 199Q128 186 136 117H153L163 177Q182 154 177 117H194L208 197H189L182 154C167 226 61 247 40 160Z"/>
+      <path d="M164 44A48 48 0 0 1 212 92M164 68A24 24 0 0 1 188 92" fill="none" stroke-width="10" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="url(#aqua)"/>
+  <g clip-path="url(#edge)">
+    <use href="#home" y="3" opacity=".16" fill="#006080" stroke="#006080" filter="url(#soft)"/>
+    <use href="#home" fill="white" stroke="white" stroke-width="2"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

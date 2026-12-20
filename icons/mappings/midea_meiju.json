@@ -1,0 +1,11 @@
+{
+  "name": "Midea SmartHome",
+  "components": [
+    "com.midea.ai.appliances/com.midea.meiju.welcome.WelcomeActivityMeiJu"
+  ],
+  "aliases": [
+    "美的美居",
+    "美居",
+    "Midea Meiju"
+  ]
+}

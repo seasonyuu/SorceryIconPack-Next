@@ -1,0 +1,12 @@
+{
+  "name": "Ant Afu",
+  "components": [
+    "com.antgroup.aijk.android/com.eg.android.AlipayGphone.AlipayLogin"
+  ],
+  "aliases": [
+    "蚂蚁阿福",
+    "蚂蚁 AQ",
+    "阿福"
+  ],
+  "category": "ai"
+}
