@@ -2,14 +2,16 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:orientation="vertical"
     android:layout_width="match_parent" android:layout_height="match_parent">
-    <View android:id="@+id/statusBar" android:background="@color/status_bar"
-        android:layout_width="match_parent" android:layout_height="0dp"/>
-    <androidx.appcompat.widget.Toolbar
-        android:id="@+id/toolbar" android:background="@color/header"
-        android:elevation="4dp" android:minHeight="56dp"
-        android:layout_width="match_parent" android:layout_height="wrap_content"
-        app:navigationIcon="@drawable/nav_back" app:navigationContentDescription="@string/back"
-        app:title="@string/settings" app:titleTextColor="@android:color/white"/>
+    <LinearLayout style="@style/ScreenHeader">
+        <View android:id="@+id/statusBar" android:background="@color/status_bar"
+            android:layout_width="match_parent" android:layout_height="0dp"/>
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:minHeight="56dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            app:navigationIcon="@drawable/nav_back" app:navigationContentDescription="@string/back"
+            app:title="@string/settings" app:titleTextColor="@android:color/white"/>
+    </LinearLayout>
     <ScrollView android:id="@+id/body" android:clipToPadding="false"
         android:layout_width="match_parent" android:layout_height="match_parent">
         <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
@@ -30,6 +32,8 @@
                     android:layout_width="wrap_content" android:layout_height="wrap_content"
                     android:textSize="14sp" android:textColor="?android:attr/textColorSecondary"/>
             </LinearLayout>
+            <TextView android:id="@+id/categories" style="@style/SettingsRow"
+                android:text="@string/home_tabs" android:textSize="16sp" android:textColor="@color/primary_text"/>
             <androidx.appcompat.widget.SwitchCompat android:id="@+id/labels" style="@style/SettingsRow"
                 android:text="@string/labels" android:textSize="16sp" android:textColor="@color/primary_text"/>
         </LinearLayout>

@@ -24,6 +24,9 @@ The Kotlin sources live in the [application package](src/main/java/com/sorcerer/
   switch or dismissal. Test rapid switching and missing activities in both themes.
   Fade in non-shared text during the second half of entry. Keep picker results immediate.
   Check Back during entry, outside taps and Close with animations slowed.
+  Keep the preview scrim on the edge-to-edge activity decor. In both themes,
+  compare status and navigation bar backgrounds before, during and after single
+  and Installed previews. Both must dim with the grid and fully recover on exit.
 - IconModel loads the repository on Dispatchers.IO.
 - IconRepository owns component matching, search and tabs.
   Keep explicit topic labels separate from prefix labels so IDs like
@@ -31,8 +34,15 @@ The Kotlin sources live in the [application package](src/main/java/com/sorcerer/
 - Installed prefers exact components and falls back only to a unique icon ID per package.
   Keep installed-name search and request eligibility based on exact components.
 - SearchPanel animates the title card into a global search surface. Keep its result list separate from the browsing grid and lock the drawer while searching.
-- Tabs follow the original IconFlag order (New, Installed, All, then categories).
-  Open All first if New is empty. Build section headings only when binding All.
+- IconRepository.tabKeys provides the default order (New, Installed, All, then
+  categories, with All first when New is empty). Build headings only for All.
+- HomeTabsActivity manages visibility and order for browsing and external picking.
+  HomeTabs stores stable IDs in display preferences, keeps hidden positions,
+  requires one visible tab and appends new categories as visible. Reset only these
+  preferences. Keep global search independent of visibility.
+- Open the first visible tab on cold start. On return from settings, preserve the
+  selected ID and grid position or fall back to the first visible tab if hidden.
+  Test drag, handle menu, switch, reset, rotation and upgrade reconciliation.
 - Unfiltered All uses the generated icon_pack array for full-width headings. Search and other tabs stay flat.
 - Launchers builds package-scoped third-party intents.
 - IconRequestActivity prepares user-selected, local-only request text.

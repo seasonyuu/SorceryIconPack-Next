@@ -80,4 +80,12 @@
     <string name="next_entry">Next launcher entry</string>
     <string name="entry_position">%1$s  %2$d/%3$d</string>
     <string name="pack_caption" translatable="false">Sorcery</string>
+    <string name="home_tabs">Home categories</string>
+    <string name="tab_hint">Drag to reorder or tap the handle to move. Turn off a switch to hide a category.</string>
+    <string name="tab_reset">Reset</string>
+    <string name="tab_last">Keep at least one category visible</string>
+    <string name="tab_move">Move %1$s</string>
+    <string name="tab_up">Move up</string>
+    <string name="tab_down">Move down</string>
+    <string name="tab_reorder">Reorder category</string>
 </resources>
