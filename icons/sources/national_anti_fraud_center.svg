@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>国家反诈中心</title>
+  <!-- Redrawn for Sorcery from the National Anti-Fraud Center launcher icon. -->
+  <defs>
+    <path id="base" d="M27 51Q45 49 53 31Q128 3 203 31Q211 49 229 51C229 147 201 203 128 240C55 203 27 147 27 51Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="star" d="M0-12L3-4L12-4L5 2L7 11L0 6L-7 11L-5 2L-12-4L-3-4Z"/>
+    <path id="blade" d="M126 77L131 71V123H137V128H131V138H125V128H119V123H125V78Z"/>
+    <path id="leaf" d="M51 99Q61 103 63 114Q54 111 51 99ZM74 99Q65 103 64 114Q73 111 74 99Z"/>
+    <g id="laurel">
+      <use href="#leaf" transform="rotate(-34 148 112)"/>
+      <use href="#leaf" transform="rotate(-25 148 112)"/>
+      <use href="#leaf" transform="rotate(-16 148 112)"/>
+      <use href="#leaf" transform="rotate(-7 148 112)"/>
+      <use href="#leaf" transform="rotate(2 148 112)"/>
+      <use href="#leaf" transform="rotate(11 148 112)"/>
+      <use href="#leaf" transform="rotate(20 148 112)"/>
+      <use href="#leaf" transform="rotate(29 148 112)"/>
+    </g>
+    <path id="text" transform="translate(128 156) scale(.9 .98) translate(-130 -156)" d="M91 143L125 140M93 143V154Q93 169 85 177M94 152H122Q117 169 98 177M100 153Q109 171 125 177M133 139L141 146M131 153H139V175L147 169M156 139L147 154M154 145H173M157 146V179M157 156H171M157 167H171" fill="none" stroke-width="5.5" stroke-linejoin="round"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#ffda84"/>
+  <g clip-path="url(#edge)">
+    <path fill="#14285b" d="M36 58Q51 55 60 38Q128 14 196 38Q205 55 220 58C219 143 193 196 128 230C63 196 37 143 36 58Z"/>
+    <path fill="#174db3" d="M128 31Q106 31 78 40Q21 152 128 221Q235 152 178 40Q150 31 128 31Z"/>
+    <path fill="#fff" opacity=".08" d="M30 42L128 11L222 43L39 114Z"/>
+    <g fill="#ffda84">
+      <use href="#star" x="128" y="49"/>
+      <use href="#star" transform="translate(105 54) scale(.55)"/>
+      <use href="#star" transform="translate(151 54) scale(.55)"/>
+      <use href="#star" transform="translate(114 66) scale(.46)"/>
+      <use href="#star" transform="translate(142 66) scale(.46)"/>
+      <use href="#blade" transform="rotate(45 128 103)"/>
+      <use href="#blade" transform="rotate(-45 128 103)"/>
+      <use href="#laurel"/>
+      <use href="#laurel" transform="translate(256) scale(-1 1)"/>
+      <use href="#text" stroke="#ffda84"/>
+      <path d="M103 187Q128 198 153 187Q128 207 103 187Z"/>
+    </g>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

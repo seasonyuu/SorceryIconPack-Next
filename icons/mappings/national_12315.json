@@ -1,0 +1,11 @@
+{
+  "name": "National 12315 Platform",
+  "components": [
+    "com.shenlan.cdr/com.shenlan.cdr.StartActivity"
+  ],
+  "aliases": [
+    "全国12315平台",
+    "12315",
+    "消费者投诉举报"
+  ]
+}

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>和平营地</title>
+  <!-- Redrawn for Sorcery from the Peace Camp launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="amber" x1="0" y1="0" x2=".3" y2="1">
+      <stop stop-color="#ffab44"/><stop offset=".67" stop-color="#ffeb8f"/><stop offset="1" stop-color="#ffcf54"/>
+    </linearGradient>
+    <path id="star" d="M0-12L3-4L12-4L5 2L7 11L0 6L-7 11L-5 2L-12-4L-3-4Z"/>
+    <g id="word" fill-rule="evenodd">
+      <path transform="translate(2 0) scale(.96 1)" d="M37 98H66V106L58 107V110L66 109V118L58 119V154H49V120L37 122V113L49 111V108L37 109ZM38 124L46 122V154H37ZM60 122H66V154H60ZM69 98H87V154H69ZM81 102L69 129H76L73 149L86 122H78Z"/>
+      <path transform="translate(10 0) scale(.875 1)" d="M91 98H139V108H121V135H139V144H121V154H110V144H91V135H110V108H91ZM92 111H104L108 132H97ZM127 111H138L133 132H123Z"/>
+      <path d="M143 98H148V110H143ZM150 97H158V111L163 110V119L158 120V154H150V121L142 123V114L150 112ZM160 98H164V108H160ZM143 125H148V154H143ZM160 123H164V154H160ZM175 97H184V99H192V106H184V108H191V114H184V116H193V123H166V116H175V114H167V108H175V106H166V99H175ZM166 125H192V154H184V148H174V154H166ZM174 131V134H184V131ZM174 139V142H184V139Z" transform="translate(6.5 0) scale(.905 1)"/>
+      <path transform="translate(-17 0) scale(1.07 1)" d="M191 99H198V97H206V99H211V97H219V99H226V106H219V109H211V106H206V109H198V106H191ZM192 111H204V109H213V111H225V128H228V136H215L229 154H217L208 142L200 154H188L202 136H189V128H192ZM200 118V128H204V118ZM213 118V128H217V118Z"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="url(#amber)"/>
+  <g clip-path="url(#edge)">
+    <path fill="#fff8cc" opacity=".5" d="M32 118L202 24H237V53ZM80 213L236 104V137Z"/>
+    <g fill="#502e20">
+      <use href="#star" x="128" y="68"/>
+      <path d="M62 66H108V70H62ZM148 66H194V70H148Z"/>
+      <use href="#word" transform="translate(128 128) scale(.90 .96) translate(-132 -126)"/>
+      <path d="M59 179H197V184H59Z"/>
+    </g>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

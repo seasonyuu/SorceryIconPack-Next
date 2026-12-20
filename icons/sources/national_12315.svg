@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>全国12315平台</title>
+  <!-- Redrawn for Sorcery from the National 12315 Platform launcher icon. -->
+  <defs>
+    <path id="base" d="M38 30H218Q239 30 239 51V180Q239 201 218 201H116L73 230Q65 235 65 225V201H38Q17 201 17 180V51Q17 30 38 30Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="phone" d="M75 96Q70 87 73 78C82 44 174 44 183 78Q186 87 181 96L155 91Q152 89 153 85L154 76Q128 68 102 76L103 85Q104 89 101 91Z"/>
+    <path id="digits" d="M41 129L53 119V173M74 132C74 113 100 113 100 131C100 143 74 151 74 166H101M112 120H137L121 141C143 137 146 170 126 170Q113 170 111 159M151 129L163 119V173M212 120H188L186 141C221 128 220 177 195 169Q187 167 185 159" stroke-linejoin="round" stroke-width="9" fill="none"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#3969e1"/>
+  <g clip-path="url(#edge)">
+    <path fill="#2958bf" d="M75 96L181 202H243V139L183 79L179 96L154 90L135 71L89 71Z" opacity=".6"/>
+    <use href="#phone" fill="#ffca49"/>
+    <use href="#digits" stroke="#fff"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

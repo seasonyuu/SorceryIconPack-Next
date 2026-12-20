@@ -1,0 +1,12 @@
+{
+  "name": "Peace Camp",
+  "components": [
+    "com.tencent.gamehelper.pg/com.tencent.gamehelper.ui.main.WelcomeActivity"
+  ],
+  "aliases": [
+    "和平营地",
+    "和平精英",
+    "Game for Peace",
+    "腾讯和平营地"
+  ]
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>涨乐财富通</title>
+  <!-- Redrawn for Sorcery from the Zhangle Fortune launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="zhang" d="M88 61H106Q117 61 117 73V114H98V134Q117 133 117 147V183Q117 196 104 196H78V179H96Q101 179 101 174V155Q101 151 96 151H80V97H101V83Q101 78 96 78H91Q91 68 88 61ZM48 105Q62 110 69 105Q83 117 75 153L67 196H47L57 148Q61 121 48 119ZM127 61H146V82L181 70V90L146 102V114H184V132H172L184 196H165L153 132H146V177Q146 181 151 181V196H141Q127 196 127 182V132H121V114H127Z" transform="translate(12 0)"/>
+    <g id="rise">
+      <circle cx="72" cy="77" r="23"/>
+      <path d="M52 86Q66 87 76 74M66 72L81 65L84 83" fill="none" stroke="#f53042" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#f53042"/>
+  <g clip-path="url(#edge)">
+    <path fill="#ff5968" d="M24 24H172L24 153Z"/>
+    <g transform="translate(4 0)">
+      <use href="#zhang" opacity=".18" y="4" filter="url(#soft)"/>
+      <use href="#zhang" fill="#fff"/>
+      <use href="#rise" fill="#fff"/>
+    </g>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>
