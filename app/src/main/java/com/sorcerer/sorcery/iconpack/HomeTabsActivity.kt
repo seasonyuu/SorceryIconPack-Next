@@ -59,7 +59,9 @@ class HomeTabsActivity : AppCompatActivity() {
             val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout())
             ui.statusBar.updateLayoutParams { height = bars.top }
             ui.toolbar.setPadding(bars.left, 0, bars.right, 0)
-            ui.body.setPadding(bars.left, 0, bars.right, bars.bottom)
+            ui.body.setPadding(bars.left, 0, bars.right, 0)
+            // Let rows scroll behind the navigation bar, but stop the last row above it.
+            ui.list.setPadding(0, 0, 0, bars.bottom)
             WindowInsetsCompat.CONSUMED
         }
         ui.toolbar.setNavigationOnClickListener { finish() }
