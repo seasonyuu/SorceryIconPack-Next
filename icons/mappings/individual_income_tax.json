@@ -1,0 +1,11 @@
+{
+  "name": "Individual Income Tax",
+  "components": [
+    "cn.gov.tax.its/cn.gov.tax.its.MainActivity"
+  ],
+  "aliases": [
+    "个人所得税",
+    "个税",
+    "国家税务总局"
+  ]
+}

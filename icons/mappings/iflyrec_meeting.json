@@ -1,0 +1,11 @@
+{
+  "name": "iFLYTEK Meeting",
+  "components": [
+    "com.iflyrec.tjcloudmeeting/com.iflyrec.tjcloudmeeting.LauncherActivity"
+  ],
+  "aliases": [
+    "讯飞会议",
+    "讯飞听见",
+    "iFlyRec"
+  ]
+}

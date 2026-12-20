@@ -1,0 +1,11 @@
+{
+  "name": "PuPu Mall",
+  "components": [
+    "com.pupumall.customer/com.pupumall.customer.activity.SplashActivity"
+  ],
+  "aliases": [
+    "朴朴超市",
+    "朴朴买菜",
+    "朴朴"
+  ]
+}

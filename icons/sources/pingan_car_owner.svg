@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>平安好车主</title>
+  <!-- Redrawn for Sorcery from the Ping An Auto Owner launcher icon. -->
+  <defs>
+    <path id="base" d="M128 241C105 202 33 176 33 106A95 95 0 0 1 223 106C223 176 151 202 128 241Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="sun" x2=".35" y2="1">
+      <stop stop-color="#ff5627"/><stop offset="1" stop-color="#ffb440"/>
+    </linearGradient>
+    <g id="half">
+      <path fill="#ffcf54" d="M87 57Q86 40 94 31Q97 28 99 34L105 48Q94 50 87 57Z"/>
+      <ellipse cx="92" cy="99" rx="9" ry="15" fill="#543129"/>
+      <circle cx="95" cy="94" r="3.5" fill="white"/>
+      <path fill="#7a3c22" d="M82 84Q92 74 102 85Q92 81 82 84Z"/>
+      <ellipse cx="108" cy="140" rx="4.5" ry="5" fill="#50241c"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="url(#sun)"/>
+  <g clip-path="url(#edge)">
+    <g transform="translate(128 111) scale(1.08) translate(-128 -100)">
+      <path fill="#fff" d="M95 144H161C159 181 97 181 95 144Z"/>
+      <path fill="#ffb527" d="M78 85C80 53 92 41 128 41C164 41 176 53 178 85C182 130 177 156 156 156H100C79 156 74 130 78 85Z"/>
+      <path fill="#fff" d="M115 59H141C141 97 147 121 149 156H107C109 121 115 97 115 59Z"/>
+      <use href="#half"/>
+      <use href="#half" transform="translate(256) scale(-1 1)"/>
+      <path fill="#6d3723" d="M123 81L101 52C83 17 173 17 155 52L133 81Q128 87 123 81Z"/>
+      <path fill="#542924" d="M96 150Q128 156 160 150Q128 179 96 150Z"/>
+      <path fill="#ff7542" d="M108 158Q128 154 148 158Q128 169 108 158Z"/>
+    </g>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+{
+  "name": "Shizuku-Next",
+  "components": [
+    "moe.shizuku.privileged.api/moe.shizuku.manager.MainActivity"
+  ],
+  "aliases": [
+    "Shizuku Next"
+  ]
+}

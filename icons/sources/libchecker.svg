@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>LibChecker</title>
+  <!-- Redrawn from the LibChecker 2.5.5.a0b9313 launcher icon. -->
+  <defs>
+    <rect id="base" x="22" y="22" width="212" height="212" rx="27"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.1"/>
+    </filter>
+    <linearGradient id="shade" gradientUnits="userSpaceOnUse" x1="90" y1="90" x2="226" y2="226">
+      <stop stop-color="#240065" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#240065" stop-opacity=".04"/>
+    </linearGradient>
+    <g id="mark">
+      <path stroke="currentColor" stroke-linecap="round" stroke-width="18" d="M81 39v30m0 118v30M39 81h30m118 0h30M128 39v30m0 118v30M39 128h30m118 0h30M175 39v30m0 118v30M39 175h30m118 0h30"/>
+      <path fill-rule="evenodd" d="M79 58h98q21 0 21 21v98q0 21-21 21H79q-21 0-21-21V79q0-21 21-21ZM106 98q-8 0-8 8v44q0 8 8 8h44q8 0 8-8v-44q0-8-8-8Z"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".2" filter="url(#soft)"/>
+  <use href="#base" fill="#6506e2"/>
+  <g clip-path="url(#edge)">
+    <g transform="translate(128 128) scale(.70) translate(-128 -128)">
+      <path fill="url(#shade)" d="M181 32l132 132v149H164L32 181l40-6-40-41 40-6-40-41L86 32l35 36 13-36 34 35Z"/>
+      <use href="#mark" y="3" opacity=".24" filter="url(#soft)"/>
+      <use href="#mark" color="white" fill="white"/>
+    </g>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

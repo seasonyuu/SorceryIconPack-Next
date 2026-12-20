@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>小米运动健康</title>
+  <!-- Redrawn for Sorcery from the Mi Fitness launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <circle id="ring" cx="128" cy="127" r="55" fill="none" stroke-width="29"/>
+    <linearGradient id="orange" x2="1" y2=".4">
+      <stop stop-color="#ff6127"/><stop offset="1" stop-color="#ff4823"/>
+    </linearGradient>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#fff"/>
+  <g clip-path="url(#edge)">
+    <use href="#ring" y="3" stroke="#992f0d" opacity=".17" filter="url(#soft)"/>
+    <use href="#ring" stroke="url(#orange)"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

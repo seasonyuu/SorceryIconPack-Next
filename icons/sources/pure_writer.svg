@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>纯纯写作</title>
+  <!-- Redrawn for Sorcery from the Pure Writer launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <g id="desk" transform="rotate(-7 128 128)">
+      <path d="M53 166H204V173H53ZM76 166V128H84V110Q84 104 90 104H173Q179 104 179 110V128H187V166ZM55 166Q64 155 74 166ZM189 166Q196 155 204 166Z"/>
+      <path fill="none" stroke="#303353" stroke-width="4" d="M64 163V97Q64 84 78 77M196 163V156"/>
+      <ellipse cx="85" cy="73" rx="16" ry="7" transform="rotate(-27 85 73)"/>
+      <circle cx="196" cy="155" r="4"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#fafafa"/>
+  <g clip-path="url(#edge)">
+    <path fill="#e6e6e9" d="M62 99L92 66L131 105L175 98L242 165V240H113L59 181Z"/>
+    <use href="#desk" fill="#303353"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

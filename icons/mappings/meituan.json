@@ -3,6 +3,10 @@
   "components": [
     "com.sankuai.meituan/com.sankuai.meituan.activity.FlashWelcome",
     "com.sankuai.meituan/com.sankuai.meituan.activity.PreloadedWelcome",
-    "com.sankuai.meituan/com.sankuai.meituan.activity.Welcome"
+    "com.sankuai.meituan/com.sankuai.meituan.activity.Welcome",
+    "com.sankuai.meituan/com.meituan.android.pt.homepage.activity.MainActivity"
+  ],
+  "aliases": [
+    "美团"
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "name": "vivo game center",
+  "components": [
+    "com.vivo.game/com.vivo.game.ui.LogoActivity"
+  ],
+  "aliases": [
+    "vivo 游戏中心",
+    "vivo游戏中心",
+    "OriginOS 游戏中心",
+    "vivo 游戏"
+  ]
+}

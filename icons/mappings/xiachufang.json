@@ -2,6 +2,10 @@
   "name": "Xiachufang",
   "components": [
     "com.xiachufang/com.xiachufang.activity.StartPage",
-    "com.xiachufang/com.xiachufang.activity.StartPageActivity"
+    "com.xiachufang/com.xiachufang.activity.StartPageActivity",
+    "com.xiachufang/com.xiachufang.startpage.ui.StartPageActivity"
+  ],
+  "aliases": [
+    "下厨房"
   ]
 }

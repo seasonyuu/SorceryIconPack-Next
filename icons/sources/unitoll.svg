@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>粤通卡</title>
+  <!-- Redrawn for Sorcery from the Unitoll launcher icon. -->
+  <defs>
+    <rect id="base" x="13" y="49" width="230" height="158" rx="19"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2=".8">
+      <stop stop-color="#32b942"/><stop offset="1" stop-color="#007a3d"/>
+    </linearGradient>
+    <path id="link" d="M105 75V97L77 125H141L119 147H59Q39 147 51 129ZM114 101L136 79H205Q225 79 213 97L144 166H113L178 101Z" transform="translate(0 6)"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="url(#green)"/>
+  <g clip-path="url(#edge)">
+    <path fill="#005e3d" opacity=".26" d="M51 150L109 208H257V137L214 91L137 107L101 126Z"/>
+    <use href="#link" y="4" opacity=".15" filter="url(#soft)"/>
+    <use href="#link" fill="#fff"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

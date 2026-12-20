@@ -1,0 +1,12 @@
+{
+  "name": "vivo Smart Life",
+  "components": [
+    "com.vivo.vhome/com.vivo.vhome.ui.VHomeActivity"
+  ],
+  "aliases": [
+    "智慧生活",
+    "vivo 智慧生活",
+    "vivo 智能家居",
+    "OriginOS 智慧生活"
+  ]
+}

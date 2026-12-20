@@ -1,0 +1,13 @@
+{
+  "name": "vivo app store",
+  "components": [
+    "com.bbk.appstore/com.bbk.appstore.ui.AppStore"
+  ],
+  "aliases": [
+    "vivo 应用商店",
+    "vivo应用商店",
+    "OriginOS 应用商店",
+    "vivo 应用市场",
+    "V-Appstore"
+  ]
+}

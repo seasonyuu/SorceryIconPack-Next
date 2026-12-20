@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>恋爱纪念日</title>
+  <!-- Redrawn for Sorcery from the Love Anniversary launcher icon. -->
+  <defs>
+    <path id="base" d="M33 178Q29 157 41 137Q42 117 53 97V61C53 9 120 5 128 52C136 5 203 9 203 61V97Q214 117 215 137Q227 157 223 178L220 204H36Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <rect id="card" x="18" y="168" width="220" height="64" rx="19"/>
+    <path id="digits" d="M80 186H101L89 198C110 195 105 225 81 214M132 185L121 205A10 10 0 1 0 127 199M177 186H160L158 199C181 192 184 225 157 215" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="8"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#fff"/>
+  <g clip-path="url(#edge)">
+    <use href="#base" fill="none" stroke="#865658" stroke-width="14"/>
+    <g fill="#ffcfd1">
+      <path d="M69 76Q71 13 99 72C107 99 68 100 69 76ZM187 76Q185 13 157 72C149 99 188 100 187 76Z"/>
+      <circle cx="76" cy="136" r="18"/>
+      <circle cx="180" cy="136" r="18"/>
+    </g>
+    <path d="M104 116V125M152 116V125M111 143Q121 154 128 140Q135 154 145 143" fill="none" stroke="#865658" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M70 137L76 131M77 142L83 136M186 137L180 131M179 142L173 136" stroke="#ff9fa7" stroke-width="4" stroke-linecap="round"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+  <use href="#card" y="4" opacity=".22" filter="url(#soft)"/>
+  <use href="#card" fill="#ff747e"/>
+  <use href="#digits" stroke="white"/>
+</svg>

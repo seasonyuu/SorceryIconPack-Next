@@ -1,0 +1,13 @@
+{
+  "name": "vivo iManager",
+  "components": [
+    "com.iqoo.secure/com.iqoo.secure.MainActivity"
+  ],
+  "aliases": [
+    "vivo 手机管家",
+    "vivo手机管家",
+    "OriginOS 手机管家",
+    "i管家",
+    "vivo 手机安全"
+  ]
+}

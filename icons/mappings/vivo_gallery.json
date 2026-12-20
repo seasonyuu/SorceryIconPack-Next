@@ -1,0 +1,13 @@
+{
+  "name": "vivo gallery",
+  "components": [
+    "com.vivo.gallery/com.android.gallery3d.vivo.GalleryTabActivity"
+  ],
+  "aliases": [
+    "vivo 相册",
+    "vivo相册",
+    "OriginOS 相册",
+    "vivo 图库",
+    "vivo Photos"
+  ]
+}

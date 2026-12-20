@@ -1,0 +1,14 @@
+{
+  "name": "vivo notes",
+  "components": [
+    "com.android.notes/com.android.notes.Notes"
+  ],
+  "aliases": [
+    "vivo 原子笔记",
+    "vivo原子笔记",
+    "OriginOS 原子笔记",
+    "vivo 笔记",
+    "OriginOS 笔记",
+    "vivo 便签"
+  ]
+}

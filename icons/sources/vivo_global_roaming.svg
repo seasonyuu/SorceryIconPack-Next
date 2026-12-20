@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>vivo 全球上网</title>
+  <!-- Redrawn for Sorcery from the vivo global roaming launcher icon. -->
+  <defs>
+    <circle id="base" cx="135" cy="124" r="113"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="ocean" x1=".146" y1=".146" x2=".854" y2=".854">
+      <stop stop-color="#00e3fd"/>
+      <stop offset=".28" stop-color="#00baff"/>
+      <stop offset=".58" stop-color="#0086ff"/>
+      <stop offset=".72" stop-color="#2474ff"/>
+      <stop offset="1" stop-color="#395aff"/>
+    </linearGradient>
+    <radialGradient id="rim" cx=".46" cy=".46" r=".56">
+      <stop offset=".76" stop-color="#93dcff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#93dcff" stop-opacity=".34"/>
+    </radialGradient>
+    <path id="route" d="M16 211C-3 178 54 120 115 99L100 75Q96 66 107 69Q151 85 184 104Q193 110 182 115C121 134 33 177 16 211Z"/>
+  </defs>
+  <path fill="#91bfff" d="M16 211C27 227 76 222 118 209L69 151Q9 182 16 211Z"/>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#167bf6"/>
+  <g clip-path="url(#edge)">
+    <use href="#base" fill="url(#ocean)"/>
+    <path fill="#0050cf" opacity=".16" d="M137 10C143 72 211 47 229 98Q235 114 250 119V8Z"/>
+    <path fill="#0824dc" opacity=".23" d="M151 240C148 211 175 218 178 185C179 146 189 134 248 151V240Z"/>
+    <use href="#base" fill="url(#rim)"/>
+    <use href="#route" y="4" opacity=".2" filter="url(#soft)"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+  <use href="#route" fill="#fff"/>
+</svg>

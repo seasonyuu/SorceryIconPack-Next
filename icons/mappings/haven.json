@@ -1,0 +1,9 @@
+{
+  "name": "Haven",
+  "components": [
+    "sh.haven.app/sh.haven.app.MainActivity"
+  ],
+  "aliases": [
+    "Haven 终端"
+  ]
+}

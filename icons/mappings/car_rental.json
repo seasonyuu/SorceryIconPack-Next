@@ -1,0 +1,12 @@
+{
+  "name": "CAR Inc.",
+  "components": [
+    "com.szzc/com.sz.ucar.rentcar.splash.activity.DefaultIcon"
+  ],
+  "aliases": [
+    "神州租车",
+    "神州",
+    "China Auto Rental"
+  ],
+  "category": "cars"
+}

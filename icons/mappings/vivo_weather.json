@@ -1,0 +1,11 @@
+{
+  "name": "vivo weather",
+  "components": [
+    "com.vivo.weather/com.vivo.weather.WeatherMain"
+  ],
+  "aliases": [
+    "vivo 天气",
+    "vivo天气",
+    "OriginOS 天气"
+  ]
+}

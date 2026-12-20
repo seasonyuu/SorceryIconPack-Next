@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>vivo 健康</title>
+  <defs>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <!-- Both arms end at the same rounded cap, centred at (128, 152). -->
+    <path id="heart" d="M128 72.804l16.402-16.402a56 56 0 0 1 79.196 79.196l-56 56a56 56 0 0 1-79.196 0l-56-56a56 56 0 0 1 79.196-79.196Z"/>
+    <clipPath id="edge"><use href="#heart"/></clipPath>
+    <rect id="arm" x="60.402" y="68" width="191.196" height="112" rx="56"/>
+    <rect id="link" x="23.402" y="87" width="153.196" height="74" rx="37" transform="rotate(45 100 124)" fill="none" stroke-width="38"/>
+  </defs>
+  <use href="#heart" y="4" opacity=".23" filter="url(#soft)"/>
+  <use href="#heart" fill="#00dfb6"/>
+  <g clip-path="url(#edge)">
+    <use href="#arm" transform="rotate(-45 156 124)" fill="#baff7b"/>
+    <use href="#link" stroke="#007452" opacity=".2" y="3" filter="url(#soft)"/>
+    <use href="#link" stroke="white"/>
+    <use href="#heart" y="1.5" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="3"/>
+    <use href="#heart" y="-1.5" fill="none" stroke="#000" stroke-opacity=".1" stroke-width="3"/>
+  </g>
+</svg>

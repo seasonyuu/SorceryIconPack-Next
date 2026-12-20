@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>WheelPlay</title>
+  <!-- Redrawn for Sorcery from the WheelPlay launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="screen" d="M61 155V85Q61 75 71 75H159Q169 75 169 85V105H156V88H74V155H93V174H48V155Z"/>
+    <path id="car" fill-rule="evenodd" d="M104 150L116 118Q117 114 123 114H187Q193 114 194 118L206 150V187Q206 192 201 192H196Q191 192 191 187V180H119V187Q119 192 114 192H109Q104 192 104 187ZM128 126L121 145H189L182 126ZM126 153A8 8 0 1 0 126 169A8 8 0 1 0 126 153ZM184 153A8 8 0 1 0 184 169A8 8 0 1 0 184 153Z"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#4cb155"/>
+  <g clip-path="url(#edge)">
+    <g transform="translate(0 -5)">
+      <g opacity=".18" filter="url(#soft)" transform="translate(0 4)">
+        <use href="#screen"/>
+        <use href="#car"/>
+      </g>
+      <use href="#screen" fill="white"/>
+      <use href="#car" fill="white"/>
+    </g>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "name": "vivo global roaming",
+  "components": [
+    "com.mobile.iroaming/com.mobile.iroaming.activity.MainActivity"
+  ],
+  "aliases": [
+    "vivo 全球上网",
+    "vivo全球上网",
+    "OriginOS 全球上网",
+    "国际漫游",
+    "iRoaming"
+  ]
+}

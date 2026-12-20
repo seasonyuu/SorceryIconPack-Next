@@ -1,0 +1,10 @@
+{
+  "name": "Kwai Video Editor",
+  "components": [
+    "com.kwai.videoeditor/com.kwai.videoeditor.activity.MainActivity"
+  ],
+  "aliases": [
+    "快影",
+    "Kwai"
+  ]
+}

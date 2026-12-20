@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>UU远程</title>
+  <!-- Redrawn for Sorcery from the UU Remote launcher icon. -->
+  <defs>
+    <clipPath id="edge"><use href="#wing"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="wing" d="M53 132Q47 123 59 122L119 118L124 52Q126 42 135 49L174 93Q180 100 174 114L181 115L200 133Q206 139 197 143L154 161L137 199Q133 209 126 201L115 189Q113 186 114 177L104 181Q100 183 92 177Z"/>
+  </defs>
+  <g transform="translate(128 125) scale(1.41) translate(-127 -126)">
+    <use href="#wing" y="3" opacity=".21" filter="url(#soft)"/>
+    <g clip-path="url(#edge)">
+      <use href="#wing" fill="#00e0f7"/>
+      <path fill="#0469ff" d="M119 118L124 52Q126 42 135 49L174 93Q180 100 174 114ZM114 177L154 161L137 199Q133 209 126 201L115 189Q113 186 114 177Z"/>
+      <path fill="#00c5ff" d="M119 118L174 114L181 115L200 133Q206 139 197 143L154 161L114 177Z"/>
+      <path fill="#003ff6" d="M119 118L174 114L154 161Z"/>
+      <use href="#wing" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+      <use href="#wing" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

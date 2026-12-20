@@ -1,0 +1,12 @@
+{
+  "name": "Kling AI",
+  "components": [
+    "com.kwai.kling/com.yxcorp.gifshow.kling.KLingHomeActivity"
+  ],
+  "aliases": [
+    "可灵AI",
+    "快手可灵",
+    "Kling"
+  ],
+  "category": "ai"
+}

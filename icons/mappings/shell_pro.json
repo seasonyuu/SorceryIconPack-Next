@@ -1,0 +1,11 @@
+{
+  "name": "Shell Pro",
+  "components": [
+    "com.sulisong.shellpro/com.sulisong.shellpro.activity.MainActivity"
+  ],
+  "aliases": [
+    "带壳截图Pro",
+    "带壳截图",
+    "ShellPro"
+  ]
+}

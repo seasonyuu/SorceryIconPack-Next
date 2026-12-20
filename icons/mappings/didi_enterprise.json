@@ -1,0 +1,12 @@
+{
+  "name": "DiDi Enterprise",
+  "components": [
+    "com.didi.es.psngr/com.didi.es.biz.common.login.PrivacyActivity"
+  ],
+  "aliases": [
+    "滴滴企业版",
+    "滴滴出行企业版",
+    "DiDi Business"
+  ],
+  "category": "cars"
+}

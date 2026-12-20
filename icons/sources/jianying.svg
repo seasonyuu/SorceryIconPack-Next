@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>剪映 · Jianying</title>
+  <!-- Clapperboard with a folded ribbon redrawn from the 剪映 22.6.0 launcher mark. -->
+  <defs>
+    <path id="board" d="M24 77H232V214Q232 232 214 232H42Q24 232 24 214Z"/>
+    <clipPath id="edge"><use href="#board"/></clipPath>
+    <rect id="arm" x="24" y="47" width="208" height="30" rx="5"/>
+    <clipPath id="armEdge"><use href="#arm"/></clipPath>
+    <path id="hinge" d="M24 55Q24 47 32 47H39L67 96Q71 104 62 104H24Z"/>
+    <filter id="soft" x="-30%" y="-50%" width="160%" height="200%">
+      <feGaussianBlur stdDeviation="2.1"/>
+    </filter>
+    <linearGradient id="shade" gradientUnits="userSpaceOnUse" x1="105" y1="137" x2="200" y2="232">
+      <stop stop-color="#070a11" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#070a11" stop-opacity=".15"/>
+    </linearGradient>
+    <path id="bar" d="M68 135Q68 122 81 122H153Q167 122 167 136V140H68Z"/>
+    <path id="band" d="M68 134Q68 129 76 133L188 190V210L68 149Z"/>
+    <clipPath id="bandEdge"><use href="#band"/></clipPath>
+    <g id="ribbon">
+      <use href="#bar"/>
+      <use href="#bar" transform="translate(0 334) scale(1 -1)"/>
+      <use href="#band"/>
+      <use href="#band" transform="translate(0 334) scale(1 -1)"/>
+    </g>
+  </defs>
+
+  <use href="#board" y="4" opacity=".22" filter="url(#soft)"/>
+  <use href="#board" fill="#353a40"/>
+  <g clip-path="url(#edge)">
+    <path fill="url(#shade)" d="M188 124L274 210V270H134L71 207L97 178L68 149L76 124H161L171 133Z"/>
+    <use href="#ribbon" y="3" opacity=".32" filter="url(#soft)"/>
+    <g fill="#e5e8eb">
+      <use href="#bar"/>
+      <use href="#bar" transform="translate(0 334) scale(1 -1)"/>
+    </g>
+    <path fill="#bac0c6" d="M142 140L163 127Q167 131 167 137V140ZM142 194L163 207Q167 203 167 197V194Z"/>
+    <use href="#band" fill="#fafafa"/>
+    <g clip-path="url(#bandEdge)">
+      <use href="#band" transform="translate(0 338) scale(1 -1)" opacity=".26" filter="url(#soft)"/>
+    </g>
+    <use href="#band" transform="translate(0 334) scale(1 -1)" fill="white"/>
+
+    <path fill="#15191e" opacity=".32" d="M24 104H232V109H24Z"/>
+    <path fill="#1e2227" d="M24 77H232V105H24Z"/>
+    <path fill="#e4e7ea" d="M45 77H75L97 105H67ZM107 77H137L159 105H129ZM169 77H199L221 105H191Z"/>
+    <path stroke="#fff" stroke-opacity=".18" stroke-width="2" d="M24 78H232"/>
+    <use href="#board" y="1.5" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="3"/>
+    <use href="#board" y="-1.5" fill="none" stroke="#000" stroke-opacity=".18" stroke-width="3"/>
+  </g>
+
+  <g transform="rotate(-8.5 24 77)">
+    <use href="#arm" y="4" opacity=".22" filter="url(#soft)"/>
+    <use href="#arm" fill="#272c32"/>
+    <g clip-path="url(#armEdge)">
+      <path fill="#fafafa" d="M67 47H97L75 77H45ZM129 47H159L137 77H107ZM191 47H221L199 77H169Z"/>
+      <use href="#arm" y="1.5" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="3"/>
+      <use href="#arm" y="-1.5" fill="none" stroke="#000" stroke-opacity=".15" stroke-width="3"/>
+    </g>
+  </g>
+  <use href="#hinge" x="1" y="2" opacity=".3" filter="url(#soft)"/>
+  <use href="#hinge" fill="#59646e"/>
+  <path fill="#fff" opacity=".14" d="M24 55Q24 47 32 47H39L40 49H32Q24 49 24 57Z"/>
+  <g fill="#dce2e6">
+    <circle cx="35" cy="59" r="4.5"/>
+    <circle cx="35" cy="92" r="4.5"/>
+  </g>
+</svg>

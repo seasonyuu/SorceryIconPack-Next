@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>水印相机</title>
+  <!-- Redrawn for Sorcery from the Tencent Watermark Camera launcher icon. -->
+  <defs>
+    <rect id="base" x="12" y="52" width="232" height="164" rx="17"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <circle id="lens" cx="128" cy="112" r="57"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#f5f6f7"/>
+  <g clip-path="url(#edge)">
+    <path fill="#00b6ed" d="M12 132H244V218H12Z"/>
+    <path fill="#00d5b1" d="M12 190Q62 167 128 188T244 182V219H12Z"/>
+    <circle cx="217" cy="78" r="10" fill="#00b6ed"/>
+    <path fill="#ff5457" d="M52 196L35 179C24 167 41 154 52 166C63 154 80 167 69 179Z"/>
+    <rect x="83" y="181" width="91" height="7" rx="3.5" fill="white"/>
+    <rect x="181" y="181" width="36" height="7" rx="3.5" fill="white"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+  <rect x="40" y="41" width="32" height="11" rx="3" fill="#546b7a"/>
+  <use href="#lens" y="5" opacity=".27" filter="url(#soft)"/>
+  <use href="#lens" fill="#fff"/>
+  <circle cx="128" cy="112" r="43" fill="#0a335c"/>
+  <circle cx="128" cy="112" r="33" fill="#091524"/>
+  <circle cx="117" cy="101" r="11" fill="#04c9e3"/>
+  <circle cx="141" cy="124" r="6" fill="#235885"/>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "name": "DJI Mimo",
+  "components": [
+    "dji.mimo/dji.mimo.main.DJILaunchActivity"
+  ],
+  "aliases": [
+    "大疆",
+    "大疆 Mimo"
+  ]
+}

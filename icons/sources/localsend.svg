@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>LocalSend</title>
+  <!-- Redrawn from the LocalSend 1.19.1 launcher icon. -->
+  <defs>
+    <circle id="base" cx="128" cy="128" r="118"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.1"/>
+    </filter>
+    <linearGradient id="shade" gradientUnits="userSpaceOnUse" x1="90" y1="90" x2="226" y2="226">
+      <stop stop-color="#167670" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#167670" stop-opacity=".04"/>
+    </linearGradient>
+    <g id="mark">
+      <circle cx="128" cy="128" r="49"/>
+      <circle cx="128" cy="128" r="86" fill="none" stroke="currentColor" stroke-width="13" stroke-dasharray="39 28.544" stroke-dashoffset="19.5" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".2" filter="url(#soft)"/>
+  <use href="#base" fill="#fafbfb"/>
+  <g clip-path="url(#edge)">
+    <g transform="translate(128 128) scale(0.94) translate(-128 -128)">
+      <path fill="url(#shade)" d="M163 94l108 108-68 68L94 163Z"/>
+      <use href="#mark" y="3" opacity=".24" filter="url(#soft)"/>
+      <use href="#mark" color="#008481" fill="#008481"/>
+    </g>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

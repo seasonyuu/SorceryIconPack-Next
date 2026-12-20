@@ -1,0 +1,15 @@
+{
+  "name": "vivo BlueLM",
+  "components": [
+    "com.vivo.ai.copilot/com.vivo.ai.copilot.transfer.EmptyLauncherActivity"
+  ],
+  "aliases": [
+    "vivo 蓝心小V",
+    "vivo蓝心小V",
+    "OriginOS 蓝心小V",
+    "蓝心小 V",
+    "蓝心大模型",
+    "vivo AI"
+  ],
+  "category": "ai"
+}

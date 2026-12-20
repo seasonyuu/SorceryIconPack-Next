@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>大麦</title>
+  <!-- Damai fan on the perforated ticket used by Sorcery's cinema icons. -->
+  <defs>
+    <path id="ticket" d="M31 44H75V62H81V44H225Q242 44 242 61V191Q242 208 225 208H81V190H75V208H31Q14 208 14 191V61Q14 44 31 44Z
+      M75 73V89H81V73ZM75 103V119H81V103ZM75 133V149H81V133ZM75 163V179H81V163Z"/>
+    <clipPath id="edge"><use href="#ticket"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="ray" d="M128 120L113.7 51.4A14.6 14.6 0 1 1 142.3 51.4Z"/>
+    <path id="tree" d="M121.5 158Q128 149 134.5 158L162.5 206Q166.5 217.5 155 217.5H101Q89.5 217.5 93.5 206Z"/>
+  </defs>
+  <use href="#ticket" y="5" opacity=".24" filter="url(#soft)"/>
+  <use href="#ticket" fill="#fff"/>
+  <g clip-path="url(#edge)">
+    <path fill="#ff5c12" d="M14 44H78V208H14Z"/>
+    <path stroke="#cc400a" stroke-linecap="round" stroke-width="12" d="M34 95H55M34 126H55M34 157H47"/>
+    <g transform="translate(161.5 126) scale(.63) translate(-128 -126)">
+      <use href="#ray" fill="#ff783c" transform="rotate(-101.25 128 136)"/>
+      <use href="#ray" fill="#ff2869" transform="rotate(-78.75 128 136)"/>
+      <use href="#ray" fill="#ff3299" transform="rotate(-56.25 128 136)"/>
+      <use href="#ray" fill="#f33cd0" transform="rotate(-33.75 128 136)"/>
+      <use href="#ray" fill="#c63cff" transform="rotate(-11.25 128 136)"/>
+      <use href="#ray" fill="#944bff" transform="rotate(11.25 128 136)"/>
+      <use href="#ray" fill="#7355ff" transform="rotate(33.75 128 136)"/>
+      <use href="#ray" fill="#3785ff" transform="rotate(56.25 128 136)"/>
+      <use href="#ray" fill="#3eaeff" transform="rotate(78.75 128 136)"/>
+      <use href="#ray" fill="#32d0d5" transform="rotate(101.25 128 136)"/>
+      <use href="#ray" fill="#1ed08a" transform="rotate(123.75 128 136)"/>
+      <path fill="#ff9e14" d="M128 140C91 149 87 184 38 183Q52 191 51 205C99 197 94 161 128 140Z"/>
+      <use href="#tree" fill="#46bc46"/>
+    </g>
+    <use href="#ticket" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#ticket" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

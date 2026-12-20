@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Tailscale</title>
+  <!-- Redrawn from the Tailscale 1.106.5-t051131ddb-ga2299de8f launcher icon. -->
+  <defs>
+    <circle id="base" cx="128" cy="128" r="118"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.1"/>
+    </filter>
+    <linearGradient id="shade" gradientUnits="userSpaceOnUse" x1="90" y1="90" x2="226" y2="226">
+      <stop stop-color="#000" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".04"/>
+    </linearGradient>
+    <g id="mark">
+      <circle cx="70" cy="70" r="19"/>
+      <circle cx="128" cy="70" r="19"/>
+      <circle cx="186" cy="70" r="19"/>
+      <circle cx="70" cy="128" r="19"/>
+      <circle cx="128" cy="128" r="19"/>
+      <circle cx="186" cy="128" r="19"/>
+      <circle cx="70" cy="186" r="19"/>
+      <circle cx="128" cy="186" r="19"/>
+      <circle cx="186" cy="186" r="19"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".2" filter="url(#soft)"/>
+  <use href="#base" fill="#282729"/>
+  <g clip-path="url(#edge)">
+    <g transform="translate(128 128) scale(0.9) translate(-128 -128)">
+      <path fill="url(#shade)" d="M83 56l27 27 31-27 27 27 31-27 89 89v145H145l-89-91 27-31-27-27 27-31-27-27Z"/>
+      <use href="#mark" y="3" opacity=".24" filter="url(#soft)"/>
+      <use href="#mark" fill="white"/>
+      <g fill="#8c8a8d">
+        <circle cx="70" cy="70" r="19"/>
+        <circle cx="128" cy="70" r="19"/>
+        <circle cx="186" cy="70" r="19"/>
+        <circle cx="70" cy="186" r="19"/>
+        <circle cx="186" cy="186" r="19"/>
+      </g>
+    </g>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>铁路12306</title>
+  <!-- Redrawn for Sorcery from the Railway 12306 launcher icon. -->
+  <defs>
+    <circle id="base" cx="128" cy="126" r="116"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#00d6f4"/><stop offset="1" stop-color="#2089d2"/>
+    </linearGradient>
+    <path id="rail" d="M110 62V56Q110 51 115 51H141Q146 51 146 56V62A73 73 0 0 1 164 196L155 180A54 54 0 1 0 101 180L92 196A73 73 0 0 1 110 62ZM99 140V120Q99 112 110 112H146Q157 112 157 120V140Q136 144 136 154V187Q136 201 180 205V216H76V205Q120 201 120 187V154Q120 144 99 140Z" transform="translate(128 125) scale(.97) translate(-128 -133)"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="url(#sky)"/>
+  <g clip-path="url(#edge)">
+    <use href="#rail" y="4" opacity=".22" filter="url(#soft)"/>
+    <use href="#rail" fill="#ff3616"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "name": "Railway 12306",
+  "components": [
+    "com.MobileTicket/com.MobileTicket.ui.activity.WelcomeGuideActivity"
+  ],
+  "aliases": [
+    "铁路12306",
+    "中国铁路",
+    "12306",
+    "火车票"
+  ]
+}

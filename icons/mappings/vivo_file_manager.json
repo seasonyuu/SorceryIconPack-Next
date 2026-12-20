@@ -1,0 +1,13 @@
+{
+  "name": "vivo file manager",
+  "components": [
+    "com.android.filemanager/com.android.filemanager.FileManagerActivity"
+  ],
+  "aliases": [
+    "vivo 文件管理",
+    "vivo文件管理",
+    "OriginOS 文件管理",
+    "vivo 文件夹",
+    "vivo Files"
+  ]
+}

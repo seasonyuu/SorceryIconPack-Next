@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>盒马</title>
+  <!-- Redrawn for Sorcery from the Hema launcher icon. -->
+  <defs>
+    <path id="base" d="M20 165Q23 120 57 108Q62 91 73 78Q55 65 69 43Q71 39 74 44L89 62Q128 38 167 62L182 44Q185 39 187 43Q201 65 183 78Q194 91 199 108Q233 120 236 165C236 250 20 250 20 165Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="snout" d="M17 168C17 120 63 80 111 112Q128 124 145 112C193 80 239 120 239 168V235H17Z"/>
+    <g id="freckles" fill="#3196d9">
+      <circle cx="61" cy="125" r="4"/>
+      <circle cx="51" cy="136" r="4"/>
+      <circle cx="73" cy="136" r="4"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#2fa5fa"/>
+  <g clip-path="url(#edge)">
+    <path d="M64 40L91 61L73 78ZM192 40L165 61L183 78Z" fill="#177edc"/>
+    <g fill="none" stroke="#0d438e" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
+      <path d="M102 73L108 76M154 73L148 76M103 87L114 96L99 99M153 87L142 96L157 99"/>
+    </g>
+    <use href="#snout" fill="#90defe"/>
+    <use href="#freckles"/>
+    <use href="#freckles" transform="translate(256) scale(-1 1)"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

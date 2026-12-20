@@ -1,0 +1,11 @@
+{
+  "name": "Dingdong Maicai",
+  "components": [
+    "com.yaya.zone/com.yaya.zone.SplashLauncherAlias"
+  ],
+  "aliases": [
+    "叮咚买菜",
+    "叮咚",
+    "Dingdong Fresh"
+  ]
+}

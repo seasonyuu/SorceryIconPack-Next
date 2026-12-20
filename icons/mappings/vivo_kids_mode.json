@@ -1,0 +1,13 @@
+{
+  "name": "vivo kids mode",
+  "components": [
+    "com.vivo.familycare.local/com.vivo.familycare.local.view.minors.MinorsMainActivity"
+  ],
+  "aliases": [
+    "vivo 未成年人模式",
+    "vivo未成年人模式",
+    "OriginOS 未成年人模式",
+    "vivo 儿童模式",
+    "家庭守护"
+  ]
+}

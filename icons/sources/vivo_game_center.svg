@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>vivo 游戏中心</title>
+  <!-- Redrawn for Sorcery from the vivo game center launcher icon. -->
+  <defs>
+    <path id="base" d="M13 81Q10 69 22 73L93 101L122 32Q128 19 134 32L163 101L234 73Q246 69 243 81L211 207Q209 215 200 215H56Q47 215 45 207Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-35%" y="-35%" width="170%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="pink" d="M44 215L128 15L212 215L128 181Z"/>
+  </defs>
+  <use href="#base" y="4" opacity=".22" filter="url(#soft)"/>
+  <use href="#base" fill="#ff9f56"/>
+  <g clip-path="url(#edge)">
+    <path fill="#6c88ff" d="M4 63L94 96L76 144L46 219Z"/>
+    <path fill="#a4baff" d="M10 66L97 94L78 132Z"/>
+    <path fill="#ffb433" d="M252 63L162 96L180 144L210 219Z"/>
+    <path fill="#ffdc66" d="M251 63L159 94L176 135Z"/>
+    <use href="#pink" fill="#ff65af"/>
+    <path fill="#ff298e" d="M46 215L79 132L128 181Z"/>
+    <path fill="#ffb82c" d="M128 181L177 132L211 215Z"/>
+    <path fill="#ffdc66" d="M176 134L251 63L211 215Z"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

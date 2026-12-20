@@ -1,0 +1,10 @@
+{
+  "name": "Photo All",
+  "components": [
+    "org.photoall.film/org.photoall.film.camera.CameraActivity"
+  ],
+  "aliases": [
+    "PhotoAll",
+    "胶片相机"
+  ]
+}

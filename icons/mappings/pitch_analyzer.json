@@ -1,0 +1,11 @@
+{
+  "name": "Pitch Analyzer",
+  "components": [
+    "hc.kaleido.pitchanalyzer/hc.kaleido.pitchanalyzer.SplashActivity"
+  ],
+  "aliases": [
+    "知唱音域音调仪",
+    "知唱",
+    "音高分析"
+  ]
+}

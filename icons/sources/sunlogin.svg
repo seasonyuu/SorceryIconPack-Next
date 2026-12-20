@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>向日葵远程控制</title>
+  <!-- Redrawn for Sorcery from the Sunlogin launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <g id="ribbon">
+      <path fill="#ffd0d9" d="M65 153L149 104H191L107 153Z"/>
+      <path fill="#ff1053" d="M65 56L149 104L65 153Z"/>
+      <path fill="#ed156a" d="M191 104V201L107 153Z"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#fff"/>
+  <g clip-path="url(#edge)">
+    <use href="#ribbon" y="4" opacity=".18" filter="url(#soft)"/>
+    <use href="#ribbon"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

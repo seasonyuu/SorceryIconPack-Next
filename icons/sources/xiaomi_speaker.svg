@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>小米音箱</title>
+  <!-- Redrawn for Sorcery from the Xiaomi Speaker launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="wave" d="M50 112H73C91 112 92 71 108 71S134 154 151 154S168 106 187 106H206" fill="none" stroke-width="10" stroke-linecap="round"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#ff4333"/>
+  <g clip-path="url(#edge)">
+    <path fill="#ff2938" d="M20 22H234V109H20Z"/>
+    <path fill="#ff8079" d="M72 112C91 112 92 71 108 71S134 154 151 154S168 106 187 106C170 106 166 129 151 129S125 89 108 89S94 112 72 112Z"/>
+    <use href="#wave" stroke="#ad1018" y="3" opacity=".24" filter="url(#soft)"/>
+    <use href="#wave" stroke="white"/>
+    <path stroke="#96202a" opacity=".45" stroke-width="5" stroke-linecap="round" stroke-dasharray=".1 12" d="M68 179H190"/>
+    <path stroke="#96202a" opacity=".45" stroke-width="5" stroke-linecap="round" stroke-dasharray=".1 12" d="M68 191H190"/>
+    <path stroke="#96202a" opacity=".45" stroke-width="5" stroke-linecap="round" stroke-dasharray=".1 12" d="M68 203H190"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

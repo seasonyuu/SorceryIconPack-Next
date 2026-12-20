@@ -1,0 +1,12 @@
+{
+  "name": "fnOS",
+  "components": [
+    "com.trim.app/com.trim.app.SplashActivity"
+  ],
+  "aliases": [
+    "飞牛",
+    "飞牛私有云",
+    "飞牛OS",
+    "fn NAS"
+  ]
+}

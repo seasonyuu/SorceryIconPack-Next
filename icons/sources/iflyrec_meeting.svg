@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>讯飞会议</title>
+  <!-- Redrawn for Sorcery from the iFLYTEK Meeting launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="band" d="M75 52Q78 49 85 52L124 66Q128 68 132 66L171 52Q178 49 181 52L203 75L195 79L133 100Q128 102 123 100L61 79L53 75Z"/>
+    <path id="side" d="M75 52L101 123Q103 128 101 133L75 204L53 182Q49 179 52 171L66 132Q68 128 66 124L52 85Q49 77 53 74Z"/>
+    <g id="frame">
+      <use href="#band" fill="#345ff0"/>
+      <use href="#band" fill="#345ff0" transform="rotate(180 128 128)"/>
+      <use href="#side" fill="#4788fa"/>
+      <use href="#side" fill="#4788fa" transform="rotate(180 128 128)"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#fff"/>
+  <g clip-path="url(#edge)">
+    <use href="#frame" y="4" opacity=".21" filter="url(#soft)"/>
+    <use href="#frame"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

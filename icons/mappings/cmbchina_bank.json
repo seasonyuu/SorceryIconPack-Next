@@ -1,6 +1,10 @@
 {
   "name": "Cmbchina bank",
   "components": [
-    "cmb.pb/cmb.pb.ui.PBInitActivity"
+    "cmb.pb/cmb.pb.ui.PBInitActivity",
+    "cmb.pb/cmb.pb.app.mainframe.container.PBMainActivity"
+  ],
+  "aliases": [
+    "招商银行"
   ]
 }

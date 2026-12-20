@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>智慧生活</title>
+  <!-- Redrawn for Sorcery from the vivo Smart Life launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="ribbon" x1=".52" y1="0" x2=".38" y2="1">
+      <stop stop-color="#65b5ff"/><stop offset=".49" stop-color="#537bff"/><stop offset="1" stop-color="#702df3"/>
+    </linearGradient>
+    <linearGradient id="fold" x1=".1" y1=".7" x2="1" y2=".2">
+      <stop stop-color="#6446ff"/><stop offset=".66" stop-color="#a4e4ff"/><stop offset="1" stop-color="#81cff6"/>
+    </linearGradient>
+    <g id="loop" transform="translate(128 128) scale(.91) translate(-128 -128)">
+      <path d="M46 94C28 145 85 187 120 144C131 130 148 145 135 160C90 214 4 162 46 94Z" fill="url(#fold)"/>
+      <path d="M167 96C199 74 233 113 212 142L191 141C217 123 196 105 176 116C164 123 151 106 167 96Z" fill="#9ddcfa"/>
+      <path d="M70 177C6 153 29 58 102 76Q116 80 131 96L174 138C193 152 221 124 193 99Q183 91 167 96C219 69 244 149 196 163Q176 169 157 151L115 109C66 60 30 146 70 177Z" fill="url(#ribbon)"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#fff"/>
+  <g clip-path="url(#edge)">
+    <use href="#loop"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

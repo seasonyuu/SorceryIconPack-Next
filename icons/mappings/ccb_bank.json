@@ -3,6 +3,10 @@
   "components": [
     "com.chinamworld.main/com.ccb.mbs.main.StartActivity",
     "com.chinamworld.main/com.ccb.start.CcbSplashActivity",
-    "com.chinamworld.main/com.ccb.start.StartActivity"
+    "com.chinamworld.main/com.ccb.start.StartActivity",
+    "com.chinamworld.main/com.ccb.start.MainActivity"
+  ],
+  "aliases": [
+    "中国建设银行"
   ]
 }

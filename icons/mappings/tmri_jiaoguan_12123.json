@@ -2,6 +2,10 @@
   "name": "Tmri jiaoguan 12123",
   "category": "cars",
   "components": [
-    "com.tmri.app.main/com.tmri.app.ui.activity.TmriActivity"
+    "com.tmri.app.main/com.tmri.app.ui.activity.TmriActivity",
+    "com.tmri.app.main/com.tmri.app.ui.activity.main.TmriNewActivity"
+  ],
+  "aliases": [
+    "交管12123"
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "name": "vivo tips",
+  "components": [
+    "com.vivo.Tips/com.vivo.Tips.MainActivity"
+  ],
+  "aliases": [
+    "vivo 使用技巧",
+    "vivo使用技巧",
+    "OriginOS 使用技巧",
+    "vivo 技巧",
+    "vivo 帮助"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Livis",
+  "components": [
+    "com.chehejia.livis/com.lixiang.lisa.app.login.LaunchActivity"
+  ],
+  "aliases": [
+    "理想同学",
+    "理想汽车",
+    "Li Auto Livis"
+  ],
+  "category": "ai"
+}

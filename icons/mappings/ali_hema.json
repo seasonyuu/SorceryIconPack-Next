@@ -1,0 +1,11 @@
+{
+  "name": "Hema",
+  "components": [
+    "com.wudaokou.hippo/com.wudaokou.hippo.launcher.splash.SplashActivity"
+  ],
+  "aliases": [
+    "盒马",
+    "盒马鲜生",
+    "Freshippo"
+  ]
+}

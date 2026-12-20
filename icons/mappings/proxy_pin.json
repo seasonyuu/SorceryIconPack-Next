@@ -1,0 +1,9 @@
+{
+  "name": "ProxyPin",
+  "components": [
+    "com.network.proxy/com.network.proxy.MainActivity"
+  ],
+  "aliases": [
+    "Proxy Pin"
+  ]
+}

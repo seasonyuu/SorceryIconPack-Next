@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>纷玩岛</title>
+  <!-- Redrawn for Sorcery from the LiveLab launcher icon. -->
+  <defs>
+    <path id="base" d="M31 40H225Q242 40 242 57V110A17 17 0 0 0 242 144V197Q242 214 225 214H31Q14 214 14 197V144A17 17 0 0 0 14 110V57Q14 40 31 40Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="ticket" x1=".15" y1="1" x2=".65" y2=".05">
+      <stop stop-color="#6048f4"/><stop offset=".53" stop-color="#ff137d"/><stop offset="1" stop-color="#ff675d"/>
+    </linearGradient>
+    <radialGradient id="light" cx="1" cy=".9" r=".55">
+      <stop stop-color="#ffe72a"/><stop offset="1" stop-color="#ffbd16" stop-opacity="0"/>
+    </radialGradient>
+    <path id="bear" fill-rule="evenodd" d="M72 110A22 22 0 1 1 106 83Q99 87 94 95Q118 82 151 90A22 22 0 1 1 184 110C216 151 173 183 128 183S40 151 72 110ZM109 135C109 148 128 154 128 154S147 148 147 135C147 123 109 123 109 135Z"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="url(#ticket)"/>
+  <g clip-path="url(#edge)">
+    <use href="#base" fill="url(#light)"/>
+    <path fill="none" stroke="#fff" opacity=".6" stroke-width="4" stroke-dasharray="9 7" d="M45 47V211M211 47V211"/>
+    <use href="#bear" y="4" opacity=".15" filter="url(#soft)"/>
+    <use href="#bear" fill="white"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

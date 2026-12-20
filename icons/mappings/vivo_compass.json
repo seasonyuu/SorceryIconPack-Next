@@ -1,0 +1,11 @@
+{
+  "name": "vivo compass",
+  "components": [
+    "com.vivo.compass/com.vivo.compass.CalibrationActivity"
+  ],
+  "aliases": [
+    "vivo 指南针",
+    "vivo指南针",
+    "OriginOS 指南针"
+  ]
+}

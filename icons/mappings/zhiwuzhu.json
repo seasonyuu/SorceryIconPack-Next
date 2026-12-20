@@ -1,0 +1,11 @@
+{
+  "name": "Zhiwuzhu",
+  "components": [
+    "com.chunmi.kcooker/com.chunmi.kcooker.ui.old.SplashActivity"
+  ],
+  "aliases": [
+    "知吾煮",
+    "纯米",
+    "Chunmi"
+  ]
+}

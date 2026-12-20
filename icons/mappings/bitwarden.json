@@ -1,0 +1,9 @@
+{
+  "name": "Bitwarden",
+  "components": [
+    "com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity"
+  ],
+  "aliases": [
+    "密码管理器"
+  ]
+}

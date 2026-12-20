@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>vivo 闹钟时钟</title>
+  <!-- Redrawn for Sorcery from the vivo clock launcher icon. -->
+  <defs>
+    <circle id="base" cx="128" cy="128" r="117"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-35%" y="-35%" width="170%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="104" y1="134" x2="174" y2="204">
+      <stop stop-color="#495768" stop-opacity=".085"/>
+      <stop offset="1" stop-color="#495768" stop-opacity="0"/>
+    </linearGradient>
+    <g id="hands" fill="none" stroke="#262931" stroke-linecap="round">
+      <path d="M128 128L70 166" stroke-width="10"/>
+      <path d="M76 106L128 128" stroke-width="16"/>
+    </g>
+  </defs>
+  <use href="#base" y="3" opacity=".17" filter="url(#soft)"/>
+  <use href="#base" fill="#fafafa"/>
+  <g clip-path="url(#edge)">
+    <circle cx="128" cy="128" r="76" fill="none" stroke="#e2e6eb" stroke-width="44"/>
+    <path fill="url(#fade)" d="M83 101L130 120L215 205Q187 239 148 246L66 164L114 130Z"/>
+    <use href="#hands" opacity=".13" y="2" filter="url(#soft)"/>
+    <use href="#hands"/>
+    <circle cx="128" cy="128" r="10" fill="#262931"/>
+    <circle cx="204" cy="128" r="10" fill="#ff4755"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

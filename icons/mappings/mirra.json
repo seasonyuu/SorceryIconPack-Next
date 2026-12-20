@@ -1,0 +1,9 @@
+{
+  "name": "Mirra",
+  "components": [
+    "app.mirra.android/app.macscreen.MainActivity"
+  ],
+  "aliases": [
+    "Mirra 投屏"
+  ]
+}

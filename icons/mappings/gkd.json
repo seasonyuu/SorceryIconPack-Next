@@ -1,0 +1,9 @@
+{
+  "name": "GKD",
+  "components": [
+    "li.songe.gkd/li.gkd.app.MainActivity"
+  ],
+  "aliases": [
+    "GKD 自动化"
+  ]
+}

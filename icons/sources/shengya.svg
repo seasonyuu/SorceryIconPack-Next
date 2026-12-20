@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>省鸭</title>
+  <!-- Redrawn for Sorcery from the Shengya launcher icon. -->
+  <defs>
+    <circle id="base" cx="128" cy="126" r="116"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="gold" x1="0" y1="1" x2=".85" y2=".15">
+      <stop stop-color="#e9a81c"/><stop offset=".6" stop-color="#ffda51"/><stop offset="1" stop-color="#ffc331"/>
+    </linearGradient>
+    <path id="duck" d="M157 122C155 103 135 80 149 59C163 38 194 47 194 73L178 70Q201 76 203 94L180 90C222 148 166 205 130 205Q79 204 74 147C59 136 54 111 70 111Z"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#332d30"/>
+  <g clip-path="url(#edge)">
+    <use href="#duck" y="4" opacity=".25" filter="url(#soft)"/>
+    <use href="#duck" fill="url(#gold)"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

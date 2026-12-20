@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Between Us</title>
+  <!-- Redrawn for Sorcery from the Between Us launcher icon. -->
+  <defs>
+    <path id="base" d="M16 87Q16 43 57 43H90Q118 43 128 63Q138 43 166 43H199Q240 43 240 87V165Q240 209 199 209H166Q138 209 128 189Q118 209 90 209H57Q16 209 16 165Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="panel" d="M25 87Q25 52 57 52H90Q123.5 52 123.5 87V165Q123.5 200 90 200H57Q25 200 25 165Z"/>
+    <g id="face">
+      <g fill="#372326">
+        <circle cx="56" cy="108" r="7"/>
+        <circle cx="91" cy="108" r="7"/>
+      </g>
+      <path d="M61 134Q73.5 147 86 134" fill="none" stroke="#372326" stroke-linecap="round" stroke-width="6"/>
+      <g fill="#ce3356" opacity=".45">
+        <circle cx="43" cy="131" r="7"/>
+        <circle cx="104" cy="131" r="7"/>
+      </g>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#c63757"/>
+  <g clip-path="url(#edge)">
+    <use href="#panel" fill="#ff90a6"/>
+    <use href="#panel" fill="#ffced9" transform="translate(256) scale(-1 1)"/>
+    <use href="#face"/>
+    <use href="#face" transform="translate(256) scale(-1 1)"/>
+    <path fill="#c63757" d="M128 158C122 153 110 148 110 140C110 131 121 128 128 135C135 128 146 131 146 140C146 148 134 153 128 158Z"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

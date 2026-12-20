@@ -1,0 +1,10 @@
+{
+  "name": "Pure Writer",
+  "components": [
+    "com.drakeet.purewriter/com.drakeet.purewriter.WriterActivity"
+  ],
+  "aliases": [
+    "纯纯写作",
+    "PureWriter"
+  ]
+}

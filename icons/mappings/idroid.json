@@ -1,0 +1,9 @@
+{
+  "name": "iDroid",
+  "components": [
+    "dev.idroid.panel/dev.idroid.panel.MainActivity"
+  ],
+  "aliases": [
+    "iDroid Panel"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "DiPlay",
+  "components": [
+    "com.shihab.diplay/com.shilapi.xcertplay.DiPlayActivity"
+  ],
+  "aliases": [
+    "Di Play"
+  ]
+}

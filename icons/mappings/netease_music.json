@@ -2,6 +2,10 @@
   "name": "Netease music",
   "components": [
     "com.netease.cloudmusic/com.netease.cloudmusic.activity.LoadingActivity",
-    "com.netease.cloudmusic/com.startad.StartActivity"
+    "com.netease.cloudmusic/com.startad.StartActivity",
+    "com.netease.cloudmusic/com.netease.cloudmusic.activity.IconChangeDefaultAlias"
+  ],
+  "aliases": [
+    "网易云音乐"
   ]
 }

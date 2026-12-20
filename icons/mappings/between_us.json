@@ -1,0 +1,10 @@
+{
+  "name": "Between Us",
+  "components": [
+    "com.seasonyuu.betweenus/com.betweenus.app.MainActivity"
+  ],
+  "aliases": [
+    "BetweenUs",
+    "情侣"
+  ]
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>神州租车</title>
+  <!-- Redrawn for Sorcery from the CAR Inc. launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="badge" d="M55 98Q56 84 70 84H207L201 158Q200 172 186 172H49Z"/>
+    <path id="car" d="M105 100Q105 110 97 110H80Q76 110 75 116L73 139Q73 149 82 149H99L119 103Q123 94 131 99Q134 101 135 106L144 143L147 99H172C195 99 193 127 177 132L194 153L184 159L164 134Q161 125 171 123C181 121 182 110 173 110H157L153 154Q153 159 148 159H137L127 113L107 159H78Q61 159 62 142L64 115Q65 100 80 100Z"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#ffbc00"/>
+  <g clip-path="url(#edge)">
+    <use href="#badge" y="4" opacity=".18" filter="url(#soft)"/>
+    <use href="#badge" fill="#192739"/>
+    <use href="#car" fill="#ffbc00"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

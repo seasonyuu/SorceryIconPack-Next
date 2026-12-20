@@ -1,0 +1,9 @@
+{
+  "name": "Suki",
+  "components": [
+    "com.masseffect.suki/com.masseffect.suki.SplashActivity"
+  ],
+  "aliases": [
+    "Suki 恋爱"
+  ]
+}

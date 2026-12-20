@@ -3,6 +3,10 @@
   "category": "cars",
   "components": [
     "com.cubic.autohome/com.cubic.autohome.LogoActivity",
-    "com.cubic.autohome/com.cubic.autohome.business.Logo"
+    "com.cubic.autohome/com.cubic.autohome.business.Logo",
+    "com.cubic.autohome/com.cubic.autohome.MainActivity"
+  ],
+  "aliases": [
+    "汽车之家"
   ]
 }

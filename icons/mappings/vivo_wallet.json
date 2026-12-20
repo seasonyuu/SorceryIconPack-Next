@@ -1,0 +1,11 @@
+{
+  "name": "vivo wallet",
+  "components": [
+    "com.vivo.wallet/com.vivo.wallet.StartPageActivity"
+  ],
+  "aliases": [
+    "vivo 钱包",
+    "vivo钱包",
+    "OriginOS 钱包"
+  ]
+}

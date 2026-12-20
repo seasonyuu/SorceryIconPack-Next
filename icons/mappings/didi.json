@@ -3,6 +3,10 @@
   "category": "cars",
   "components": [
     "com.sdu.didi.psnger/com.didi.sdk.app.DidiLoadDexActivity",
-    "com.sdu.didi.psnger/com.didi.sdk.splash.SplashActivity"
+    "com.sdu.didi.psnger/com.didi.sdk.splash.SplashActivity",
+    "com.sdu.didi.psnger/com.didi.sdk.app.launch.splash.SplashActivity"
+  ],
+  "aliases": [
+    "滴滴"
   ]
 }

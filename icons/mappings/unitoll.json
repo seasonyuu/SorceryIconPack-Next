@@ -1,0 +1,12 @@
+{
+  "name": "Unitoll",
+  "components": [
+    "com.uroad.unitoll/com.uroad.unitoll.ui.activity.Launch0Activity"
+  ],
+  "aliases": [
+    "粤通卡",
+    "联合电服",
+    "广东 ETC"
+  ],
+  "category": "cars"
+}

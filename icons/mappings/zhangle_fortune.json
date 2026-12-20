@@ -1,0 +1,12 @@
+{
+  "name": "Zhangle Fortune",
+  "components": [
+    "com.lphtsccft/com.lphtsccft.zhangle.startup.SplashScreenActivity"
+  ],
+  "aliases": [
+    "涨乐财富通",
+    "涨乐",
+    "华泰证券",
+    "Huatai Securities"
+  ]
+}

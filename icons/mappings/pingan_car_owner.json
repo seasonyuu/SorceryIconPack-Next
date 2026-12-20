@@ -1,0 +1,12 @@
+{
+  "name": "Ping An Auto Owner",
+  "components": [
+    "com.pingan.carowner/com.pingan.carowner.activity.SplashActivity"
+  ],
+  "aliases": [
+    "平安好车主",
+    "平安车险",
+    "Ping An"
+  ],
+  "category": "cars"
+}

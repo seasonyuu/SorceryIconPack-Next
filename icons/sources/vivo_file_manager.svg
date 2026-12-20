@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>vivo 文件管理</title>
+  <!-- Redrawn for Sorcery from the vivo file manager launcher icon. -->
+  <defs>
+    <path id="base" d="M17 52Q17 36 33 36H94Q102 36 109 44L124 60H223Q239 60 239 76V205Q239 221 223 221H33Q17 221 17 205Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-35%" y="-35%" width="170%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="pocket" d="M17 96H101Q109 96 114 102L130 120H239V224H17Z"/>
+  </defs>
+  <use href="#base" y="4" opacity=".22" filter="url(#soft)"/>
+  <use href="#base" fill="#ffa922"/>
+  <g clip-path="url(#edge)">
+    <rect x="45" y="72" width="166" height="88" rx="8" fill="#ffe2a1"/>
+    <rect x="32" y="84" width="192" height="99" rx="9" fill="#fffcf3"/>
+    <use href="#pocket" y="-2" filter="url(#soft)" opacity=".13"/>
+    <use href="#pocket" fill="#ffce4c"/>
+    <path d="M17 97H102Q109 97 114 103L130 121H239" fill="none" stroke="#ffe692" stroke-width="3"/>
+    <path fill="#f7ae25" opacity=".35" d="M130 123L229 222H239V123Z"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

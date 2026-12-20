@@ -1,0 +1,9 @@
+{
+  "name": "LocalSend",
+  "components": [
+    "org.localsend.localsend_app/org.localsend.localsend_app.MainActivity"
+  ],
+  "aliases": [
+    "局域网传输"
+  ]
+}

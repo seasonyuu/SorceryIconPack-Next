@@ -1,0 +1,13 @@
+{
+  "name": "vivo clock",
+  "components": [
+    "com.android.BBKClock/com.android.BBKClock.Timer"
+  ],
+  "aliases": [
+    "vivo 闹钟时钟",
+    "vivo闹钟时钟",
+    "OriginOS 闹钟时钟",
+    "vivo 闹钟",
+    "vivo 时钟"
+  ]
+}

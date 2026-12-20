@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>一嗨租车</title>
+  <!-- Redrawn for Sorcery from the eHi Car Services launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="brand" fill-rule="evenodd" d="M50 116L61 105V112H115V124H53Q45 124 50 116ZM127 79Q127 75 131 75H148Q152 75 152 79V146Q152 150 148 150H131Q127 150 127 146ZM137 85V140H142V85ZM157 75H166V93H157ZM157 99H166V151H157ZM171 81L180 71V76H206V85H171ZM171 94Q171 90 175 90H206V151L198 158V151H175Q171 151 171 147V125H168V116H171ZM179 99V116H184V105H193V116H198V99ZM179 125V142H198V125H193V136H184V125Z"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#ff9209"/>
+  <g clip-path="url(#edge)">
+    <path fill="#fff3c1" d="M15 129Q62 206 140 175Q201 157 242 191V244H15Z"/>
+    <path fill="#22c4c3" d="M15 142Q62 219 140 188Q201 170 242 204V244H15Z"/>
+    <use href="#brand" y="4" opacity=".15" filter="url(#soft)"/>
+    <use href="#brand" fill="white"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

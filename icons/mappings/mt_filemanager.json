@@ -2,6 +2,10 @@
   "name": "Mt filemanager",
   "components": [
     "bin.mt.plus/bin.mt.plus.Main",
-    "bin.mt/bin.mt.Main"
+    "bin.mt/bin.mt.Main",
+    "bin.mt.plus/bin.mt.plus.MainLightIcon"
+  ],
+  "aliases": [
+    "MT管理器"
   ]
 }

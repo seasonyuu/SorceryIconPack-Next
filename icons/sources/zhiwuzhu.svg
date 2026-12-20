@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>知吾煮</title>
+  <!-- Redrawn for Sorcery from the Zhiwuzhu launcher icon. -->
+  <defs>
+    <circle id="base" cx="128" cy="126" r="116"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <g id="seal" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="128" cy="126" r="82" stroke-width="10"/>
+      <path stroke-width="10" d="M82 64Q93 81 110 81H149M128 69V103M68 104H182M64 132Q154 118 179 65M98 165H146Q162 165 162 151V142Q162 129 149 129H97V162M97 147H162M116 180L110 194M141 180L147 194M80 168L68 181M176 168L188 181"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#20bac4"/>
+  <g clip-path="url(#edge)">
+    <use href="#seal" stroke="#047b8c" opacity=".34" y="4" filter="url(#soft)"/>
+    <use href="#seal" stroke="#fff"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

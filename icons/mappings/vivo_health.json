@@ -1,0 +1,13 @@
+{
+  "name": "vivo health",
+  "components": [
+    "com.vivo.health/com.vivo.health.main.activity.GuideActivity"
+  ],
+  "aliases": [
+    "vivo 健康",
+    "vivo健康",
+    "OriginOS 健康",
+    "运动健康",
+    "健康"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "vivo EasyShare",
+  "components": [
+    "com.vivo.easyshare/com.vivo.easyshare.activity.SplashScreenActivity"
+  ],
+  "aliases": [
+    "vivo 互传",
+    "vivo互传",
+    "OriginOS 互传",
+    "vivo 互传助手"
+  ]
+}
