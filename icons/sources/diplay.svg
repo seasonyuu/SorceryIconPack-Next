@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>DiPlay</title>
+  <!-- Redrawn for Sorcery from the DiPlay launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="green" x2=".12" y2="1">
+      <stop stop-color="#00dc71"/><stop offset="1" stop-color="#00bd14"/>
+    </linearGradient>
+    <linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="120" y1="69" x2="120" y2="201">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#acffcb"/>
+    </linearGradient>
+    <g id="play">
+      <path d="M185 82A73 73 0 1 0 185 174" fill="none" stroke-width="16" stroke-linecap="round"/>
+      <path d="M111 105Q111 96 119 101L157 123Q165 128 157 133L119 155Q111 160 111 151Z" stroke="none"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="url(#green)"/>
+  <g clip-path="url(#edge)">
+    <use href="#play" y="4" stroke="#007645" fill="#007645" opacity=".35" filter="url(#soft)"/>
+    <use href="#play" stroke="url(#ring)" fill="#fff"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

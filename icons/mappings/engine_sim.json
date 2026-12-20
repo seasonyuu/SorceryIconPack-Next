@@ -1,0 +1,11 @@
+{
+  "name": "Engine Sim",
+  "components": [
+    "com.tdynamics.enginesim/com.senatakasawa.enjinesim.MainActivity"
+  ],
+  "aliases": [
+    "Engine Simulator",
+    "发动机模拟器"
+  ],
+  "category": "cars"
+}
