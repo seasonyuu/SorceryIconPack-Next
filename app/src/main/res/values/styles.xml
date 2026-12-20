@@ -13,6 +13,14 @@
         <item name="colorPrimary">@android:color/white</item>
         <item name="colorSurface">@color/header</item>
     </style>
+    <!-- Elevate the whole header so the toolbar cannot cast a shadow onto the status bar. -->
+    <style name="ScreenHeader">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:background">@color/header</item>
+        <item name="android:elevation">4dp</item>
+    </style>
     <style name="SettingsRow">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
