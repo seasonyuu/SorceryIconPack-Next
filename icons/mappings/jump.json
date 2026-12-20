@@ -1,0 +1,10 @@
+{
+  "name": "Jump",
+  "components": [
+    "com.vgjump.jump/com.vgjump.jump.ui.main.launch.SplashActivity"
+  ],
+  "aliases": [
+    "Jump 游戏",
+    "游戏社区"
+  ]
+}

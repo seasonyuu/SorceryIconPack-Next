@@ -1,0 +1,10 @@
+{
+  "name": "Shengya",
+  "components": [
+    "com.shengya.xf/com.shengya.xf.activity.StartActivity"
+  ],
+  "aliases": [
+    "省鸭",
+    "省鸭优惠"
+  ]
+}

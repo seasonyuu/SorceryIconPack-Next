@@ -1,0 +1,11 @@
+{
+  "name": "Love Anniversary",
+  "components": [
+    "com.xteamer.memorywidget/com.meetfire.memories.MediationSplashActivity"
+  ],
+  "aliases": [
+    "恋爱纪念日",
+    "纪念日",
+    "Memories"
+  ]
+}

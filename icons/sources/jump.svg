@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Jump</title>
+  <!-- Redrawn for Sorcery from the Jump launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="word" transform="translate(128 128) scale(.74) translate(-128 -128)" fill-rule="evenodd" d="M40 97H58Q52 140 30 160L18 147Q35 132 40 97ZM65 105H83L77 129Q74 139 81 139Q89 139 91 130L99 105H117L109 133Q101 155 72 150Q56 147 60 126ZM110 146L132 103H136L148 127L167 103H171L182 146L167 152L162 129L147 148L135 130L125 152ZM184 155L197 103C252 97 245 132 205 140L201 155ZM207 129Q235 117 211 113Z"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#ff3748"/>
+  <g clip-path="url(#edge)">
+    <path fill="#ef1525" d="M20 22H234V128H20Z"/>
+    <use href="#word" y="5" opacity=".23" filter="url(#soft)"/>
+    <use href="#word" fill="#fff"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

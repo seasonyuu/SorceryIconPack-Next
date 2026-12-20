@@ -1,0 +1,11 @@
+{
+  "name": "Diantao",
+  "components": [
+    "com.taobao.live/com.taobao.live.SplashActivity"
+  ],
+  "aliases": [
+    "点淘",
+    "淘宝直播",
+    "Taobao Live"
+  ]
+}

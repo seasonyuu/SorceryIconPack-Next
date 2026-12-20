@@ -1,0 +1,9 @@
+{
+  "name": "Orca",
+  "components": [
+    "dev.orca.app/dev.orca.app.MainActivity"
+  ],
+  "aliases": [
+    "Orca App"
+  ]
+}

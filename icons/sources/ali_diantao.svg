@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>点淘</title>
+  <!-- Redrawn for Sorcery from the Diantao launcher icon. -->
+  <defs>
+    <rect id="base" x="26" y="47" width="204" height="180" rx="15"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <rect id="fold" x="42" y="24" width="172" height="80" rx="14"/>
+    <path id="live" d="M119 95L116 86Q115 78 123 80Q135 86 142 97C175 99 184 109 184 132C184 142 171 142 171 131Q171 117 155 117H116Q98 117 98 134V150Q98 166 115 166H154Q171 166 171 153C171 143 184 143 184 153C184 179 165 187 118 187Q72 187 72 152V130Q72 95 112 95ZM125 134Q125 127 132 130L149 141Q153 144 149 148L132 158Q125 161 125 154Z"/>
+  </defs>
+  <use href="#fold" fill="#ce1235"/>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#ff2442"/>
+  <g clip-path="url(#edge)">
+    <path fill="#d9153a" d="M124 81L143 100L171 106L239 174V235H143L83 175L97 112L122 102Z"/>
+    <use href="#live" fill="#fff"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>朴朴超市</title>
+  <!-- Redrawn for Sorcery from the PuPu Mall launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <path id="pu" d="M100 65V191M62 91H136M63 158L100 116L137 158M161 65V191M161 97L195 134" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="22"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#00c86b"/>
+  <g clip-path="url(#edge)">
+    <use href="#pu" stroke="#007843" opacity=".35" y="5" filter="url(#soft)"/>
+    <use href="#pu" stroke="white"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>
