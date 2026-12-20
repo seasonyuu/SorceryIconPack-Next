@@ -166,4 +166,4 @@ When a command, directory or behavior changes, update its nearest guide in the s
 Keep user-facing contributor and maintenance documentation in Chinese.
 Keep agent instructions in English and link to additional detail.
 Keep future work separate from implemented commands.
-See [contributing](CONTRIBUTING.md) and the [changelog](CHANGELOG.md).
+See [contributing](CONTRIBUTING.md) and the [release guide](docs/RELEASE.md).
