@@ -16,10 +16,8 @@
     <path fill="#ff6b60" d="M56 21H96V98H56Z"/>
     <path fill="#ffac53" d="M162 21H201V98H162Z"/>
     <path fill="#e9574c" d="M56 77Q102 99 140 76T200 68V105H56Z"/>
-    <path fill="#fff" d="M54 94H205V158H54Z"/>
+    <path fill="#fff" d="M54 94H205V154H54Z"/>
     <use href="#band" fill="#ffe0cf"/>
-    <path fill="#e9ebef" d="M77 120H200V160H141Z"/>
-    <path fill="#f16c46" d="M128 154H156V242H128Z"/>
     <circle cx="128" cy="217" r="7" fill="#ffe1ce"/>
     <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
     <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>

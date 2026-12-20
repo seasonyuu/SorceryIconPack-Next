@@ -13,13 +13,12 @@
   <use href="#base" y="4" opacity=".22" filter="url(#soft)"/>
   <use href="#base" fill="#0bc3a2"/>
   <g clip-path="url(#edge)">
-    <path fill="#00a78b" d="M128 121L231 51V243H128Z"/>
+    <path fill="#00a78b" d="M128 111L205 66L230 51V243H128Z"/>
     <use href="#facet" y="3" opacity=".12" filter="url(#soft)"/>
     <use href="#facet" fill="#92eddd"/>
     <g clip-path="url(#inset)">
       <path fill="#58d9c6" d="M128 111L205 66V213H128Z"/>
       <path fill="#f1fffd" d="M51 66L128 111L205 66V25H51Z"/>
-      <path fill="#c6edee" d="M51 66Q128 34 205 66V27H51Z"/>
     </g>
     <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
     <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
