@@ -1,0 +1,11 @@
+{
+  "name": "WheelPlay",
+  "components": [
+    "moe.feng.wheelplay/moe.feng.wheelplay.WheelPlayActivity"
+  ],
+  "aliases": [
+    "Wheel Play",
+    "车机"
+  ],
+  "category": "cars"
+}

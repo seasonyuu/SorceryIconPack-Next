@@ -1,0 +1,11 @@
+{
+  "name": "Damai",
+  "components": [
+    "cn.damai/cn.damai.launcher.splash.SplashMainActivity"
+  ],
+  "aliases": [
+    "大麦",
+    "大麦网",
+    "演出门票"
+  ]
+}

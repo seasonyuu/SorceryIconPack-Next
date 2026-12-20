@@ -1,0 +1,10 @@
+{
+  "name": "LiveLab",
+  "components": [
+    "cn.com.livelab/cn.com.livelab.MainActivity"
+  ],
+  "aliases": [
+    "纷玩岛",
+    "演出门票"
+  ]
+}
