@@ -67,11 +67,13 @@ git status -sb
 ./gradlew :app:assembleDebug
 ./gradlew -PsignRelease=false clean build
 python3 tools/verify-apk.py app/build/outputs/apk/debug/app-debug.apk
-python3 tools/verify-apk.py app/build/outputs/apk/release/app-release-unsigned.apk
+python3 tools/verify-apk.py --release app/build/outputs/apk/release/app-release-unsigned.apk
 python3 tools/check-guides.py
 git diff --check
 ```
 
+Run the [Android smoke suite](tools/test-android.py) with an explicit fresh
+emulator serial, API level and signed APK. It includes the picker test.
 Use the [picker test](tools/test-picker.sh) only on a disposable emulator.
 It installs a test caller and simulates a tap. Pass its exact emulator serial.
 Never infer a target from the first connected device.
@@ -118,6 +120,9 @@ Run actionlint after workflow edits and inspect the actual GitHub checks.
 For visual work, capture the changed screens in light and dark modes.
 For a release, verify the API matrix and two actual launchers.
 A synthetic picker client covers the result contract only.
+Verify downloaded draft assets with `python3 tools/verify-apk.py --signed`
+followed by the APK path. Keep the .sha256 file next to it and set CERT_SHA256
+in the environment as described in the release guide.
 Record which checks passed and which were unavailable.
 
 ## Git and pull requests
