@@ -36,3 +36,18 @@ adb shell cmd package resolve-activity --brief -a android.intent.action.MAIN -c 
 ```
 
 安装后检查搜索、详情、桌面自动替换和手动选图。详细设计要求见 [图标设计](ICON_GUIDELINES.md)。
+
+## 查看图标变更
+
+PR 的 Actions 摘要显示图标和启动入口变更数量。在运行页下载 `icon-review`（保留 7 天），解压并打开 `index.html`，可以离线切换浅色、深色背景以及 48、64、256 像素预览。页面按新增、重绘、删除、仅映射或资料变更分组，列出组件新增、删除和迁移。另附每页最多 40 款的浅色、深色 PNG，重绘图标左侧为旧版，右侧为新版。
+
+本地使用 Python 3.12 或 3.13，从仓库根目录比较两个已提交的版本。以下示例只统计本分支自分叉以来的变更，忽略未提交文件。
+
+```sh
+python3 -m venv build/review-env
+build/review-env/bin/pip install Pillow==13.0.0
+build/review-env/bin/python -B -m unittest discover -s tools -p test_icon_review.py
+build/review-env/bin/python tools/icon_review.py "$(git merge-base origin/master HEAD)" HEAD
+```
+
+报告写入 `build/icon-review/`，可用 `--out` 另选目录。预览只比较 PNG 与对应 JSON，特殊规则、素材授权和实际桌面效果仍需人工核对。

@@ -7,8 +7,35 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: android-ci-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      apis: ${{ steps.plan.outputs.apis }}
+      catalog: ${{ steps.plan.outputs.catalog }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - name: Validate workflows
+        run: |
+          archive=actionlint_1.7.12_linux_amd64.tar.gz
+          curl -fsSL --retry 3 "https://github.com/rhysd/actionlint/releases/download/v1.7.12/$archive" -o "$RUNNER_TEMP/$archive"
+          echo "8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8  $RUNNER_TEMP/$archive" | sha256sum -c -
+          tar -C "$RUNNER_TEMP" -xzf "$RUNNER_TEMP/$archive" actionlint
+          "$RUNNER_TEMP/actionlint"
+      - run: python3 -m unittest discover -s tools -p test_pr_checks.py
+      - id: plan
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: python3 tools/pr_checks.py plan | tee -a "$GITHUB_OUTPUT"
   build:
+    needs: checks
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     outputs:
@@ -39,15 +66,33 @@ jobs:
           retention-days: 7
           if-no-files-found: error
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        if: github.event_name == 'workflow_dispatch'
+        if: needs.checks.outputs.apis != '[]'
         with:
           name: unsigned
           path: unsigned.apk
           retention-days: 3
           if-no-files-found: error
   matrix:
-    if: github.event_name == 'workflow_dispatch'
-    needs: build
+    if: needs.checks.outputs.apis != '[]'
+    needs: [checks, build]
     uses: ./.github/workflows/android-matrix.yml
     with:
       digest: ${{ needs.build.outputs.digest }}
+      apis: ${{ needs.checks.outputs.apis }}
+  catalog:
+    needs: checks
+    if: needs.checks.outputs.catalog == 'true'
+    uses: ./.github/workflows/validate-icons.yml
+  required:
+    name: Required checks
+    if: always() && github.event_name == 'pull_request'
+    needs: [checks, build, matrix, catalog]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - env:
+          JOBS: ${{ toJSON(needs) }}
+        run: python3 tools/pr_checks.py gate

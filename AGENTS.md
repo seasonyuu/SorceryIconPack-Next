@@ -117,6 +117,11 @@ Keep the original APK optional for normal builds.
 Verify the affected Gradle tasks before committing.
 Use a clean build after changes to paths, plugins or source sets.
 Run actionlint after workflow edits and inspect the actual GitHub checks.
+Keep PR routing in `tools/pr_checks.py` and test both planned and skipped
+jobs. Keep the Required checks job unconditional for master PRs.
+Run `python3 -B -m unittest discover -s tools -p test_pr_checks.py`.
+For icon review tests and offline previews use the Pillow environment
+in the [contribution guide](docs/CONTRIBUTING_ICONS.md).
 For visual work, capture the changed screens in light and dark modes.
 For a release, verify the API matrix and two actual launchers.
 A synthetic picker client covers the result contract only.

@@ -9,6 +9,17 @@
 
 报告问题请使用[本仓库模板](https://github.com/seasonyuu/SorceryIconPack-Next/issues/new/choose)，仅提供必要信息。请遵循[行为准则](CODE_OF_CONDUCT.md)。
 
+## PR 自动检查
+
+面向 master 的 PR 每次更新都会取消同一 PR 的旧运行。Android CI 在 `Required checks` 中汇总以下检查。按规则跳过的任务不影响结果，应执行的任务失败、取消或跳过均不能通过。
+
+- 所有 PR 都运行 actionlint、任务分流测试、构建、单元测试、Android Lint、文档检查及 APK 校验。
+- 修改应用源码或资源时，在 API 35 上运行冒烟测试。涉及 Gradle、Manifest、版本配置、按 API 区分的资源、SDK 版本判断或模拟器测试流程时，同时测试 API 21 和 35。纯图标或文档变更跳过模拟器。
+- 修改图标、PackTools、应用版本或图标检查工具时，额外执行图标校验、生成器测试及[变更预览](docs/CONTRIBUTING_ICONS.md#查看图标变更)。
+- 模拟器失败时，在 Actions 运行页下载 `android-failure-api-版本号`。附件保留 7 天，包含可获取的模拟器日志、截图和筛选后的 Logcat。启动前失败时请查看对应步骤日志。
+
+本地可运行 `actionlint` 和 `python3 -B -m unittest discover -s tools -p test_pr_checks.py`。完整矩阵和正式签名流程见[发布指南](docs/RELEASE.md)。PR 使用临时测试签名，不读取发布密钥。
+
 ## 提交规范
 
 每次提交聚焦一个改动。标题采用 `类型(范围): 中文摘要`，范围可省略。例如 `fix(app): 修复搜索后选错图标的问题`。需要说明原因、兼容性影响或验证结果时，空一行再写正文。
