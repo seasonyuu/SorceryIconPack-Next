@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Suki</title>
+  <!-- Redrawn for Sorcery from the Suki launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <g id="script" fill="none" stroke="#201e23" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M79 95C69 84 50 111 54 120C59 132 81 125 84 140C87 153 72 160 59 161"/>
+      <path d="M96 113Q98 149 109 149Q126 150 121 115Q116 144 130 150M144 88Q140 124 144 157M144 134L168 111M148 132L170 152M193 120L190 158"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#fff"/>
+  <g clip-path="url(#edge)">
+    <use href="#script"/>
+    <path fill="#ff462b" d="M194 106C190 101 179 94 183 87Q188 80 196 92Q206 85 209 92Q211 99 194 106Z"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

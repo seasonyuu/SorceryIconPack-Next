@@ -1,0 +1,12 @@
+{
+  "name": "Doubao",
+  "components": [
+    "com.larus.nova/com.larus.home.impl.alias.AliasActivity1"
+  ],
+  "aliases": [
+    "豆包",
+    "字节豆包",
+    "Doubao AI"
+  ],
+  "category": "ai"
+}

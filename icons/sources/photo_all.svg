@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Photo All</title>
+  <!-- Redrawn for Sorcery from the Photo All launcher icon. -->
+  <defs>
+    <path id="base" d="M40 30H137Q145 30 145 38V216Q145 224 137 224H40Q32 224 32 216V38Q32 30 40 30Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="strip"><stop stop-color="#704020"/><stop offset=".4" stop-color="#da8845"/><stop offset="1" stop-color="#985020"/></linearGradient>
+    <path id="film" d="M140 66Q190 54 237 75V205Q190 184 140 196Z"/>
+    <path id="type" d="M52 124V96H66M52 108H63M73 103V124M73 94V99M82 94V124M92 124V103M92 111Q98 98 105 108V124M105 111Q113 98 118 108V124" fill="none" stroke="#31251c" stroke-width="5"/>
+  </defs>
+  <use href="#film" opacity=".21" filter="url(#soft)" y="4"/>
+  <use href="#film" fill="url(#strip)"/>
+  <g>
+    <path d="M151 82Q194 73 231 91" fill="none" stroke="#352723" stroke-width="10" stroke-dasharray="7 6"/>
+    <path d="M151 180Q194 171 231 189" fill="none" stroke="#352723" stroke-width="10" stroke-dasharray="7 6"/>
+  </g>
+  <rect x="72" y="18" width="34" height="15" fill="#363438"/>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#28262a"/>
+  <g clip-path="url(#edge)">
+    <path fill="#ffbc31" d="M32 48H145V204H32Z"/>
+    <path fill="#de4d28" d="M32 152H145V184H32Z"/>
+    <path fill="#794c21" opacity=".24" d="M32 48H47V204H32ZM123 48H145V204H123Z"/>
+    <use href="#type"/>
+    <path fill="none" stroke="#61401f" stroke-width="5" d="M52 136H102M52 83H81"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

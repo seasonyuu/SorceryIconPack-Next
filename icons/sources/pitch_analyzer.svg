@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>知唱音域音调仪</title>
+  <!-- Redrawn for Sorcery from the Pitch Analyzer launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <g id="mic" transform="rotate(26 130 114)">
+      <rect x="98" y="57" width="64" height="99" rx="16" fill="#fff"/>
+      <rect x="123" y="151" width="14" height="18" rx="5" fill="#fff"/>
+      <path d="M102 83H135M143 83H158M102 98H135M143 98H158M102 113H135M143 113H158M102 128H135M143 128H158" stroke="#242329" stroke-width="7"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#242329"/>
+  <g clip-path="url(#edge)">
+    <path d="M20 166L38 149L47 160L59 146L71 152L91 129L127 143L159 151L180 92L194 102L210 86L223 95L240 89" stroke="#ffa321" stroke-width="6" fill="none"/>
+    <path d="M107 160C88 172 62 193 106 193S207 183 183 210" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/>
+    <use href="#mic" y="4" opacity=".24" filter="url(#soft)"/>
+    <use href="#mic"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

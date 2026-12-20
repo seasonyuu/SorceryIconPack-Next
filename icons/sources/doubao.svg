@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>豆包</title>
+  <!-- Redrawn for Sorcery from the Doubao launcher icon. -->
+  <defs>
+    <circle id="base" cx="128" cy="126" r="116"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="hair" x1=".2" y1="0" x2=".8" y2=".9">
+      <stop stop-color="#523c38"/><stop offset="1" stop-color="#251e26"/>
+    </linearGradient>
+    <g id="eye">
+      <path d="M90 104Q100 97 111 103" fill="none" stroke="#604039" stroke-width="4" stroke-linecap="round"/>
+      <ellipse cx="101" cy="119" rx="13" ry="11" fill="#fff"/>
+      <ellipse cx="103" cy="119" rx="9" ry="11" fill="#50322c"/>
+      <circle cx="104" cy="118" r="6" fill="#221e23"/>
+      <circle cx="107" cy="115" r="3" fill="#fff"/>
+      <path d="M84 109Q101 101 114 116Q101 105 91 116Z" fill="#2e1c22"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#c7e5ff"/>
+  <g clip-path="url(#edge)">
+    <path fill="url(#hair)" d="M146 31C95 4 46 70 51 146Q52 162 65 175Q126 188 186 173Q180 151 189 113C205 70 172 23 146 31Z"/>
+    <path fill="#282534" d="M33 245Q53 188 105 186H151Q207 189 223 245Z"/>
+    <path fill="#e6a18d" d="M109 151H147V197H109Z"/>
+    <circle cx="178" cy="126" r="13" fill="#f9b9a4"/>
+    <path fill="#ffdbc8" d="M73 107Q79 67 143 58Q181 72 177 116C174 151 142 171 129 171S73 157 73 107Z"/>
+    <use href="#eye"/>
+    <use href="#eye" transform="translate(261) scale(-1 1)"/>
+    <path fill="#edaa99" d="M128 123L125 135Q128 138 134 135Z"/>
+    <path fill="#db6a65" d="M116 145Q129 148 144 145Q131 158 116 145Z"/>
+    <path fill="url(#hair)" d="M146 45C127 92 66 81 90 177L68 164Q48 73 129 42ZM141 52Q155 77 183 106Q189 60 141 52Z"/>
+    <path fill="#755552" opacity=".6" d="M65 113Q67 47 135 40Q82 57 65 113Z"/>
+    <path fill="#942f2b" d="M93 166L169 182L164 208L153 244H108L100 213Q66 204 93 166Z"/>
+    <path fill="#d34838" d="M91 170Q128 180 154 210L150 238Q113 216 82 202Z"/>
+    <path fill="#b73732" d="M90 211Q106 181 163 168Q182 175 174 204Q129 211 112 229Z"/>
+    <path fill="#df5342" d="M91 212Q113 182 163 168L169 179Q124 192 91 212Z"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

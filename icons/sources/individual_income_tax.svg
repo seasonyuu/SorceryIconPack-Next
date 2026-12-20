@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>个人所得税</title>
+  <!-- Redrawn for Sorcery from the Individual Income Tax launcher icon. -->
+  <defs>
+    <path id="base" d="M128 11Q174 33 228 39Q230 180 128 241Q26 180 28 39Q82 33 128 11Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="blue" x2="0" y2="1">
+      <stop stop-color="#31b2ff"/><stop offset="1" stop-color="#1068f9"/>
+    </linearGradient>
+    <g id="tax" transform="translate(128 116) scale(1.68) translate(-29.5 -27)">
+      <path d="M1 0H23V4Q23 6 21 6H15V10H23V14Q23 16 21 16H15V54H9.5V16H1V10H9.5V6H1Z
+               M2 20H7V45Q7 54 0 54V48Q2 48 2 45Z
+               M18 20H23V54H18Z"/>
+      <path fill-rule="evenodd" d="M26.5 0H37.5V4Q37.5 6 35.5 6H26.5Z
+               M46 0H57V4Q57 6 55 6H46Z
+               M27 10H58V28Q58 34 52 34V45Q52 48 55 48H59V54H55Q46 54 46 45V34H27Z
+               M33 15.5V28.5H50Q52 28.5 52 26.5V15.5Z
+               M32.5 37H38.5Q37 54 27 54V48Q31 48 32.5 37Z"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#fcfcff"/>
+  <g clip-path="url(#edge)">
+    <path fill="url(#blue)" d="M128 26Q171 46 214 51Q213 169 128 224Q43 169 42 51Q85 46 128 26Z"/>
+    <use href="#tax" fill="#0357af" opacity=".2" y="3" filter="url(#soft)"/>
+    <use href="#tax" fill="#fff"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>
