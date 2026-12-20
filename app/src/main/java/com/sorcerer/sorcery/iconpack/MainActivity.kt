@@ -54,6 +54,9 @@ class MainActivity : AppCompatActivity() {
     private fun icons() = Icons({ showLabels }, ::select)
     private val results = icons()
     private var pages: CatalogPages? = null
+    private var mediator: TabLayoutMediator? = null
+    private var restoredTab: String? = null
+    private val columns by lazy { (resources.configuration.screenWidthDp / 85).coerceAtLeast(3) }
     private var gridPadding = Rect()
     private lateinit var search: SearchPanel
     private fun dp(value: Int) = (resources.displayMetrics.density * value).toInt()
@@ -67,7 +70,7 @@ class MainActivity : AppCompatActivity() {
         val onSearchProgress = setupEdgeToEdge(home)
         if (state == null) showTreeIntro(home.root)
         setupNavigation(home)
-        val columns = (resources.configuration.screenWidthDp / 85).coerceAtLeast(3)
+        restoredTab = state?.getString("selectedTab")
         ui.search.results.layoutManager = GridLayoutManager(this, columns)
         ui.search.results.adapter = results
         val back = onBackPressedDispatcher.addCallback(this, enabled = false) { search.show(false) }
@@ -87,7 +90,7 @@ class MainActivity : AppCompatActivity() {
             repeatOnLifecycle(Lifecycle.State.STARTED) {
                 model.catalog.collect { result ->
                     result?.onSuccess { catalog ->
-                        if (pages == null) setupTabs(catalog, columns)
+                        if (pages == null) setupTabs(catalog)
                         refreshSearch()
                     }?.onFailure {
                         ui.status.setText(R.string.failed)
@@ -99,6 +102,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     override fun onSaveInstanceState(outState: Bundle) {
+        outState.putString("selectedTab", pages?.keys?.getOrNull(ui.pager.currentItem) ?: restoredTab)
         outState.putBoolean("searchActive", search.active)
         super.onSaveInstanceState(outState)
     }
@@ -155,20 +159,23 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    private fun setupTabs(catalog: IconRepository, columns: Int) {
-        val keys = catalog.tabKeys
+    private fun setupTabs(catalog: IconRepository) {
+        val tabs = HomeTabs.read(prefs, catalog.tabKeys)
+        val old = pages
+        if (old?.keys == tabs.visible) return
+        val selected = old?.keys?.getOrNull(ui.pager.currentItem) ?: restoredTab
+        restoredTab = null
+        mediator?.detach()
         ui.status.isVisible = false
-        pages = CatalogPages(keys, catalog, columns, ::icons).also { it.setPadding(gridPadding) }
+        pages = CatalogPages(tabs.visible, catalog, columns, ::icons).also {
+            it.setPadding(gridPadding)
+            if (old != null) it.restoreState(old.saveState())
+        }
         ui.pager.adapter = pages
-        TabLayoutMediator(ui.tabStrip, ui.pager) { tab, position ->
-            tab.text = when (val key = keys[position]) {
-                "new" -> getString(R.string.recent)
-                "installed" -> getString(R.string.installed)
-                "all" -> getString(R.string.all)
-                else -> IconRepository.categoryLabels[key]?.let { getString(it) }
-                    ?: key.replace('_', ' ').replaceFirstChar(Char::uppercase)
-            }
-        }.attach()
+        ui.pager.setCurrentItem(tabs.selectedIndex(selected), false)
+        mediator = TabLayoutMediator(ui.tabStrip, ui.pager) { tab, position ->
+            tab.text = tabTitle(tabs.visible[position])
+        }.also { it.attach() }
     }
 
     private var preview: IconPreview? = null
@@ -240,11 +247,14 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun settings() {
-        startActivity(Intent(this, SettingsActivity::class.java))
+        startActivity(Intent(this, SettingsActivity::class.java).apply {
+            model.catalog.value?.getOrNull()?.let { putStringArrayListExtra("tabKeys", ArrayList(it.tabKeys)) }
+        })
     }
 
     override fun onResume() {
         super.onResume()
+        if (pages != null) model.catalog.value?.getOrNull()?.let(::setupTabs)
         val labels = prefs.getBoolean("labels", true)
         if (labels != showLabels) {
             showLabels = labels

@@ -141,6 +141,7 @@
 
             <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
         </activity>
+        <activity android:name=".HomeTabsActivity" android:label="@string/home_tabs" android:exported="false"/>
         <activity android:name=".SettingsActivity" android:label="@string/settings" android:exported="false"/>
         <activity android:name=".IconRequestActivity" android:theme="@style/AppTheme.Starting" android:exported="false"/>
     </application>

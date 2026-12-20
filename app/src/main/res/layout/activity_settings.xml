@@ -30,6 +30,8 @@
                     android:layout_width="wrap_content" android:layout_height="wrap_content"
                     android:textSize="14sp" android:textColor="?android:attr/textColorSecondary"/>
             </LinearLayout>
+            <TextView android:id="@+id/categories" style="@style/SettingsRow"
+                android:text="@string/home_tabs" android:textSize="16sp" android:textColor="@color/primary_text"/>
             <androidx.appcompat.widget.SwitchCompat android:id="@+id/labels" style="@style/SettingsRow"
                 android:text="@string/labels" android:textSize="16sp" android:textColor="@color/primary_text"/>
         </LinearLayout>

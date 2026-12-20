@@ -1,5 +1,6 @@
 package com.sorcerer.sorcery.iconpack
 
+import android.content.Intent
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AlertDialog
@@ -52,6 +53,12 @@ class SettingsActivity : AppCompatActivity() {
                 ui.languageValue.text = languages[index]
                 AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(tags[index]))
             }
+        }
+
+        ui.categories.setOnClickListener {
+            startActivity(Intent(this, HomeTabsActivity::class.java).apply {
+                putStringArrayListExtra("tabKeys", this@SettingsActivity.intent.getStringArrayListExtra("tabKeys"))
+            })
         }
 
         val prefs = getSharedPreferences("display", MODE_PRIVATE)

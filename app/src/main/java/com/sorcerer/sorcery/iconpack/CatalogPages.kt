@@ -14,7 +14,7 @@ import com.sorcerer.sorcery.iconpack.databinding.CatalogPageBinding
 
 /** ViewPager2 owns the current page. Each category owns its grid's scroll position. */
 internal class CatalogPages(
-    private val keys: List<String>,
+    val keys: List<String>,
     private val catalog: IconRepository,
     private val columns: Int,
     private val createIcons: () -> Icons

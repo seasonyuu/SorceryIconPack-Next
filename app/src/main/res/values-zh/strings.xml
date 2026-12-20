@@ -72,4 +72,12 @@
     <string name="previous_entry">上一个启动入口</string>
     <string name="next_entry">下一个启动入口</string>
     <string name="entry_position">%1$s  %2$d/%3$d</string>
+    <string name="home_tabs">首页分类管理</string>
+    <string name="tab_hint">拖动左侧手柄排序，轻点可逐项移动。关闭开关可隐藏分类。</string>
+    <string name="tab_reset">恢复默认</string>
+    <string name="tab_last">至少保留一个分类</string>
+    <string name="tab_move">移动%1$s</string>
+    <string name="tab_up">上移</string>
+    <string name="tab_down">下移</string>
+    <string name="tab_reorder">调整分类顺序</string>
 </resources>
