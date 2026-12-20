@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>带壳截图Pro</title>
+  <!-- Redrawn for Sorcery from the Shell Pro launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <rect id="phone" x="69" y="60" width="118" height="202" rx="15"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#ff4139"/>
+  <g clip-path="url(#edge)">
+    <path fill="#ff6c60" d="M12 151L128 35L244 151V240H12Z"/>
+    <path fill="#ff9086" d="M12 203L128 87L244 203V240H12Z"/>
+    <use href="#phone" y="4" opacity=".25" filter="url(#soft)"/>
+    <use href="#phone" fill="#fff"/>
+    <rect x="74" y="75" width="108" height="185" rx="11" fill="#3c485e"/>
+    <rect x="116" y="66" width="24" height="3" rx="1.5" fill="#465166"/>
+    <circle cx="150" cy="67.5" r="2.5" fill="#465166"/>
+    <circle cx="128" cy="150" r="33" fill="#697388"/>
+    <path stroke="white" stroke-width="10" d="M128 134V166M112 150H144"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

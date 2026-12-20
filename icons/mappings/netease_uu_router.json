@@ -1,0 +1,11 @@
+{
+  "name": "UU Game Booster for Console",
+  "components": [
+    "com.netease.uurouter/com.netease.uurouter.activity.MainActivity"
+  ],
+  "aliases": [
+    "UU主机加速器",
+    "网易UU主机加速器",
+    "UU Router"
+  ]
+}

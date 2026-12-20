@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Hohem Joy</title>
+  <!-- Redrawn for Sorcery from the Hohem Joy launcher icon. -->
+  <defs>
+    <rect id="base" x="24" y="24" width="208" height="208" rx="22"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="orange" x1=".3" y1="1" x2=".8" y2="0">
+      <stop stop-color="#ff610f"/><stop offset="1" stop-color="#ff9f53"/>
+    </linearGradient>
+    <rect id="plate" x="56" y="55" width="144" height="144" rx="33"/>
+    <g id="brand" fill="none" stroke-width="6" transform="translate(128 0) scale(1.04 1) translate(-129 0)">
+      <path d="M51 144V109M51 131A12 12 0 0 1 75 131V144M112 144V109M112 131A11.5 11.5 0 0 1 135 131V144M162 137A10.5 10.5 0 1 1 164 130H144M172 144V119M172 128A9 9 0 0 1 190 128V144M190 128A9 9 0 0 1 208 128V144"/>
+      <circle cx="94" cy="131" r="10.5"/>
+    </g>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="url(#orange)"/>
+  <g clip-path="url(#edge)">
+    <use href="#plate" fill="#fff" opacity=".15" transform="rotate(10 128 127)"/>
+    <use href="#plate" fill="#ffac71" opacity=".85"/>
+    <circle cx="128" cy="127" r="37" fill="#fa873f"/>
+    <circle cx="171" cy="85" r="9" fill="#fa873f"/>
+    <use href="#brand" stroke="#ae4914" y="3" opacity=".24" filter="url(#soft)"/>
+    <use href="#brand" stroke="white"/>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "name": "Tencent Watermark Camera",
+  "components": [
+    "com.tencent.zebra/com.android.camera.splash.SplashActivity"
+  ],
+  "aliases": [
+    "水印相机",
+    "腾讯水印相机"
+  ]
+}

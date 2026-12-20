@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>快影</title>
+  <!-- Redrawn for Sorcery from the Kwai Video Editor launcher icon. -->
+  <defs>
+    <path id="base" fill-rule="evenodd" d="M32 30H224Q242 30 242 48V204Q242 222 224 222H32Q14 222 14 204V48Q14 30 32 30Z
+      M29 42v10q0 3 3 3h12q3 0 3-3v-10q0-3-3-3h-12q-3 0-3 3Z
+      M59 42v10q0 3 3 3h12q3 0 3-3v-10q0-3-3-3h-12q-3 0-3 3Z
+      M89 42v10q0 3 3 3h12q3 0 3-3v-10q0-3-3-3h-12q-3 0-3 3Z
+      M119 42v10q0 3 3 3h12q3 0 3-3v-10q0-3-3-3h-12q-3 0-3 3Z
+      M149 42v10q0 3 3 3h12q3 0 3-3v-10q0-3-3-3h-12q-3 0-3 3Z
+      M179 42v10q0 3 3 3h12q3 0 3-3v-10q0-3-3-3h-12q-3 0-3 3Z
+      M209 42v10q0 3 3 3h12q3 0 3-3v-10q0-3-3-3h-12q-3 0-3 3Z
+      M29 200v10q0 3 3 3h12q3 0 3-3v-10q0-3-3-3h-12q-3 0-3 3Z
+      M59 200v10q0 3 3 3h12q3 0 3-3v-10q0-3-3-3h-12q-3 0-3 3Z
+      M89 200v10q0 3 3 3h12q3 0 3-3v-10q0-3-3-3h-12q-3 0-3 3Z
+      M119 200v10q0 3 3 3h12q3 0 3-3v-10q0-3-3-3h-12q-3 0-3 3Z
+      M149 200v10q0 3 3 3h12q3 0 3-3v-10q0-3-3-3h-12q-3 0-3 3Z
+      M179 200v10q0 3 3 3h12q3 0 3-3v-10q0-3-3-3h-12q-3 0-3 3Z
+      M209 200v10q0 3 3 3h12q3 0 3-3v-10q0-3-3-3h-12q-3 0-3 3Z"/>
+    <clipPath id="edge"><use href="#base"/></clipPath>
+    <filter id="soft" x="-30%" y="-35%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="coral" x1=".1" y1=".8" x2=".85" y2=".15">
+      <stop stop-color="#fa356b"/><stop offset=".56" stop-color="#ff484e"/><stop offset="1" stop-color="#ffad84"/>
+    </linearGradient>
+    <path id="video" d="M168 94Q169 98 165 100L155 104Q151 106 149 102Q146 95 137 95H81Q69 95 69 107V149Q69 161 81 161H137Q146 161 149 154Q151 150 155 152L165 156Q169 158 168 162Q162 180 139 180H79Q50 180 50 151V105Q50 76 79 76H139Q162 76 168 94ZM151 119Q151 116 154 115L165 111Q169 110 169 114V142Q169 146 165 145L154 141Q151 140 151 137ZM178 108Q178 105 181 104L192 100Q197 99 197 104V152Q197 157 192 156L181 152Q178 151 178 148Z"/>
+  </defs>
+  <use href="#base" y="4" opacity=".21" filter="url(#soft)"/>
+  <use href="#base" fill="#373a43"/>
+  <g clip-path="url(#edge)">
+    <path fill="#18191f" d="M14 64H242V188H14Z"/>
+    <g transform="translate(128 126) scale(.94) translate(-123 -128)">
+      <use href="#video" opacity=".32" y="4" filter="url(#soft)"/>
+      <use href="#video" fill="url(#coral)"/>
+    </g>
+    <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".23" stroke-width="3"/>
+    <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="3"/>
+  </g>
+</svg>

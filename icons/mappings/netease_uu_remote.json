@@ -1,0 +1,10 @@
+{
+  "name": "UU Remote",
+  "components": [
+    "com.netease.uuremote/com.remote.app.ui.activity.LaunchActivity"
+  ],
+  "aliases": [
+    "UU远程",
+    "网易UU远程"
+  ]
+}
