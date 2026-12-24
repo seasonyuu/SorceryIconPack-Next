@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Samsung Calculator Green</title>
+  <!-- Visual reference: Sorcery samsung_calculator by SorcererXW. -->
+  <defs>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2" />
+      <feOffset dy="4.5" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="lift" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" />
+      <feOffset dy="2" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#a4c63d" />
+      <stop offset="1" stop-color="#8db32a" />
+    </linearGradient>
+    <g id="base">
+      <rect x="25" y="24" width="206" height="206" rx="20" />
+    </g>
+    <clipPath id="edge">
+      <rect x="25" y="24" width="206" height="206" rx="20" />
+    </clipPath>
+    <mask id="bottom">
+      <rect width="256" height="256" fill="white" />
+      <use href="#base" y="-2" fill="black" />
+    </mask>
+  </defs>
+  <g filter="url(#shadow)">
+    <use href="#base" fill="url(#paint)" />
+    <g clip-path="url(#edge)">
+      <use href="#base" y="0" fill="#fff" opacity=".25" />
+      <use href="#base" y="2" fill="url(#paint)" />
+      <path d="M0 0H256V256H0Z" fill="#000" opacity=".12" mask="url(#bottom)" />
+    </g>
+    <g clip-path="url(#edge)">
+      <path d="M128 24H231V230H128Z" fill="#000000" opacity=".035" />
+      <g filter="url(#lift)">
+        <path d="M61 76H101M81 56V96M155 76H195M66 159L96 189M66 189L96 159" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M155 174H195" fill="none" stroke="#265628" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="175" cy="153" r="6.5" fill="#265628" />
+        <circle cx="175" cy="195" r="6.5" fill="#265628" />
+      </g>
+    </g>
+  </g>
+</svg>

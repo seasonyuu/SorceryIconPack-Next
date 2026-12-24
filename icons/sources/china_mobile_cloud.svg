@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>中国移动云盘</title>
+  <!-- Visual reference: China Mobile Cloud. -->
+  <defs>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2" />
+      <feOffset dy="4.5" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="paint" x2=".45" y2="1">
+      <stop stop-color="#58c7ff" />
+      <stop offset="1" stop-color="#196bf3" />
+    </linearGradient>
+  </defs>
+  <g filter="url(#shadow)">
+    <path d="M43 70C71 25 139 57 194 19C169 72 99 46 43 70ZM14 120C44 65 157 101 240 59C207 109 151 100 113 108C71 162 60 200 120 200H147C196 200 196 145 165 145C144 145 143 170 169 168C150 191 116 175 121 149C128 109 207 102 218 157C227 210 188 229 144 229H107C22 229 26 174 83 109Q41 112 14 120Z" fill="url(#paint)" />
+    <path d="M83 109L113 108L101 125L67 129Z" fill="#2874d5" />
+  </g>
+</svg>

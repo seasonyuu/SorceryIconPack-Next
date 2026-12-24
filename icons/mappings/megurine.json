@@ -1,0 +1,9 @@
+{
+  "name": "寻音",
+  "components": [
+    "moe.megurine.music/moe.megurine.music.ui.activities.MainActivity"
+  ],
+  "aliases": [
+    "Megurine"
+  ]
+}

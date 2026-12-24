@@ -1,0 +1,9 @@
+{
+  "name": "Reddit",
+  "components": [
+    "com.reddit.frontpage/launcher.default"
+  ],
+  "aliases": [
+    "红迪"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Samsung Calculator Green",
+  "variantOf": "samsung_calculator",
+  "components": [
+    "com.sec.android.app.popupcalculator/com.sec.android.app.popupcalculator.Calculator"
+  ],
+  "aliases": [
+    "三星计算器",
+    "计算器",
+    "绿色"
+  ]
+}

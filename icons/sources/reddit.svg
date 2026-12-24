@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Reddit</title>
+  <!-- Visual reference: Reddit. -->
+  <defs>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2" />
+      <feOffset dy="4.5" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="lift" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" />
+      <feOffset dy="2" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#ff602b" />
+      <stop offset="1" stop-color="#ff410b" />
+    </linearGradient>
+    <linearGradient id="face" x2="0" y2="1">
+      <stop stop-color="#ffffff" />
+      <stop offset="1" stop-color="#e9eef2" />
+    </linearGradient>
+    <g id="base">
+      <circle cx="128" cy="127" r="116" />
+    </g>
+    <clipPath id="edge">
+      <circle cx="128" cy="127" r="116" />
+    </clipPath>
+    <mask id="bottom">
+      <rect width="256" height="256" fill="white" />
+      <use href="#base" y="-2" fill="black" />
+    </mask>
+  </defs>
+  <g filter="url(#shadow)">
+    <use href="#base" fill="url(#paint)" />
+    <g clip-path="url(#edge)">
+      <use href="#base" y="0" fill="#fff" opacity=".25" />
+      <use href="#base" y="2" fill="url(#paint)" />
+      <path d="M0 0H256V256H0Z" fill="#000" opacity=".12" mask="url(#bottom)" />
+    </g>
+    <g filter="url(#lift)">
+      <path d="M128 99Q127 60 165 59" fill="none" stroke="#202334" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+      <circle cx="175" cy="59" r="16" fill="#fff" />
+      <path d="M54 133C28 102 67 74 90 99Q127 87 166 99C190 74 228 104 202 133C211 176 173 204 128 204S45 176 54 133Z" fill="url(#face)" />
+    </g>
+    <circle cx="98" cy="141" r="12" fill="#ff531e" />
+    <circle cx="158" cy="141" r="12" fill="#ff531e" />
+    <circle cx="101" cy="137" r="3" fill="#ffb280" />
+    <circle cx="161" cy="137" r="3" fill="#ffb280" />
+    <path d="M101 164Q128 161 155 164C147 189 109 189 101 164" fill="#24252b" />
+  </g>
+</svg>

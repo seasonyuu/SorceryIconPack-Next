@@ -1,0 +1,10 @@
+{
+  "name": "Samsung Theme Park",
+  "components": [
+    "com.samsung.android.themedesigner/com.samsung.android.themedesigner.ui.view.SplashComposeActivity"
+  ],
+  "aliases": [
+    "主题公园",
+    "Good Lock"
+  ]
+}

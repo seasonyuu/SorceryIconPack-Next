@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>BYD</title>
+  <!-- Visual reference: BYD. -->
+  <defs>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2" />
+      <feOffset dy="4.5" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="lift" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" />
+      <feOffset dy="2" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#ed3d33" />
+      <stop offset="1" stop-color="#c72523" />
+    </linearGradient>
+    <g id="base">
+      <ellipse cx="128" cy="127" rx="119" ry="78" />
+    </g>
+    <clipPath id="edge">
+      <ellipse cx="128" cy="127" rx="119" ry="78" />
+    </clipPath>
+    <mask id="bottom">
+      <rect width="256" height="256" fill="white" />
+      <use href="#base" y="-2" fill="black" />
+    </mask>
+  </defs>
+  <g filter="url(#shadow)">
+    <use href="#base" fill="url(#paint)" />
+    <g clip-path="url(#edge)">
+      <use href="#base" y="0" fill="#fff" opacity=".25" />
+      <use href="#base" y="2" fill="url(#paint)" />
+      <path d="M0 0H256V256H0Z" fill="#000" opacity=".12" mask="url(#bottom)" />
+    </g>
+    <g fill-rule="evenodd">
+      <g filter="url(#lift)">
+        <ellipse cx="128" cy="127" rx="103" ry="62" stroke="white" stroke-width="8" fill="none" />
+        <path d="M47 107H82C96 107 100 119 92 126C101 133 96 147 82 147H47V123H82C89 123 89 115 82 115H47ZM56 131V139H82C89 139 89 131 82 131ZM102 107H111V118Q111 123 117 123H139V107H148V120Q148 131 136 131H130V147H121V131H116Q102 131 102 119ZM156 107H184C217 107 217 147 184 147H156V123H165V139H184C204 139 204 115 184 115H156Z" fill="#fff" />
+      </g>
+    </g>
+  </g>
+</svg>

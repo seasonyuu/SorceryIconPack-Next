@@ -1,0 +1,11 @@
+{
+  "name": "中国移动云盘",
+  "components": [
+    "com.chinamobile.mcloud/com.chinamobile.mcloud.client.logo.LogoActivity"
+  ],
+  "aliases": [
+    "mCloud",
+    "和彩云",
+    "China Mobile Cloud"
+  ]
+}

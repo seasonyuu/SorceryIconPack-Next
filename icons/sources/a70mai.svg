@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>70mai</title>
+  <!-- Visual reference: 70mai. -->
+  <defs>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2" />
+      <feOffset dy="4.5" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="lift" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" />
+      <feOffset dy="2" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#282c35" />
+      <stop offset="1" stop-color="#13151a" />
+    </linearGradient>
+    <g id="base">
+      <circle cx="128" cy="127" r="116" />
+    </g>
+    <clipPath id="edge">
+      <circle cx="128" cy="127" r="116" />
+    </clipPath>
+    <mask id="bottom">
+      <rect width="256" height="256" fill="white" />
+      <use href="#base" y="-2" fill="black" />
+    </mask>
+  </defs>
+  <g filter="url(#shadow)">
+    <use href="#base" fill="url(#paint)" />
+    <g clip-path="url(#edge)">
+      <use href="#base" y="0" fill="#fff" opacity=".25" />
+      <use href="#base" y="2" fill="url(#paint)" />
+      <path d="M0 0H256V256H0Z" fill="#000" opacity=".12" mask="url(#bottom)" />
+    </g>
+    <g clip-path="url(#edge)">
+      <path d="M8 88Q47 5 143 8C140 47 84 94 8 88" fill="#444850" />
+      <path d="M12 88Q97 91 143 8Q107 94 12 88" fill="#838990" />
+    </g>
+    <g filter="url(#lift)">
+      <path d="M35 112H66L38 146M119 146V112M119 123C120 107 144 106 144 124V146M144 123C146 106 169 107 169 124V146M210 112V146M222 112V146" fill="none" stroke="#fff" stroke-width="5.3" stroke-linejoin="round" stroke-linecap="round" />
+      <circle cx="90" cy="129" r="17" stroke="white" stroke-width="5.3" fill="none" />
+      <circle cx="193" cy="129" r="17" stroke="white" stroke-width="5.3" fill="none" />
+      <circle cx="222" cy="99" r="3.4" fill="#fff" />
+    </g>
+  </g>
+</svg>
