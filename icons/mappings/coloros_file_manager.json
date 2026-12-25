@@ -1,0 +1,13 @@
+{
+  "name": "ColorOS File Manager",
+  "components": [
+    "com.coloros.filemanager/com.oplus.filemanager.main.ui.MainActivity"
+  ],
+  "aliases": [
+    "文件管理",
+    "ColorOS 文件管理",
+    "OPPO 文件管理",
+    "OPPO文件管理",
+    "文件管理器"
+  ]
+}

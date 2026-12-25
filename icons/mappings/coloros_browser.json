@@ -1,0 +1,13 @@
+{
+  "name": "ColorOS Browser",
+  "components": [
+    "com.heytap.browser/com.android.browser.BrowserActivity"
+  ],
+  "aliases": [
+    "浏览器",
+    "ColorOS 浏览器",
+    "OPPO 浏览器",
+    "OPPO浏览器",
+    "HeyTap Browser"
+  ]
+}

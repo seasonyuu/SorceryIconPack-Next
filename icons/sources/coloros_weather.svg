@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>ColorOS · 天气</title>
+  <!-- Redrawn for Sorcery using the ColorOS 17 system icon as reference. -->
+  <defs>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="tone" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#e7f3ff"/>
+    </linearGradient>
+    <g id="art">
+      <circle cx="177" cy="98" r="65" fill="#ffca28"/>
+      <clipPath id="solar">
+        <circle cx="177" cy="98" r="65" fill="white"/>
+      </clipPath>
+      <g clip-path="url(#solar)">
+        <path d="M146 66L250 170H110Z" fill="#ffa91e"/>
+      </g>
+      <path d="M69 211A56 56 0 0 1 45 104A67 67 0 0 1 172 103A55 55 0 1 1 188 211Z" fill="url(#tone)"/>
+      <clipPath id="cloud">
+        <path d="M69 211A56 56 0 0 1 45 104A67 67 0 0 1 172 103A55 55 0 1 1 188 211Z" fill="white"/>
+      </clipPath>
+      <g clip-path="url(#cloud)">
+        <circle cx="69" cy="155" r="56" fill="#f2f8ff"/>
+        <path d="M55 211Q78 211 101 188L149 140C185 104 226 115 245 149V223H55Z" fill="#e5f2ff"/>
+        <path d="M42 208Q55 210 76 209H190Q219 209 236 184L236 217H42Z" fill="#b2d0e8" opacity=".55"/>
+      </g>
+    </g>
+  </defs>
+  <use xlink:href="#art" filter="url(#shadow)" opacity=".2" y="4.5"/>
+  <use xlink:href="#art"/>
+</svg>

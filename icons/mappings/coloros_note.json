@@ -1,0 +1,13 @@
+{
+  "name": "ColorOS Notes",
+  "components": [
+    "com.coloros.note/com.nearme.note.main.MainActivity"
+  ],
+  "aliases": [
+    "便签",
+    "ColorOS 便签",
+    "OPPO 便签",
+    "OPPO便签",
+    "ColorOS Note"
+  ]
+}

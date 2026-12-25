@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>ColorOS · 浏览器</title>
+  <!-- Redrawn for Sorcery using the ColorOS 17 system icon as reference. -->
+  <defs>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="tone" x2="0" y2="1">
+      <stop stop-color="#22caff"/>
+      <stop offset=".57" stop-color="#138af6"/>
+      <stop offset="1" stop-color="#1747cd"/>
+    </linearGradient>
+    <g id="art">
+      <g transform="rotate(-44 128 128)">
+        <path d="M-11 128A139 42 0 0 1 267 128L260 134C261 91 -5 91 -4 134Z" fill="#8cdffe"/>
+        <circle cx="128" cy="128" r="99" fill="url(#tone)"/>
+        <clipPath id="sphere">
+          <circle cx="128" cy="128" r="99" fill="white"/>
+        </clipPath>
+        <g clip-path="url(#sphere)">
+          <path d="M15 136Q128 172 241 136V162Q128 210 15 162Z" fill="#053fa7" opacity=".28"/>
+        </g>
+        <path d="M-11 128Q-11 124 -10 122Q-10 137 25 142Q128 160 231 142Q266 137 266 122Q267 124 267 128C267 158 207 174 128 174S-11 158 -11 128Z" fill="#32e0fa"/>
+      </g>
+    </g>
+  </defs>
+  <use xlink:href="#art" filter="url(#shadow)" opacity=".2" y="4.5"/>
+  <use xlink:href="#art"/>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "name": "ColorOS Weather",
+  "components": [
+    "com.coloros.weather2/com.oplus.weather.main.view.WeatherMainActivity"
+  ],
+  "aliases": [
+    "天气",
+    "ColorOS 天气",
+    "OPPO 天气",
+    "OPPO天气",
+    "OPPO Weather"
+  ]
+}

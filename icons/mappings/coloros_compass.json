@@ -1,0 +1,13 @@
+{
+  "name": "ColorOS Compass",
+  "components": [
+    "com.coloros.compass2/com.coloros.compass.flat.FlatCompass"
+  ],
+  "aliases": [
+    "指南针",
+    "ColorOS 指南针",
+    "OPPO 指南针",
+    "OPPO指南针",
+    "罗盘"
+  ]
+}

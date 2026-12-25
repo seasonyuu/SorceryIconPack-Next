@@ -1,0 +1,13 @@
+{
+  "name": "ColorOS Gallery",
+  "components": [
+    "com.coloros.gallery3d/com.coloros.gallery3d.app.MainActivity"
+  ],
+  "aliases": [
+    "相册",
+    "ColorOS 相册",
+    "OPPO 相册",
+    "OPPO相册",
+    "ColorOS Photos"
+  ]
+}
