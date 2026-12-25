@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>ColorOS · 未成年人模式</title>
+  <!-- Redrawn for Sorcery using the ColorOS 17 system icon as reference. -->
+  <defs>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+    </filter>
+    <g id="art">
+      <path d="M128 22V207A24 24 0 0 1 80 207V202" fill="none" stroke="#426683" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="119" y="15" width="18" height="28" rx="9" fill="#106641"/>
+      <rect x="119" y="134" width="18" height="14" rx="0" fill="#162f42"/>
+      <path d="M12 139C15 77 64 26 128 26S241 77 244 139Q244 145 238 143Q210 135 179 145Q128 134 77 145Q46 135 18 143Q12 145 12 139Z" fill="#22d864"/>
+      <clipPath id="canopy">
+        <path d="M12 139C15 77 64 26 128 26S241 77 244 139Q244 145 238 143Q210 135 179 145Q128 134 77 145Q46 135 18 143Q12 145 12 139Z" fill="white"/>
+      </clipPath>
+      <g clip-path="url(#canopy)">
+        <path d="M128 26Q77 55 77 146H8V20H128Z" fill="#59e85b"/>
+        <path d="M128 26Q179 55 179 146H250V24H128Z" fill="#00bc58"/>
+      </g>
+    </g>
+  </defs>
+  <use xlink:href="#art" filter="url(#shadow)" opacity=".2" y="4.5"/>
+  <use xlink:href="#art"/>
+</svg>

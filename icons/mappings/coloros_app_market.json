@@ -1,0 +1,13 @@
+{
+  "name": "ColorOS App Market",
+  "components": [
+    "com.heytap.market/com.heytap.market.activity.MainActivity"
+  ],
+  "aliases": [
+    "软件商店",
+    "ColorOS 软件商店",
+    "OPPO 软件商店",
+    "OPPO软件商店",
+    "应用商店"
+  ]
+}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>ColorOS · 软件商店</title>
+  <!-- ColorOS 17 App Market, with the bag silhouette from vivo_app_store.svg. -->
+  <defs>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="tone" x2="0" y2="1">
+      <stop stop-color="#00df61"/>
+      <stop offset="1" stop-color="#00b454"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <g id="art">
+      <rect x="43" y="24" width="170" height="70" rx="14" fill="#009648"/>
+      <rect x="27" y="46" width="202" height="178" rx="14" fill="url(#tone)"/>
+      <clipPath id="edge">
+        <rect x="27" y="46" width="202" height="178" rx="14" fill="url(#tone)"/>
+      </clipPath>
+      <g clip-path="url(#edge)">
+        <rect x="27" y="46" width="202" height="178" rx="14" fill="none" stroke="white" stroke-opacity=".24" stroke-width="5" transform="translate(0 1)"/>
+        <path d="M27 210Q27 221 41 221H215Q229 221 229 210V227H27Z" fill="#009a4a" opacity=".48"/>
+      </g>
+      <circle cx="82" cy="73" r="7" fill="#008e47"/>
+      <circle cx="174" cy="73" r="7" fill="#008e47"/>
+      <g transform="translate(0 3)" opacity=".32" filter="url(#soft)">
+        <path d="M82 73C86 126 170 126 174 73" fill="none" stroke="#006233" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <path d="M82 73C86 126 170 126 174 73" fill="none" stroke="white" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="translate(128 167) scale(0.93)">
+        <g transform="rotate(0)">
+          <path d="M-5 -5H-23A18 18 0 1 1 -5 -23Z" fill="white"/>
+        </g>
+        <g transform="rotate(90)">
+          <path d="M-5 -5H-23A18 18 0 1 1 -5 -23Z" fill="white"/>
+        </g>
+        <g transform="rotate(180)">
+          <path d="M-5 -5H-23A18 18 0 1 1 -5 -23Z" fill="white"/>
+        </g>
+        <g transform="rotate(270)">
+          <path d="M-5 -5H-23A18 18 0 1 1 -5 -23Z" fill="white"/>
+        </g>
+      </g>
+    </g>
+  </defs>
+  <use xlink:href="#art" filter="url(#shadow)" opacity=".2" y="4.5"/>
+  <use xlink:href="#art"/>
+</svg>

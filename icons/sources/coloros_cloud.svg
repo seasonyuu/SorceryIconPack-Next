@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>ColorOS · 云服务</title>
+  <!-- Redrawn for Sorcery using the ColorOS 17 system icon as reference. -->
+  <defs>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="tone" x2="0" y2="1">
+      <stop stop-color="#218aff"/>
+      <stop offset="1" stop-color="#1468f4"/>
+    </linearGradient>
+    <g id="art">
+      <path d="M59 110A69 69 0 0 1 195 89Q196 93 192 93L165 96Q163 96 161 92A36 36 0 0 0 92 110Z" fill="#09aff9"/>
+      <path d="M102 134L98.75 130.75A41.366 41.366 0 1 0 98.75 189.25L157.25 130.75A41.366 41.366 0 1 1 157.25 189.25L154 186" fill="none" stroke="url(#tone)" stroke-width="33"/>
+    </g>
+  </defs>
+  <use xlink:href="#art" filter="url(#shadow)" opacity=".2" y="4.5"/>
+  <use xlink:href="#art"/>
+</svg>

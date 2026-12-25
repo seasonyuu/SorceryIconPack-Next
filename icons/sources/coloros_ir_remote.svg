@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>ColorOS · 红外遥控</title>
+  <!-- Redrawn for Sorcery using the ColorOS 17 system icon as reference. -->
+  <defs>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="tone" x2="0" y2="1">
+      <stop stop-color="#f7f9fc"/>
+      <stop offset="1" stop-color="#d3dbe6"/>
+    </linearGradient>
+    <g id="art">
+      <path d="M47 53Q128 -16 209 53" fill="none" stroke="#8292a9" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M82 83Q128 44 174 83" fill="none" stroke="#657993" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="60" y="107" width="136" height="130" rx="20" fill="url(#tone)"/>
+      <clipPath id="body">
+        <rect x="60" y="107" width="136" height="130" rx="20" fill="url(#tone)"/>
+      </clipPath>
+      <g clip-path="url(#body)">
+        <path d="M60 237L196 107V237Z" fill="#adb9c9" opacity=".42"/>
+      </g>
+      <circle cx="88" cy="134" r="13" fill="#fff"/>
+      <circle cx="88" cy="134" r="10" fill="#ff4e31"/>
+      <rect x="82" y="187" width="92" height="7" rx="3.5" fill="#a7b2c2"/>
+      <rect x="82" y="205" width="60" height="7" rx="3.5" fill="#a7b2c2"/>
+    </g>
+  </defs>
+  <use xlink:href="#art" filter="url(#shadow)" opacity=".2" y="4.5"/>
+  <use xlink:href="#art"/>
+</svg>
