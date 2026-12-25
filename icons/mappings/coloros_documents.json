@@ -1,0 +1,13 @@
+{
+  "name": "ColorOS Documents",
+  "components": [
+    "andes.oplus.documentsreader/andes.oplus.documentsreader.launcher.activity.MainActivity"
+  ],
+  "aliases": [
+    "文档",
+    "ColorOS 文档",
+    "OPPO 文档",
+    "OPPO文档",
+    "文档阅读器"
+  ]
+}

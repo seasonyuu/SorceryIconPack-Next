@@ -1,0 +1,13 @@
+{
+  "name": "ColorOS Sound Recorder",
+  "components": [
+    "com.coloros.soundrecorder/com.soundrecorder.browsefile.BrowseFile"
+  ],
+  "aliases": [
+    "录音",
+    "ColorOS 录音",
+    "OPPO 录音",
+    "OPPO录音",
+    "录音机"
+  ]
+}

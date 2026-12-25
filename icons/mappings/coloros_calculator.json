@@ -1,0 +1,13 @@
+{
+  "name": "ColorOS Calculator",
+  "components": [
+    "com.coloros.calculator/com.android.calculator2.Calculator"
+  ],
+  "aliases": [
+    "计算器",
+    "ColorOS 计算器",
+    "OPPO 计算器",
+    "OPPO计算器",
+    "OPPO Calculator"
+  ]
+}
