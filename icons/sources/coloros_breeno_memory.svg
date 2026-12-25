@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>ColorOS · 小布记忆</title>
+  <!-- Redrawn for Sorcery using the ColorOS 17 system icon as reference. -->
+  <defs>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="profile" gradientUnits="userSpaceOnUse" x1="120" y1="30" x2="57" y2="192">
+      <stop offset="0" stop-color="#20d675"/>
+      <stop offset="0.3333333333333333" stop-color="#eece21"/>
+      <stop offset="0.6666666666666666" stop-color="#ff8333"/>
+      <stop offset="1" stop-color="#f04e92"/>
+    </linearGradient>
+    <linearGradient id="neck" gradientUnits="userSpaceOnUse" x1="222" y1="112" x2="183" y2="215">
+      <stop offset="0" stop-color="#03baf8"/>
+      <stop offset="0.5" stop-color="#3086ff"/>
+      <stop offset="1" stop-color="#9663ef"/>
+    </linearGradient>
+    <linearGradient id="shine" x2="1" y2="1">
+      <stop stop-color="#00df90"/>
+      <stop offset="1" stop-color="#009cf9"/>
+    </linearGradient>
+    <g id="art">
+      <path d="M108 223C103 194 90 186 61 180Q21 173 44 134Q49 128 43 122Q30 106 46 96L67 85Q78 24 153 32" fill="none" stroke="url(#profile)" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M222 111Q219 161 184 177Q162 187 190 223" fill="none" stroke="url(#neck)" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="translate(191 63) scale(1.06)">
+        <path d="M0 -38C7 -11 10 -8 37 0C10 7 7 11 0 38C-7 11 -11 7 -37 0C-11 -8 -7 -11 0 -38Z" fill="url(#shine)" stroke="url(#shine)" stroke-width="5" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </defs>
+  <use xlink:href="#art" filter="url(#shadow)" opacity=".2" y="4.5"/>
+  <use xlink:href="#art"/>
+</svg>

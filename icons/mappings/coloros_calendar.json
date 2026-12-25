@@ -1,0 +1,13 @@
+{
+  "name": "ColorOS Calendar",
+  "components": [
+    "com.coloros.calendar/com.android.calendar.AllInOneActivity"
+  ],
+  "aliases": [
+    "日历",
+    "ColorOS 日历",
+    "OPPO 日历",
+    "OPPO日历",
+    "日程"
+  ]
+}

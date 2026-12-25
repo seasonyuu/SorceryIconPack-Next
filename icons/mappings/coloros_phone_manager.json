@@ -1,0 +1,14 @@
+{
+  "name": "ColorOS Phone Manager Lite",
+  "components": [
+    "com.oplus.phonemanagerlite/com.oplus.phonemanagerlite.MainActivity"
+  ],
+  "aliases": [
+    "手机管家",
+    "ColorOS 手机管家",
+    "OPPO 手机管家",
+    "OPPO手机管家",
+    "手机管家 Lite",
+    "Phone Manager"
+  ]
+}

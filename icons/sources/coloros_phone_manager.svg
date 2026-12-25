@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>ColorOS · 手机管家</title>
+  <!-- Redrawn for Sorcery using the ColorOS 17 Phone Manager icon as reference. -->
+  <defs>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="tone" gradientUnits="userSpaceOnUse" x1="44" y1="55" x2="218" y2="183">
+      <stop offset="0" stop-color="#57f65d"/>
+      <stop offset="0.5" stop-color="#00d64c"/>
+      <stop offset="1" stop-color="#00b978"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5"/>
+    </filter>
+    <g id="art">
+      <path d="M128 14Q132 14 138 16L217 43Q230 47 230 61V88Q230 192 137 235Q128 239 119 235Q26 192 26 88V61Q26 47 39 43L118 16Q124 14 128 14Z" fill="url(#tone)"/>
+      <g transform="translate(128 124) scale(.78) translate(-128 -124)">
+        <path d="M138 58Q141 54 141 61V108H170Q175 108 172 113L118 189Q114 194 114 187V139H85Q80 139 84 134Z" fill="#004a24" transform="translate(2 5)" opacity=".22" filter="url(#soft)"/>
+        <path d="M138 58Q141 54 141 61V108H170Q175 108 172 113L118 189Q114 194 114 187V139H85Q80 139 84 134Z" fill="white"/>
+      </g>
+    </g>
+  </defs>
+  <use xlink:href="#art" filter="url(#shadow)" opacity=".2" y="4.5"/>
+  <use xlink:href="#art"/>
+</svg>

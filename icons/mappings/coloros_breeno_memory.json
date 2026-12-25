@@ -1,0 +1,14 @@
+{
+  "name": "ColorOS Breeno Memory",
+  "components": [
+    "com.oplus.aimemory/com.oplus.aimemory.MainActivity"
+  ],
+  "aliases": [
+    "小布记忆",
+    "ColorOS 小布记忆",
+    "OPPO 小布记忆",
+    "OPPO小布记忆",
+    "AI 记忆"
+  ],
+  "category": "ai"
+}
