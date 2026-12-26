@@ -25,6 +25,7 @@ Start with the nearest applicable guide. These are complementary to this file.
 - [legacy](legacy/README.md) preserves isolated code for historical reference.
 - [tools](tools) contains APK checks and a separate picker client.
 - [Workflows](.github/workflows) validate changes and build release drafts.
+- [Usage](docs/USAGE.md) covers browsing, customization and icon requests.
 - [Architecture](docs/ARCHITECTURE.md) describes component matching and output consumers.
 - [Migration notes](docs/MIGRATION.md) record exceptions in the 4.6.8012 data.
 
