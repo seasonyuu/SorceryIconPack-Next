@@ -44,6 +44,20 @@ class RepositoryTest {
         assertEquals(listOf(base), catalog.searchAll("com.bbk.calendar"))
     }
 
+    @Test fun oppoTabIncludesColorOsTopicsAndOrdersCalendarDays() {
+        val scanner = alt.copy(id = "coloros_ai_scanner", category = "ai")
+        val calendar = alt.copy(id = "coloros_calendar")
+        val days = (1..31).map { alt.copy(id = "coloros_calendar_$it") }
+        val settings = alt.copy(id = "settings", components = listOf("com.android.settings/com.oppo.settings.SettingsActivity"))
+        val icons = (days + calendar + scanner + settings).sortedBy { it.id }
+        val catalog = IconRepository(icons, emptySet(), emptyList(), emptyArray())
+
+        assertEquals(listOf("all", "installed", "new", "coloros", "ai"), catalog.tabKeys)
+        assertEquals(R.string.tab_oppo, IconRepository.categoryLabels["coloros"])
+        assertEquals(listOf(scanner, calendar) + days, catalog.gridItems("coloros"))
+        assertEquals(listOf(scanner), catalog.gridItems("ai"))
+    }
+
     @Test fun emptyUpdateOpensAll() {
         val catalog = IconRepository(listOf(alt), emptySet(), emptyList(), arrayOf("blue"))
         assertEquals(listOf("all", "installed", "new"), catalog.tabKeys)
