@@ -1,0 +1,12 @@
+{
+  "name": "神州e家",
+  "components": [
+    "com.dcits.ehome/com.dcits.ehome.activity.SplashScreenActivity"
+  ],
+  "aliases": [
+    "神州信息",
+    "DCITS",
+    "eHome",
+    "新神州e家"
+  ]
+}

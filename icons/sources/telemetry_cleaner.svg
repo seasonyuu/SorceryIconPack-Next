@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>遥测组件清理</title>
+  <!-- Redrawn for Sorcery. Visual reference: 遥测组件清理 (Android launcher icon). -->
+  <defs>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2" />
+      <feOffset dy="4.5" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="lift" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" />
+      <feOffset dy="2" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <g id="base"><circle cx="128" cy="127" r="115"/></g>
+    <clipPath id="edge"><circle cx="128" cy="127" r="115"/></clipPath>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#12594b"/>
+      <stop offset="1" stop-color="#093c32"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#shadow)">
+    <use href="#base" fill="url(#paint)"/>
+    <g clip-path="url(#edge)">
+      <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3"/>
+      <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="3"/>
+    </g>
+    <g filter="url(#lift)">
+      <path d="M64 87H142M64 127H123M64 167H105" fill="none" stroke="#b6f1db" stroke-width="29" stroke-linecap="round"/>
+      <path fill="white" d="M181 91Q181 137 146 143Q181 149 181 195Q181 149 216 143Q181 137 181 91Z"/>
+    </g>
+  </g>
+</svg>

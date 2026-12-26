@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Edge</title>
+  <!-- Redrawn for Sorcery. Visual reference: Edge (Android launcher icon). -->
+  <defs>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2" />
+      <feOffset dy="4.5" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="sea" x1="0" y1=".25" x2="1" y2=".55">
+      <stop stop-color="#38c3ff"/>
+      <stop offset=".58" stop-color="#21bdbf"/>
+      <stop offset="1" stop-color="#61df52"/>
+    </linearGradient>
+    <linearGradient id="wave" x1=".3" y1="0" x2=".55" y2="1">
+      <stop stop-color="#0067a6"/>
+      <stop offset=".2" stop-color="#108edb"/>
+      <stop offset="1" stop-color="#0077d4"/>
+    </linearGradient>
+    <linearGradient id="curl" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#063568"/>
+      <stop offset=".45" stop-color="#1056a2"/>
+      <stop offset="1" stop-color="#08498d"/>
+    </linearGradient>
+    <clipPath id="silhouette">
+      <path d="M40 128A88 88 0 0 1 128 40C173 40 216 74 216 115C216 139 199 157 174 157C162 157 152 155 145 151Q140 148 144 143C157 127 147 106 128 106C115 106 106 116 106 129C106 157 135 179 166 179Q184 179 198 171C202 169 204 173 202 176A88 88 0 0 1 40 128Z"/>
+    </clipPath>
+  </defs>
+  <g filter="url(#shadow)">
+    <g transform="translate(128 127) scale(1.3) translate(-128 -128)" clip-path="url(#silhouette)">
+      <rect x="39" y="39" width="178" height="178" fill="url(#sea)"/>
+      <path fill="url(#wave)" d="M39 126C43 99 66 82 94 82C125 82 150 101 150 128L125 151L148 218H39Z"/>
+      <path fill="url(#curl)" d="M119 108C99 118 87 136 87 159C87 191 111 214 142 215L145 221H216V166H145L119 137Z"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+{
+  "name": "Clash Meta",
+  "components": [
+    "com.github.metacubex.clash.meta/com.github.kr328.clash.MainActivityAlias"
+  ],
+  "aliases": [
+    "Clash Meta for Android",
+    "CMFA",
+    "MetaCubeX"
+  ]
+}

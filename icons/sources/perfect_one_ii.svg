@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>补全计划One II</title>
+  <!-- Redrawn for Sorcery. Visual reference: 补全计划One II (Lawnicons request one_ii, com.nurke.perfectoneii). -->
+  <defs>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2" />
+      <feOffset dy="4.5" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="lift" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" />
+      <feOffset dy="2" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <g id="base"><rect x="24" y="23" width="208" height="208" rx="26"/></g>
+    <clipPath id="edge"><rect x="24" y="23" width="208" height="208" rx="26"/></clipPath>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#008cff"/>
+      <stop offset="1" stop-color="#3500ee"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#shadow)">
+    <use href="#base" fill="url(#paint)"/>
+    <g clip-path="url(#edge)">
+      <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3"/>
+      <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="3"/>
+    </g>
+    <g filter="url(#lift)" fill="none" stroke="#fff" stroke-width="10">
+      <circle cx="77" cy="127" r="28"/>
+      <path d="M119 110V159M119 130C119 107 154 105 154 130V159M207 149C193 165 168 155 168 135C168 105 208 104 208 135H168"/>
+    </g>
+  </g>
+</svg>

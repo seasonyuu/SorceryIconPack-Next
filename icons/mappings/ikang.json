@@ -1,0 +1,11 @@
+{
+  "name": "爱康体检宝",
+  "components": [
+    "com.ikang.web/com.ikang.web.ui.splash.SplashActivity"
+  ],
+  "aliases": [
+    "iKang",
+    "爱康国宾",
+    "体检宝"
+  ]
+}

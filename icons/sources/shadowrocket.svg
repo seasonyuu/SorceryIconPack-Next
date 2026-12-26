@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Shadowrocket</title>
+  <!-- Redrawn for Sorcery. Visual reference: Shadowrocket (Android launcher icon). -->
+  <defs>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2" />
+      <feOffset dy="4.5" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="lift" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" />
+      <feOffset dy="2" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <g id="base"><rect x="24" y="23" width="208" height="208" rx="26"/></g>
+    <clipPath id="edge"><rect x="24" y="23" width="208" height="208" rx="26"/></clipPath>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eceff4"/>
+    </linearGradient>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#37bdf6"/>
+      <stop offset="1" stop-color="#945de4"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#shadow)">
+    <use href="#base" fill="url(#paint)"/>
+    <g clip-path="url(#edge)">
+      <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3"/>
+      <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="3"/>
+    </g>
+    <g fill="none" stroke-linejoin="round" filter="url(#lift)">
+      <path stroke="url(#sky)" stroke-width="10" d="M128 45Q92 68 95 124Q82 136 81 156L111 151Q128 173 145 151L175 156Q174 136 161 124Q164 68 128 45Z"/>
+      <circle stroke="url(#sky)" stroke-width="8" cx="128" cy="95" r="13"/>
+      <path stroke="url(#sky)" stroke-width="8" d="M128 207Q106 174 128 174Q150 174 128 207Z"/>
+    </g>
+  </g>
+</svg>

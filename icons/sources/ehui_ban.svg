@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>鄂汇办</title>
+  <!-- Redrawn for Sorcery. Visual reference: 鄂汇办 (Android launcher icon). -->
+  <defs>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2" />
+      <feOffset dy="4.5" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="lift" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" />
+      <feOffset dy="2" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <g id="base"><circle cx="128" cy="127" r="115"/></g>
+    <clipPath id="edge"><circle cx="128" cy="127" r="115"/></clipPath>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#fb5929"/>
+      <stop offset="1" stop-color="#b50743"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1=".75" x2="1" y2=".25">
+      <stop stop-color="#db5325"/>
+      <stop offset="1" stop-color="#cc2a3b"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#shadow)">
+    <use href="#base" fill="url(#paint)"/>
+    <g clip-path="url(#edge)">
+      <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3"/>
+      <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="3"/>
+    </g>
+    <g filter="url(#lift)">
+      <circle cx="128" cy="127" r="108" fill="none" stroke="#fff" stroke-width="3"/>
+      <circle cx="128" cy="127" r="83" fill="white"/>
+      <path fill="url(#red)" transform="translate(128 127) scale(.806) translate(-160 -160)"
+            d="M93 110.5H116C129 110.5 136 117 134.6 130
+               C131 162 118 192 144.7 193.7V121.5Q144.7 120.3 146 120.3H149.7Q151 120.3 151 121.5V204.6
+               C129 204.6 113 199 113 181.5C113 164 128 144 128 127
+               C128 119 124 115 118 115C110 115 110 126.5 117.5 126.5Q121 126.5 123 122.5
+               C130 137 107 159 107 182C107 208.5 133 208.5 157.2 208.5V120H162.8V208.5
+               C187 208.5 213 208.5 213 182C213 159 190 137 197 122.5
+               Q199 126.5 202.5 126.5C210 126.5 210 115 202 115C196 115 192 119 192 127
+               C192 144 207 164 207 181.5C207 199 191 204.6 169 204.6V121.5Q169 120.3 170.3 120.3H174Q175.3 120.3 175.3 121.5V193.7
+               C202 192 189 162 185.4 130C184 117 191 110.5 204 110.5H227V112
+               C218 115 214.5 122 214.5 131C214.5 150 236.2 169 236.2 189
+               C236.2 231 187 208.5 184.3 238H135.7C133 208.5 83.8 231 83.8 189
+               C83.8 169 105.5 150 105.5 131C105.5 122 102 115 93 112Z"/>
+      <g id="wheat">
+        <path stroke="white" stroke-width="3" fill="none" d="M77 203Q19 166 40 92"/>
+        <path fill="white" d="M40 100Q33 90 43 81Q46 92 40 100M36 121Q25 117 28 103L36 115Q38 105 46 104L36 124M39 146Q26 142 28 130L38 139Q37 130 43 126L39 149M47 167Q36 168 33 155L46 161L47 148Q53 153 47 167M62 188L45 180L57 181L54 169Q63 174 62 188Z"/>
+      </g>
+      <use href="#wheat" transform="translate(256 0) scale(-1 1)"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+{
+  "name": "Edge",
+  "components": [
+    "com.microsoft.emmx/com.microsoft.ruby.Main"
+  ],
+  "aliases": [
+    "Microsoft Edge",
+    "微软浏览器",
+    "微软 Edge"
+  ]
+}

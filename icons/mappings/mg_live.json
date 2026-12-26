@@ -1,0 +1,12 @@
+{
+  "name": "MG Live",
+  "components": [
+    "com.saicmotor.mg/com.saicmotor.mg.activity.SplashActivityDefault"
+  ],
+  "aliases": [
+    "名爵",
+    "MG",
+    "上汽名爵"
+  ],
+  "category": "cars"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Wallpaper Engine",
+  "components": [
+    "io.wallpaperengine.weclient/io.wallpaperengine.weclient.BrowseActivity"
+  ],
+  "aliases": [
+    "壁纸引擎",
+    "WallpaperEngine"
+  ]
+}

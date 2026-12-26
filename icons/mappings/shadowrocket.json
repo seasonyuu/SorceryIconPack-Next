@@ -1,0 +1,11 @@
+{
+  "name": "Shadowrocket",
+  "components": [
+    "com.v2cross.proxy/com.v2ray.ang.ui.OpenActivity"
+  ],
+  "aliases": [
+    "Shadow Rocket",
+    "小火箭",
+    "V2Cross"
+  ]
+}
