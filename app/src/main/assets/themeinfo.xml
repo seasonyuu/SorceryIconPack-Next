@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <themeInfo>
     <packageName>io.github.seasonyuu.sorceryiconpack</packageName>
-    <versionName>5.0.0</versionName>
-    <versionCode>8013</versionCode>
+    <versionName>5.0.1</versionName>
+    <versionCode>8014</versionCode>
     <themeName>Sorcery Icons Next</themeName>
     <!-- Default Component Color -->
     <themePointColor>#00b0ff</themePointColor>
