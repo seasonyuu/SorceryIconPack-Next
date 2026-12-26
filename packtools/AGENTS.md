@@ -31,6 +31,7 @@ Avoid generated output in source control.
 When adding an input, declare its Gradle dependency and update the guides.
 Use the same validation path for validateIcons and generateIcons.
 Keep the importer isolated from the normal preBuild path.
+Pass the original APK via `-PlegacyApk` as described in the [migration guide](../docs/MIGRATION.md).
 The importer checks a fixed reference APK digest and writes only into build/imported.
 Never copy its output over maintained contributions.
 

@@ -10,7 +10,15 @@ tasks.register('importLegacyIcons', JavaExec) {
     description = 'Reconstruct original icon inputs in build/imported without overwriting maintained files.'
     classpath = sourceSets.main.runtimeClasspath
     mainClass = 'ImportKt'
-    args rootProject.file('app/release/app-release.apk'), layout.buildDirectory.dir('imported').get().asFile
+    def legacyApk = providers.gradleProperty('legacyApk').map { rootProject.file(it) }
+    inputs.file(legacyApk).withPropertyName('legacyApk').optional()
+    def destination = layout.buildDirectory.dir('imported')
+    doFirst {
+        if (!legacyApk.present) {
+            throw new GradleException('请使用 -PlegacyApk=/path/to/4.6.8012.apk 指定原版 APK，详见 docs/MIGRATION.md')
+        }
+        args legacyApk.get(), destination.get().asFile
+    }
 }
 
 def versionProps = new Properties()

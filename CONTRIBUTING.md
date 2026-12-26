@@ -9,6 +9,19 @@
 
 报告问题请使用[本仓库模板](https://github.com/seasonyuu/SorceryIconPack-Next/issues/new/choose)，仅提供必要信息。请遵循[行为准则](CODE_OF_CONDUCT.md)。
 
+## 本地构建
+
+准备 JDK 21、Android SDK Platform 35 和 Build Tools 35.0.0。设置 `ANDROID_HOME`，或在仓库根目录的 `local.properties` 中指定 `sdk.dir`。首次构建需联网下载 Gradle 和依赖。
+
+```sh
+./gradlew clean build
+./gradlew -q iconReport
+```
+
+调试包位于 `app/build/outputs/apk/debug/app-debug.apk`，仅供本地测试。未配置本地签名时，Debug 使用默认调试证书，Release 未签名。配置方式见[发布指南](docs/RELEASE.md)。
+
+开发时可参考[项目架构](docs/ARCHITECTURE.md)、[界面与图标设计规范](DESIGN.md)和[迁移记录](docs/MIGRATION.md)。
+
 ## PR 自动检查
 
 面向 master 的 PR 每次更新都会取消同一 PR 的旧运行。Android CI 在 `Required checks` 中汇总以下检查。按规则跳过的任务不影响结果，应执行的任务失败、取消或跳过均不能通过。
