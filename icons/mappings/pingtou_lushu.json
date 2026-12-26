@@ -1,0 +1,11 @@
+{
+  "name": "平头路书",
+  "components": [
+    "com.pingtou.lushu/io.dcloud.PandoraEntry"
+  ],
+  "aliases": [
+    "Pingtou Lushu",
+    "自驾攻略",
+    "平头"
+  ]
+}

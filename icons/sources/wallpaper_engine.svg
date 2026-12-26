@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Wallpaper Engine</title>
+  <!-- Redrawn for Sorcery. Visual reference: Wallpaper Engine (Android launcher icon). -->
+  <defs>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2" />
+      <feOffset dy="4.5" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="lift" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" />
+      <feOffset dy="2" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <g id="base"><rect x="24" y="23" width="208" height="208" rx="26"/></g>
+    <clipPath id="edge"><rect x="24" y="23" width="208" height="208" rx="26"/></clipPath>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#104cdc"/>
+      <stop offset="1" stop-color="#002aa5"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#shadow)">
+    <use href="#base" fill="url(#paint)"/>
+    <g clip-path="url(#edge)">
+      <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3"/>
+      <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="3"/>
+    </g>
+    <g filter="url(#lift)">
+      <g fill="none" stroke-width="13">
+        <path stroke="#52bcff" d="M84 70Q84 53 102 53H186Q204 53 204 71V153Q204 171 186 171H128A44 44 0 0 1 94 99"/>
+        <path stroke="white" d="M172 184Q172 201 154 201H70Q52 201 52 183V101Q52 83 70 83H128A44 44 0 0 1 162 155"/>
+      </g>
+      <path fill="white" d="M117 83V70H139V83M151 91L161 81L175 95L165 105M171 116H185V138H171"/>
+      <path fill="#52bcff" d="M139 171V184H117V171M105 163L95 173L81 159L91 149M85 138H71V116H85"/>
+      <circle fill="white" cx="128" cy="127" r="19"/>
+    </g>
+  </g>
+</svg>

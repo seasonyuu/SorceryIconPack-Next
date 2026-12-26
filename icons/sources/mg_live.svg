@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>MG Live</title>
+  <!-- Redrawn for Sorcery. Visual reference: MG Live (Android launcher icon). -->
+  <defs>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2" />
+      <feOffset dy="4.5" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="lift" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" />
+      <feOffset dy="2" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <g id="base"><rect x="24" y="23" width="208" height="208" rx="26"/></g>
+    <clipPath id="edge"><rect x="24" y="23" width="208" height="208" rx="26"/></clipPath>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#ff2624"/>
+      <stop offset="1" stop-color="#ff9200"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#shadow)">
+    <use href="#base" fill="url(#paint)"/>
+    <g clip-path="url(#edge)">
+      <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3"/>
+      <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="3"/>
+    </g>
+    <g filter="url(#lift)">
+      <g transform="translate(128 127) scale(.88) translate(-160 -160)" fill="white">
+        <path fill="none" stroke="white" stroke-width="7.5" d="M128 74Q160 72 192 74Q196 74 199 77Q224 99 243 121Q246 124 246 128Q248 160 246 192Q246 196 243 199Q222 222 199 243Q196 246 192 246Q160 248 128 246Q124 246 121 243Q98 222 77 199Q74 196 74 192Q72 160 74 128Q74 124 77 121Q98 98 121 77Q124 74 128 74Z"/>
+        <path d="M88 130L98 120L112 145Q123 115 136 88L154 87V233L135 232V123L115 177L100 152Q100 181 101 205L88 191Q86 160 88 130Z"/>
+        <path d="M166 87L190 88Q212 108 232 130L233 143H220V136Q204 118 185 101V219Q204 202 220 185V173H208V160H233L232 190Q212 212 190 232L166 233Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

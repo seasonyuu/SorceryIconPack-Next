@@ -1,0 +1,11 @@
+{
+  "name": "海康慧眼",
+  "components": [
+    "com.hikvision.automobileblack/com.hat.dashcam.MainActivity"
+  ],
+  "aliases": [
+    "HikDashcam",
+    "Hikvision",
+    "海康威视"
+  ]
+}

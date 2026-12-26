@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>山姆会员商店</title>
+  <!-- Redrawn for Sorcery. Visual reference: 山姆会员商店 (Android launcher icon). -->
+  <defs>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2" />
+      <feOffset dy="4.5" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="lift" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" />
+      <feOffset dy="2" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <g id="base"><path d="M121 12Q128 5 135 12L243 120Q250 127 243 134L135 242Q128 249 121 242L13 134Q6 127 13 120Z"/></g>
+    <clipPath id="edge"><path d="M121 12Q128 5 135 12L243 120Q250 127 243 134L135 242Q128 249 121 242L13 134Q6 127 13 120Z"/></clipPath>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#0b459d"/>
+      <stop offset="1" stop-color="#002369"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#shadow)">
+    <use href="#base" fill="url(#paint)"/>
+    <g clip-path="url(#edge)">
+      <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3"/>
+      <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="3"/>
+    </g>
+    <g filter="url(#lift)">
+      <path fill="#00539f" d="M122 43L128 49L134 43L161 70L134 97L128 91L122 97L95 70Z"/>
+      <path fill="#007ac9" d="M122 43L128 49L107 70L128 91L122 97L95 70Z"/>
+      <path fill="#5b8f21" d="M134 43L161 70L134 97L128 91L149 70L128 49Z"/>
+      <path fill="white" fill-rule="evenodd" d="M85 101V115H82C81 102 63 101 63 111C63 121 88 119 88 136C88 151 72 152 61 147L58 150V134H61C63 149 81 150 81 139C81 128 56 129 56 113Q56 96 81 103ZM94 121Q112 109 115 124V144L120 147H109L108 143C89 162 78 132 108 130V125C108 116 99 117 98 125H94ZM108 133Q90 138 101 144L108 140ZM121 119L131 116V121Q143 110 149 121Q166 108 168 125V144L172 148H158L161 144V126Q159 116 150 125V144L154 148H140L143 144V126Q141 116 132 125V144L135 148H121L125 144V123ZM173 102H180L174 114H171ZM197 118V127H195Q188 115 183 123C182 129 199 129 199 140Q198 153 179 148V138H181Q187 150 193 143C197 137 176 136 178 124Q180 115 197 118Z"/>
+      <path fill="none" stroke="white" stroke-width="3" d="M103 161C92 151 92 180 103 171M112 158V172H120M129 158V168A5 5 0 0 0 139 168V158M149 159V172H155Q162 169 155 165Q162 161 155 159ZM149 165H155"/>
+    </g>
+  </g>
+</svg>

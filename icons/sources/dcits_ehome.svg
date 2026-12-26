@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>神州e家</title>
+  <!-- Redrawn for Sorcery. Visual reference: 神州e家 (iOS 1.3.1). -->
+  <defs>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2" />
+      <feOffset dy="4.5" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="lift" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" />
+      <feOffset dy="2" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <g id="base"><rect x="24" y="23" width="208" height="208" rx="26"/></g>
+    <clipPath id="edge"><rect x="24" y="23" width="208" height="208" rx="26"/></clipPath>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#ff3a22"/>
+      <stop offset="1" stop-color="#d90008"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#shadow)">
+    <use href="#base" fill="url(#paint)"/>
+    <g clip-path="url(#edge)">
+      <use href="#base" y="1.5" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3"/>
+      <use href="#base" y="-1.5" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="3"/>
+    </g>
+    <g filter="url(#lift)">
+      <path fill="white" transform="translate(128 127) scale(1.21) translate(-126 -94.5)"
+            d="M82 82C117 53 165 33 186 46C208 60 157 106 124 118C103 125 95 116 110 101Q134 79 124 83C108 87 65 120 81 131C95 141 135 132 170 107C135 136 87 156 66 143C44 129 95 83 128 71C149 64 157 73 142 88Q118 110 128 106C144 102 187 69 171 58C157 48 117 57 82 82Z"/>
+    </g>
+  </g>
+</svg>

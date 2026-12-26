@@ -1,0 +1,11 @@
+{
+  "name": "鄂汇办",
+  "components": [
+    "cn.cty.hbzw/cn.cty.hbzw.activity.SplashActivity"
+  ],
+  "aliases": [
+    "湖北政务服务",
+    "Ehuiban",
+    "E Hui Ban"
+  ]
+}

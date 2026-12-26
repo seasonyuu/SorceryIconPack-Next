@@ -1,0 +1,11 @@
+{
+  "name": "PiliPlus",
+  "components": [
+    "com.example.piliplus/com.example.piliplus.MainActivity"
+  ],
+  "aliases": [
+    "Pili Plus",
+    "哔哩哔哩",
+    "Bilibili"
+  ]
+}

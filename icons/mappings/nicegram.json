@@ -1,0 +1,10 @@
+{
+  "name": "Nicegram",
+  "components": [
+    "app.nicegram/org.telegram.messenger.DefaultIcon"
+  ],
+  "aliases": [
+    "Nicegram Messenger",
+    "Nice Gram"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "遥测组件清理",
+  "components": [
+    "com.eynnzerr.telemetrycleaner/com.eynnzerr.telemetrycleaner.MainActivity"
+  ],
+  "aliases": [
+    "TelemetryCleaner",
+    "Telemetry Cleaner",
+    "遥测清理"
+  ]
+}

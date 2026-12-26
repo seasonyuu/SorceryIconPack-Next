@@ -1,0 +1,12 @@
+{
+  "name": "山姆会员商店",
+  "components": [
+    "cn.samsclub.app/cn.samsclub.app.ui.SplashActivity"
+  ],
+  "aliases": [
+    "Sam’s Club",
+    "Sam's Club",
+    "山姆",
+    "Sams Club"
+  ]
+}

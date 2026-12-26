@@ -1,0 +1,11 @@
+{
+  "name": "小黑盒",
+  "components": [
+    "com.max.xiaoheihe/com.max.xiaoheihe.SplashActivity"
+  ],
+  "aliases": [
+    "HeyBox",
+    "Xiaoheihe",
+    "小黑盒游戏"
+  ]
+}
