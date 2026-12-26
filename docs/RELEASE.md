@@ -1,7 +1,5 @@
 # 发布 Sorcery Icons Next
 
-仓库中的 `app/release/app-release.apk` 是原版迁移样本，请勿将它作为 Next 发布。
-
 ## 初始化本地签名
 
 仅在首次创建 Next 签名身份时运行一次。已有密钥请恢复原备份，重新生成的密钥无法覆盖升级旧版。
