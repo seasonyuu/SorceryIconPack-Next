@@ -1,0 +1,16 @@
+{
+  "name": "ColorOS AI Scanner",
+  "components": [
+    "com.coloros.ocrscanner/com.oplus.scanner.ui.main.CameraActivity"
+  ],
+  "aliases": [
+    "AI 拍一拍",
+    "ColorOS AI 拍一拍",
+    "OPPO AI 拍一拍",
+    "OPPOAI 拍一拍",
+    "AI拍一拍",
+    "拍一拍",
+    "扫一扫"
+  ],
+  "category": "ai"
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>ColorOS · 笔记</title>
+  <!-- Redrawn for Sorcery using the ColorOS 17 system icon as reference. -->
+  <defs>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+    </filter>
+    <g id="art">
+      <circle cx="128" cy="128" r="117" fill="#f8f9fc"/>
+      <path d="M126 55C82 50 69 74 46 128L64 135L66 168H106V192" fill="none" stroke="#22272d" stroke-width="17" stroke-linejoin="round"/>
+      <g transform="translate(160 114) rotate(0)">
+        <path d="M-10 5L-5 -57H5L10 5Z" fill="#ff7917"/>
+      </g>
+      <g transform="translate(160 114) rotate(52)">
+        <path d="M-10 5L-5 -44H5L10 5Z" fill="#ff7917"/>
+      </g>
+      <g transform="translate(160 114) rotate(103)">
+        <path d="M-10 5L-5 -56H5L10 5Z" fill="#ff7917"/>
+      </g>
+      <g transform="translate(160 114) rotate(154)">
+        <path d="M-10 5L-5 -44H5L10 5Z" fill="#ff7917"/>
+      </g>
+      <g transform="translate(160 114) rotate(206)">
+        <path d="M-10 5L-5 -55H5L10 5Z" fill="#ff7917"/>
+      </g>
+      <g transform="translate(160 114) rotate(257)">
+        <path d="M-10 5L-5 -44H5L10 5Z" fill="#ff7917"/>
+      </g>
+      <g transform="translate(160 114) rotate(308)">
+        <path d="M-10 5L-5 -55H5L10 5Z" fill="#ff7917"/>
+      </g>
+    </g>
+  </defs>
+  <use xlink:href="#art" filter="url(#shadow)" opacity=".2" y="4.5"/>
+  <use xlink:href="#art"/>
+</svg>

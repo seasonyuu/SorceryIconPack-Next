@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>ColorOS · 日历 · 12</title>
+  <!-- Redrawn for Sorcery using the ColorOS 17 system icon as reference. -->
+  <defs>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="tone" x2="0" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f8fbff"/>
+    </linearGradient>
+    <g id="art">
+      <rect x="30" y="56" width="196" height="175" rx="17" fill="#c1d2e3"/>
+      <rect x="30" y="53" width="196" height="174" rx="17" fill="#e3edf7"/>
+      <rect x="24" y="31" width="208" height="189" rx="19" fill="url(#tone)"/>
+      <clipPath id="page">
+        <rect x="24" y="31" width="208" height="189" rx="19" fill="url(#tone)"/>
+      </clipPath>
+      <g clip-path="url(#page)">
+        <rect x="24" y="31" width="208" height="45" rx="0" fill="#1287fa"/>
+        <rect x="24" y="73" width="208" height="3" rx="0" fill="#0b71df"/>
+      </g>
+      <circle cx="73" cy="52" r="13" fill="#0664cd"/>
+      <rect x="65" y="17" width="16" height="40" rx="8" fill="#d6edff"/>
+      <circle cx="183" cy="52" r="13" fill="#0664cd"/>
+      <rect x="175" y="17" width="16" height="40" rx="8" fill="#d6edff"/>
+      <g transform="translate(61 105)">
+        <path d="M6 17L29 0V80" fill="none" stroke="#202736" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g transform="translate(141 105)">
+        <path d="M1 19C7 -10 49 -5 49 19C49 34 38 42 0 80H51" fill="none" stroke="#202736" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </defs>
+  <use xlink:href="#art" filter="url(#shadow)" opacity=".2" y="4.5"/>
+  <use xlink:href="#art"/>
+</svg>

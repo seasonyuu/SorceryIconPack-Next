@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>ColorOS · 钱包</title>
+  <!-- Redrawn for Sorcery using the ColorOS 17 system icon as reference. -->
+  <defs>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="tone" x2="0" y2="1">
+      <stop stop-color="#00affc"/>
+      <stop offset="1" stop-color="#005aca"/>
+    </linearGradient>
+    <filter id="contact" x="-15%" y="-25%" width="130%" height="150%">
+      <feGaussianBlur stdDeviation="3.2"/>
+    </filter>
+    <rect id="card" x="25" y="36" width="206" height="108" rx="14"/>
+    <path id="pocket" d="M14 141H73Q85 141 91 154C106 185 150 185 165 154Q171 141 183 141H242V202Q242 220 224 220H32Q14 220 14 202Z"/>
+    <clipPath id="stack">
+      <use xlink:href="#card"/>
+      <use xlink:href="#card" y="30"/>
+      <use xlink:href="#card" y="60"/>
+    </clipPath>
+    <g id="art">
+      <use xlink:href="#card" fill="#ff7127"/>
+      <g clip-path="url(#stack)">
+        <use xlink:href="#card" y="26" fill="#823215" opacity=".43" filter="url(#contact)"/>
+        <use xlink:href="#card" y="30" fill="#ffcb32"/>
+        <use xlink:href="#card" y="56" fill="#8b4815" opacity=".46" filter="url(#contact)"/>
+        <use xlink:href="#card" y="60" fill="url(#tone)"/>
+        <use xlink:href="#pocket" y="-4" fill="#003386" opacity=".48" filter="url(#contact)"/>
+      </g>
+      <use xlink:href="#pocket" fill="#d3edff"/>
+    </g>
+  </defs>
+  <use xlink:href="#art" filter="url(#shadow)" opacity=".2" y="4.5"/>
+  <use xlink:href="#art"/>
+</svg>

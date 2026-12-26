@@ -1,0 +1,12 @@
+{
+  "name": "AGC Camera",
+  "variantOf": "google_camera",
+  "components": [
+    "com.samsung.agc.gcam88/com.android.camera.CameraLauncher"
+  ],
+  "aliases": [
+    "相机",
+    "GCam",
+    "BigKaka"
+  ]
+}

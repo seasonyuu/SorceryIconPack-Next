@@ -1,0 +1,11 @@
+{
+  "name": "Samsung Internet",
+  "components": [
+    "com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivity"
+  ],
+  "aliases": [
+    "三星浏览器",
+    "Samsung Browser",
+    "浏览器"
+  ]
+}

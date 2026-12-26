@@ -1,0 +1,13 @@
+{
+  "name": "ColorOS Minors Mode",
+  "components": [
+    "com.coloros.digitalwellbeing/com.coloros.minorsmode.ui.LauncherActivity"
+  ],
+  "aliases": [
+    "未成年人模式",
+    "ColorOS 未成年人模式",
+    "OPPO 未成年人模式",
+    "OPPO未成年人模式",
+    "儿童模式"
+  ]
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>ColorOS · 计算器</title>
+  <!-- Redrawn for Sorcery using the ColorOS 17 system icon as reference. -->
+  <defs>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="tone" x2="0" y2="1">
+      <stop stop-color="#363c4b"/>
+      <stop offset="1" stop-color="#292f3c"/>
+    </linearGradient>
+    <linearGradient id="equals" x1=".2" y1=".1" x2=".8" y2="1">
+      <stop stop-color="#ff6815"/>
+      <stop offset="1" stop-color="#ffbd29"/>
+    </linearGradient>
+    <g id="art">
+      <rect x="23" y="23" width="208" height="208" rx="20" fill="url(#tone)"/>
+      <circle cx="90" cy="90" r="34" fill="#525966"/>
+      <circle cx="164" cy="90" r="34" fill="#525966"/>
+      <circle cx="90" cy="164" r="34" fill="#525966"/>
+      <circle cx="164" cy="164" r="34" fill="url(#equals)"/>
+      <path d="M77 90H103M90 77V103M151 90H177M81 155L99 173M81 173L99 155M151 158H177M151 170H177" fill="none" stroke="white" stroke-width="5.5"/>
+    </g>
+  </defs>
+  <use xlink:href="#art" filter="url(#shadow)" opacity=".2" y="4.5"/>
+  <use xlink:href="#art"/>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "name": "ColorOS Breeno Shortcuts",
+  "components": [
+    "com.coloros.shortcuts/com.coloros.shortcuts.ui.MainActivity"
+  ],
+  "aliases": [
+    "小布指令",
+    "ColorOS 小布指令",
+    "OPPO 小布指令",
+    "OPPO小布指令",
+    "快捷指令"
+  ]
+}

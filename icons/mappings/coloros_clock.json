@@ -1,0 +1,13 @@
+{
+  "name": "ColorOS Clock",
+  "components": [
+    "com.coloros.alarmclock/com.oplus.alarmclock.AlarmClock"
+  ],
+  "aliases": [
+    "时钟",
+    "ColorOS 时钟",
+    "OPPO 时钟",
+    "OPPO时钟",
+    "闹钟"
+  ]
+}

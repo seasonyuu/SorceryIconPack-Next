@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>ColorOS · 主题商店</title>
+  <!-- Redrawn for Sorcery using the ColorOS 17 system icon as reference. -->
+  <defs>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+    </filter>
+    <g id="art">
+      <path d="M44 43Q39 30 53 35L107 58Q111 60 115 56L161 16Q173 6 172 22L167 82Q166 87 171 89L223 116Q237 124 221 128L163 141Q158 142 157 148L146 207Q143 224 134 209L104 156Q102 152 97 153L37 163Q21 166 31 153L72 106Q76 102 73 97Z" fill="#6176fa"/>
+      <clipPath id="prism">
+        <path d="M44 43Q39 30 53 35L107 58Q111 60 115 56L161 16Q173 6 172 22L167 82Q166 87 171 89L223 116Q237 124 221 128L163 141Q158 142 157 148L146 207Q143 224 134 209L104 156Q102 152 97 153L37 163Q21 166 31 153L72 106Q76 102 73 97Z" fill="white"/>
+      </clipPath>
+      <g clip-path="url(#prism)">
+        <path d="M121 109L23,19L111,60Z" fill="#6553ef" stroke="#6553ef" stroke-width="1"/>
+        <path d="M121 109L111,60L175,0Z" fill="#355ff2" stroke="#355ff2" stroke-width="1"/>
+        <path d="M121 109L175,0L166,87Z" fill="#087ef6" stroke="#087ef6" stroke-width="1"/>
+        <path d="M121 109L166,87L250,121Z" fill="#04a5f3" stroke="#04a5f3" stroke-width="1"/>
+        <path d="M121 109L250,121L158,142Z" fill="#16bcd7" stroke="#16bcd7" stroke-width="1"/>
+        <path d="M121 109L158,142L143,237Z" fill="#ffbd26" stroke="#ffbd26" stroke-width="1"/>
+        <path d="M121 109L143,237L102,152Z" fill="#ff972b" stroke="#ff972b" stroke-width="1"/>
+        <path d="M121 109L102,152L6,172Z" fill="#ff6645" stroke="#ff6645" stroke-width="1"/>
+        <path d="M121 109L6,172L76,102Z" fill="#ef507b" stroke="#ef507b" stroke-width="1"/>
+        <path d="M121 109L76,102L23,19Z" fill="#a642ca" stroke="#a642ca" stroke-width="1"/>
+      </g>
+      <path d="M171 174C160 160 176 147 189 157L231 189C250 206 224 234 206 216Z" fill="#ffcb32"/>
+      <path d="M171 174C160 160 176 147 189 157L231 189Q240 196 236 207Z" fill="#ffe96c"/>
+    </g>
+  </defs>
+  <use xlink:href="#art" filter="url(#shadow)" opacity=".2" y="4.5"/>
+  <use xlink:href="#art"/>
+</svg>

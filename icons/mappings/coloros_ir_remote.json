@@ -1,0 +1,13 @@
+{
+  "name": "ColorOS IR Remote",
+  "components": [
+    "com.oplus.consumerIRApp/com.oplus.consumerIRApp.navigation.LauncherActivity"
+  ],
+  "aliases": [
+    "红外遥控",
+    "ColorOS 红外遥控",
+    "OPPO 红外遥控",
+    "OPPO红外遥控",
+    "遥控器"
+  ]
+}

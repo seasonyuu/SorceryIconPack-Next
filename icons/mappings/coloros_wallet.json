@@ -1,0 +1,13 @@
+{
+  "name": "ColorOS Wallet",
+  "components": [
+    "com.finshell.wallet/com.nearme.wallet.SplashActivity"
+  ],
+  "aliases": [
+    "钱包",
+    "ColorOS 钱包",
+    "OPPO 钱包",
+    "OPPO钱包",
+    "OPPO Wallet"
+  ]
+}

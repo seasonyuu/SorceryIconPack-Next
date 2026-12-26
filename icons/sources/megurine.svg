@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>寻音</title>
+  <!-- Visual reference: Megurine. -->
+  <defs>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2" />
+      <feOffset dy="4.5" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="lift" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" />
+      <feOffset dy="2" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#f55750" />
+      <stop offset="1" stop-color="#bc2355" />
+    </linearGradient>
+    <linearGradient id="ivory" x2="0" y2="1">
+      <stop stop-color="#ffffff" />
+      <stop offset="1" stop-color="#ffe4e6" />
+    </linearGradient>
+    <mask id="slots">
+      <rect width="256" height="256" fill="white" />
+      <rect x="80" y="105.5" width="12" height="43" rx="6" fill="black" />
+      <rect x="101" y="90.5" width="12" height="73" rx="6" fill="black" />
+      <rect x="122" y="77.5" width="12" height="99" rx="6" fill="black" />
+      <rect x="143" y="95.5" width="12" height="63" rx="6" fill="black" />
+      <rect x="164" y="111.0" width="12" height="32" rx="6" fill="black" />
+    </mask>
+    <g id="base">
+      <circle cx="128" cy="127" r="116" />
+    </g>
+    <clipPath id="edge">
+      <circle cx="128" cy="127" r="116" />
+    </clipPath>
+    <mask id="bottom">
+      <rect width="256" height="256" fill="white" />
+      <use href="#base" y="-2" fill="black" />
+    </mask>
+  </defs>
+  <g filter="url(#shadow)">
+    <use href="#base" fill="url(#paint)" />
+    <g clip-path="url(#edge)">
+      <use href="#base" y="0" fill="#fff" opacity=".25" />
+      <use href="#base" y="2" fill="url(#paint)" />
+      <path d="M0 0H256V256H0Z" fill="#000" opacity=".12" mask="url(#bottom)" />
+    </g>
+    <g filter="url(#lift)">
+      <g mask="url(#slots)">
+        <circle cx="128" cy="127" r="78" fill="url(#ivory)" />
+      </g>
+    </g>
+  </g>
+</svg>

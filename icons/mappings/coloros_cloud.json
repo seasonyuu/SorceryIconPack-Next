@@ -1,0 +1,13 @@
+{
+  "name": "ColorOS Cloud",
+  "components": [
+    "com.heytap.cloud/com.heytap.cloud.home.ui.CloudLauncherActivity"
+  ],
+  "aliases": [
+    "云服务",
+    "ColorOS 云服务",
+    "OPPO 云服务",
+    "OPPO云服务",
+    "HeyTap Cloud"
+  ]
+}

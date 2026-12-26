@@ -1,0 +1,15 @@
+{
+  "name": "ColorOS Breeno",
+  "components": [
+    "com.heytap.speechassist/com.heytap.speechassist.launcher.SpeechAssistMainActivity"
+  ],
+  "aliases": [
+    "小布助手",
+    "ColorOS 小布助手",
+    "OPPO 小布助手",
+    "OPPO小布助手",
+    "小布",
+    "Breeno Assistant"
+  ],
+  "category": "ai"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ColorOS Camera",
+  "components": [
+    "com.oplus.camera/com.oplus.camera.Camera"
+  ],
+  "aliases": [
+    "相机",
+    "ColorOS 相机",
+    "OPPO 相机",
+    "OPPO相机",
+    "OPPO Camera"
+  ]
+}

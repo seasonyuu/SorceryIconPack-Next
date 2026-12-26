@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>ColorOS · 小布助手</title>
+  <!-- Redrawn for Sorcery using the ColorOS 17 system icon as reference. -->
+  <defs>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="arm0" gradientUnits="userSpaceOnUse" x1="43" y1="119" x2="166" y2="55">
+      <stop offset="0" stop-color="#ff5655"/>
+      <stop offset="0.3333333333333333" stop-color="#ffaf13"/>
+      <stop offset="0.6666666666666666" stop-color="#ffd405"/>
+      <stop offset="1" stop-color="#9bdc00"/>
+    </linearGradient>
+    <linearGradient id="arm1" gradientUnits="userSpaceOnUse" x1="43" y1="119" x2="166" y2="55">
+      <stop offset="0" stop-color="#9adc00"/>
+      <stop offset="0.3333333333333333" stop-color="#31db00"/>
+      <stop offset="0.6666666666666666" stop-color="#00cf85"/>
+      <stop offset="1" stop-color="#00bafa"/>
+    </linearGradient>
+    <linearGradient id="arm2" gradientUnits="userSpaceOnUse" x1="43" y1="119" x2="166" y2="55">
+      <stop offset="0" stop-color="#00bafa"/>
+      <stop offset="0.3333333333333333" stop-color="#00abed"/>
+      <stop offset="0.6666666666666666" stop-color="#438cff"/>
+      <stop offset="1" stop-color="#bc77ff"/>
+    </linearGradient>
+    <linearGradient id="arm3" gradientUnits="userSpaceOnUse" x1="43" y1="119" x2="166" y2="55">
+      <stop offset="0" stop-color="#9383ff"/>
+      <stop offset="0.3333333333333333" stop-color="#ef5ff1"/>
+      <stop offset="0.6666666666666666" stop-color="#ff4378"/>
+      <stop offset="1" stop-color="#ff9414"/>
+    </linearGradient>
+    <g id="art">
+      <g transform="rotate(0 128 128)">
+        <path d="M62 135C32 86 29 39 72 39C104 39 146 66 174 96" fill="none" stroke="url(#arm0)" stroke-width="24" stroke-linecap="butt" stroke-linejoin="round"/>
+        <circle cx="174" cy="96" r="12" fill="url(#arm0)"/>
+      </g>
+      <g transform="rotate(270 128 128)">
+        <path d="M62 135C32 86 29 39 72 39C101 39 138 61 165 87" fill="none" stroke="url(#arm3)" stroke-width="24" stroke-linecap="butt" stroke-linejoin="round"/>
+      </g>
+      <g transform="rotate(180 128 128)">
+        <path d="M62 135C32 86 29 39 72 39C104 39 146 66 174 96" fill="none" stroke="url(#arm2)" stroke-width="24" stroke-linecap="butt" stroke-linejoin="round"/>
+        <circle cx="174" cy="96" r="12" fill="url(#arm2)"/>
+      </g>
+      <g transform="rotate(90 128 128)">
+        <path d="M62 135C32 86 29 39 72 39C104 39 146 66 174 96" fill="none" stroke="url(#arm1)" stroke-width="24" stroke-linecap="butt" stroke-linejoin="round"/>
+        <circle cx="174" cy="96" r="12" fill="url(#arm1)"/>
+      </g>
+      <clipPath id="cross">
+        <rect x="100" y="15" width="100" height="100" rx="0" fill="white"/>
+      </clipPath>
+      <g clip-path="url(#cross)">
+        <g transform="rotate(0 128 128)">
+          <path d="M62 135C32 86 29 39 72 39C104 39 146 66 174 96" fill="none" stroke="url(#arm0)" stroke-width="24" stroke-linecap="butt" stroke-linejoin="round"/>
+          <circle cx="174" cy="96" r="12" fill="url(#arm0)"/>
+        </g>
+      </g>
+      <g transform="translate(94 94) rotate(45) scale(.77)">
+        <path d="M0 -38C7 -11 10 -8 37 0C10 7 7 11 0 38C-7 11 -11 7 -37 0C-11 -8 -7 -11 0 -38Z" fill="#ff9514" stroke="#ff9514" stroke-linejoin="round" stroke-width="5"/>
+      </g>
+    </g>
+  </defs>
+  <use xlink:href="#art" filter="url(#shadow)" opacity=".2" y="4.5"/>
+  <use xlink:href="#art"/>
+</svg>

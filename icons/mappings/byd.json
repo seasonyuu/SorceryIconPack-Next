@@ -1,0 +1,10 @@
+{
+  "name": "BYD",
+  "category": "cars",
+  "components": [
+    "com.byd.aeri.caranywhere/com.byd.aeri.splash.module_splash.activity.SeaLaunchActivity"
+  ],
+  "aliases": [
+    "比亚迪"
+  ]
+}

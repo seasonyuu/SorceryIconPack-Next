@@ -1,0 +1,10 @@
+{
+  "name": "70mai",
+  "category": "cars",
+  "components": [
+    "com.banyac.midrive.app/com.banyac.midrive.app.start.splash.SplashActivity"
+  ],
+  "aliases": [
+    "70迈"
+  ]
+}

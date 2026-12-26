@@ -1,0 +1,15 @@
+{
+  "name": "ColorOS AI Paper",
+  "components": [
+    "com.oplus.aipaper/com.oplus.aipaper.feature.home.activity.AINoteHomeActivity"
+  ],
+  "aliases": [
+    "笔记",
+    "ColorOS 笔记",
+    "OPPO 笔记",
+    "OPPO笔记",
+    "AI 笔记",
+    "AI Notes"
+  ],
+  "category": "ai"
+}

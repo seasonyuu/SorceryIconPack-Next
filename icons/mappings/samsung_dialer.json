@@ -2,6 +2,7 @@
   "name": "Samsung dialer",
   "components": [
     "com.android.contacts/com.sec.android.app.contacts.RecntcallEntryActivity",
-    "com.samsung.android.contacts/com.android.dialer.DialtactsActivity"
+    "com.samsung.android.contacts/com.android.dialer.DialtactsActivity",
+    "com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity"
   ]
 }

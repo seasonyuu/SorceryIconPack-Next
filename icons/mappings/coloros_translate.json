@@ -1,0 +1,13 @@
+{
+  "name": "ColorOS Translate",
+  "components": [
+    "com.coloros.translate/com.coloros.translate.ui.main.NewMainActivity"
+  ],
+  "aliases": [
+    "翻译",
+    "ColorOS 翻译",
+    "OPPO 翻译",
+    "OPPO翻译",
+    "Translator"
+  ]
+}

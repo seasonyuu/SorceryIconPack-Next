@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>ColorOS · 便签</title>
+  <!-- Redrawn for Sorcery using the ColorOS 17 system icon as reference. -->
+  <defs>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="tone" x2="0" y2="1">
+      <stop stop-color="#ffdd45"/>
+      <stop offset="1" stop-color="#ffb915"/>
+    </linearGradient>
+    <g id="art">
+      <path d="M28 44Q28 26 46 26H193Q211 26 211 44V183L169 225H46Q28 225 28 207Z" fill="url(#tone)"/>
+      <path d="M52 75H184M52 112H184M52 149H184M52 186H133" fill="none" stroke="#e79b11" stroke-width="3.5" stroke-linecap="round"/>
+      <clipPath id="paper">
+        <path d="M28 44Q28 26 46 26H193Q211 26 211 44V183L169 225H46Q28 225 28 207Z" fill="white"/>
+      </clipPath>
+      <g clip-path="url(#paper)">
+        <g transform="translate(82 167) rotate(-45)">
+          <path d="M0 0L0 6L42 41H193V-10H42Z" fill="#ad5d00" opacity=".22"/>
+          <path d="M0 0L42 -21H181Q189 -21 189 -13V13Q189 21 181 21H42Z" fill="#9b5400" transform="translate(0 6)" opacity=".23"/>
+        </g>
+      </g>
+      <path d="M169 225V195Q169 183 181 183H211Z" fill="#fff1a4"/>
+      <g transform="translate(82 167) rotate(-45)">
+        <path d="M0 0L42 -21H181Q189 -21 189 -13V13Q189 21 181 21H42Z" fill="#ffdc9e"/>
+        <path d="M0 0H48V21H42Z" fill="#df9e55"/>
+        <path d="M0 0L16 -8V8Z" fill="#443831"/>
+        <path d="M42 -21H181Q189 -21 189 -13V13Q189 21 181 21H42L48 8L42 0L48 -8Z" fill="#fffdf4"/>
+        <path d="M48 8H189V13Q189 21 181 21H42Z" fill="#e0dcca"/>
+      </g>
+    </g>
+  </defs>
+  <use xlink:href="#art" filter="url(#shadow)" opacity=".2" y="4.5"/>
+  <use xlink:href="#art"/>
+</svg>

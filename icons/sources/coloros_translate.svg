@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>ColorOS · 翻译</title>
+  <!-- Redrawn for Sorcery using the ColorOS 17 system icon as reference. -->
+  <defs>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+    </filter>
+    <linearGradient id="tone" x2="0" y2="1">
+      <stop stop-color="#168fff"/>
+      <stop offset="1" stop-color="#0664ed"/>
+    </linearGradient>
+    <linearGradient id="cyan" x2="0" y2="1">
+      <stop stop-color="#00c6ed"/>
+      <stop offset="1" stop-color="#00aae3"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+    <g id="art">
+      <path d="M184 26H199Q230 26 230 57V73M26 182V199Q26 230 57 230H74" fill="none" stroke="#909aaa" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M20 46Q20 22 44 22H139Q169 22 159 50L131 132Q125 148 107 148H44Q20 148 20 124Z" fill="url(#tone)"/>
+      <path d="M45 58H123M78 39L84 58M107 58Q99 111 44 121M61 71Q73 108 104 118" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+      <clipPath id="overlap">
+        <path d="M20 46Q20 22 44 22H139Q169 22 159 50L131 132Q125 148 107 148H44Q20 148 20 124Z" fill="white"/>
+      </clipPath>
+      <g clip-path="url(#overlap)">
+        <path d="M119 124Q125 108 144 108H212Q236 108 236 132V210Q236 234 212 234H110Q81 234 91 206Z" fill="#0343b6" transform="translate(-4 -3)" opacity=".45" filter="url(#soft)"/>
+      </g>
+      <path d="M119 124Q125 108 144 108H212Q236 108 236 132V210Q236 234 212 234H110Q81 234 91 206Z" fill="url(#cyan)"/>
+      <path d="M124 211L157 132H172L205 211H191L183 192H146L138 211ZM151 180H178L164.5 147Z" fill="#fff" fill-rule="evenodd"/>
+    </g>
+  </defs>
+  <use xlink:href="#art" filter="url(#shadow)" opacity=".2" y="4.5"/>
+  <use xlink:href="#art"/>
+</svg>
